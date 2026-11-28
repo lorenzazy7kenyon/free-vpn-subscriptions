@@ -13,7 +13,7 @@ proxies:
 - type: vless
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   name: 🇹🇼 🇨🇳 台湾 | TWN
-  server: 166.0.198.53
+  server: 166.0.198.22
   port: 443
   udp: true
   network: tcp
@@ -23,10 +23,19 @@ proxies:
   reality-opts:
     public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
     short-id: 2da72ce6
+- type: vmess
+  uuid: a5206a55-d5bd-41b9-92a5-bd27a90355ff
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: TW2
+  server: 103.160.180.26
+  port: 22222
+  udp: true
 - type: vless
   uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
   name: '🇹🇼 🇨🇳 台湾 | TWN #1'
-  server: 166.0.198.53
+  server: 166.0.198.22
   port: 443
   udp: true
   network: tcp
@@ -40,12 +49,14 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇹🇼 🇨🇳 台湾 | TWN
+  - TW2
   - '🇹🇼 🇨🇳 台湾 | TWN #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇹🇼 🇨🇳 台湾 | TWN
+  - TW2
   - '🇹🇼 🇨🇳 台湾 | TWN #1'
 rules:
 - MATCH,SELECT

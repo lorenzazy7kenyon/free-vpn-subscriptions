@@ -10,10 +10,70 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  server: 149.22.87.240
+  port: 443
+  udp: true
+- type: vmess
+  uuid: 1c3fb1c0-1204-49db-b842-f72d50f014c1
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知130
+  server: 212.135.211.242
+  port: 443
+  udp: true
+  tls: true
+  servername: aus.lovehk.xyz
+  ws-opts:
+    path: /Sydney3
+    headers:
+      Host: aus.lovehk.xyz
 - type: vless
-  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
-  name: 日本4|@ripaojiedian
-  server: 172.105.197.24
+  uuid: aa1a9052-720f-4bb0-92be-21b6baf9f386
+  name: 🇯🇵_JP_日本_IPV4
+  server: 149.28.29.156
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: qgCGmxD1lyAEIGZVEk4buAMGcvGvHLl9wGxPQlHCYX0
+    short-id: e535df57
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  name: 🇯🇵JP-168.138.205.100-0237
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  server: 47.245.40.193
+  port: 5555
+  udp: true
+- type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
+  server: 149.22.87.241
+  port: 443
+  udp: true
+- type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  name: 日本3|@ripaojiedian
+  server: 139.162.91.182
   port: 443
   udp: true
   network: ws
@@ -25,9 +85,26 @@ proxies:
     headers:
       Host: itunes.apple.com
 - type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  name: 日本3|@ripaojiedian
-  server: 139.162.91.182
+  uuid: 8f21c635-ef0a-4b05-8356-f44d463b6e34
+  name: 🇯🇵_JP_日本_IPV4 (2)
+  server: 198.13.53.39
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: xxPVgbxguyYuVIml6Eh6ZGcDLO1z0OWKZXfDdUGFv1k
+    short-id: 7a7cc838
+  ws-opts:
+    path: /ws
+    headers:
+      Host: itunes.apple.com
+- type: vless
+  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
+  name: 日本2|@ripaojiedian
+  server: 172.104.86.181
   port: 443
   udp: true
   network: ws
@@ -52,61 +129,13 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- type: vless
-  uuid: aa1a9052-720f-4bb0-92be-21b6baf9f386
-  name: 🇯🇵_JP_日本_IPV4
-  server: 149.28.29.156
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: qgCGmxD1lyAEIGZVEk4buAMGcvGvHLl9wGxPQlHCYX0
-    short-id: e535df57
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
-- type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  name: 🇯🇵JP-168.138.205.100-0245
-  server: 168.138.205.100
-  port: 53758
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  server: 47.245.40.193
-  port: 5555
-  udp: true
 - type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-  name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
-  server: 149.22.87.241
+  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  server: 149.22.87.204
   port: 443
   udp: true
-- type: vless
-  uuid: 8f21c635-ef0a-4b05-8356-f44d463b6e34
-  name: 🇯🇵_JP_日本_IPV4 (2)
-  server: 198.13.53.39
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: xxPVgbxguyYuVIml6Eh6ZGcDLO1z0OWKZXfDdUGFv1k
-    short-id: 7a7cc838
-  ws-opts:
-    path: /ws
-    headers:
-      Host: itunes.apple.com
 - type: vless
   uuid: c8c9b995-b4b9-4915-9c7d-dee94aa733ba
   name: 日本|@ripaojiedian
@@ -122,19 +151,9 @@ proxies:
     headers:
       Host: itunes.apple.com
 - type: vless
-  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
-  name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
-  server: 50.7.159.242
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: jp.reddotcorp.org
-  client-fingerprint: firefox
-- type: vless
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  name: 日本2|@ripaojiedian
-  server: 172.104.86.181
+  uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
+  name: 日本4|@ripaojiedian
+  server: 172.105.197.24
   port: 443
   udp: true
   network: ws
@@ -145,20 +164,6 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  server: 149.22.87.204
-  port: 443
-  udp: true
-- type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  server: 149.22.87.240
-  port: 443
-  udp: true
 - type: vless
   uuid: aff1b196-478c-425a-9403-7ea15d9aafdf
   name: 🇭🇰[www.v2nodes.com] vless-HK-1...
@@ -172,6 +177,16 @@ proxies:
     path: /487e07e6-2930-4e71-99b3-6792e5909f16fp=chrome
     headers:
       Host: hkg.kkp.us.ci
+- type: vless
+  uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
+  name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
+  server: 50.7.159.242
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: jp.reddotcorp.org
+  client-fingerprint: firefox
 - type: hysteria2
   password: Yuike2026cat
   name: '🇯🇵 日本 | JPN #4'
@@ -186,39 +201,41 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 日本4|@ripaojiedian
-  - 日本3|@ripaojiedian
-  - 日本1|@ripaojiedian
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 未知130
   - 🇯🇵_JP_日本_IPV4
-  - 🇯🇵JP-168.138.205.100-0245
+  - 🇯🇵JP-168.138.205.100-0237
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 🇯🇵[www.v2nodes.com] ss-JP-9223...
+  - 日本3|@ripaojiedian
   - 🇯🇵_JP_日本_IPV4 (2)
-  - 日本|@ripaojiedian
-  - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   - 日本2|@ripaojiedian
+  - 日本1|@ripaojiedian
   - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 日本|@ripaojiedian
+  - 日本4|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
+  - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   - '🇯🇵 日本 | JPN #4'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 日本4|@ripaojiedian
-  - 日本3|@ripaojiedian
-  - 日本1|@ripaojiedian
+  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 未知130
   - 🇯🇵_JP_日本_IPV4
-  - 🇯🇵JP-168.138.205.100-0245
+  - 🇯🇵JP-168.138.205.100-0237
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 🇯🇵[www.v2nodes.com] ss-JP-9223...
+  - 日本3|@ripaojiedian
   - 🇯🇵_JP_日本_IPV4 (2)
-  - 日本|@ripaojiedian
-  - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   - 日本2|@ripaojiedian
+  - 日本1|@ripaojiedian
   - 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  - 🇯🇵[www.v2nodes.com] ss-JP-1291...
+  - 日本|@ripaojiedian
+  - 日本4|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
+  - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
   - '🇯🇵 日本 | JPN #4'
 rules:
 - MATCH,SELECT
