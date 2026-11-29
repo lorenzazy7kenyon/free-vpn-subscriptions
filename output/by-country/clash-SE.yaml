@@ -11,19 +11,8 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
-  name: '🇸🇪 瑞典 | SWE #1'
-  server: 2.26.124.209
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: firefox
-- type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  name: '🏳[www.v2nodes.com] vless- #9'
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -31,16 +20,9 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
-  udp: true
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  name: '🏳[www.v2nodes.com] vless- #8'
+  name: '🏳[www.v2nodes.com] vless- #10'
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -49,23 +31,51 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知10
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
+  udp: true
+- type: hysteria2
+  password: 6345ee32-7b62-4584-902d-07cfe588a02e
+  name: 🇸🇪29@exclavevpn
+  server: 213.165.32.210
+  port: 8443
+  udp: true
+  sni: se-213-165-32-210.sslip.io
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - '🏳[www.v2nodes.com] vless- #9'
+  - '🏳[www.v2nodes.com] vless- #10'
+  - 未知10
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🏳[www.v2nodes.com] vless- #8'
+  - 🇸🇪29@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - '🏳[www.v2nodes.com] vless- #9'
+  - '🏳[www.v2nodes.com] vless- #10'
+  - 未知10
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🏳[www.v2nodes.com] vless- #8'
+  - 🇸🇪29@exclavevpn
 rules:
 - MATCH,SELECT

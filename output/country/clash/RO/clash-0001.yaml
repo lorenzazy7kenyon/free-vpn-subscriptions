@@ -21,17 +21,6 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  name: '🇮🇱 以色列 | ISR #1'
-  server: 13.141.36.63
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 4935e4t.de25.h1clayd.click
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,12 +28,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '🇮🇱 以色列 | ISR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '🇮🇱 以色列 | ISR #1'
 rules:
 - MATCH,SELECT

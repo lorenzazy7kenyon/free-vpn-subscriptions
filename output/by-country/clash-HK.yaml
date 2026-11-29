@@ -10,26 +10,12 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
-  name: 香港|@ripaojiedian
-  server: 216.236.51.44
-  port: 1891
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-71i.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-71i.pages.dev
 - type: vmess
   uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   alterId: 0
   cipher: auto
   network: ws
-  name: '🇭🇰 香港 | HKG #1'
+  name: 🇭🇰HK-47.244.120.197-0524
   server: 47.244.120.197
   port: 23026
   udp: true
@@ -59,17 +45,6 @@ proxies:
   udp: true
   ws-opts:
     path: /arki
-- type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: '🇭🇰 香港 | HKG #2'
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
 - type: vmess
   uuid: f23bb427c1f94373876c2f43e9f790f3
   alterId: 0
@@ -85,6 +60,31 @@ proxies:
     path: /ws-vmess
     headers:
       Host: wwafj5LHl6bI8aU9.v.3dns.vip
+- type: vless
+  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
+  name: 香港|@ripaojiedian
+  server: 216.236.51.44
+  port: 1891
+  udp: true
+  network: ws
+  tls: true
+  servername: senflarelink-node-71i.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: senflarelink-node-71i.pages.dev
+- type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  name: '🇭🇰 香港 | HKG #1'
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: chrome
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
@@ -114,13 +114,14 @@ proxies:
   tls: true
   servername: www.apple.com
   client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: AMok40FfaM+Ikwre16psBpVk6JHxsQZw
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  server: 209.248.57.105
-  port: 8388
+- type: hysteria2
+  password: ePPsH1bMFD
+  name: 🇭🇰 香港 | HKG
+  server: 23.141.172.229
+  port: 50541
   udp: true
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
 - type: hysteria2
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
   name: Tel-@ProxyMtAlpha🐻 8
@@ -130,47 +131,37 @@ proxies:
   sni: nas.aizhzo.com
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- type: hysteria2
-  password: ePPsH1bMFD
-  name: 🇭🇰 香港 | HKG
-  server: 23.141.172.229
-  port: 50541
-  udp: true
-  sni: is1-ssl.mzstatic.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 香港|@ripaojiedian
-  - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰HK-47.244.120.197-0524
   - 🇭🇰HK-47.244.120.197-5274
   - 🇭🇰HK-47.244.120.197-0523
-  - '🇭🇰 香港 | HKG #2'
   - HK2
+  - 香港|@ripaojiedian
+  - '🇭🇰 香港 | HKG #1'
   - 🇺🇸US-143.20.71.68-0196
   - 🇭🇰HK-156.245.232.239-5275
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
-  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  - Tel-@ProxyMtAlpha🐻 8
   - 🇭🇰 香港 | HKG
+  - Tel-@ProxyMtAlpha🐻 8
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 香港|@ripaojiedian
-  - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰HK-47.244.120.197-0524
   - 🇭🇰HK-47.244.120.197-5274
   - 🇭🇰HK-47.244.120.197-0523
-  - '🇭🇰 香港 | HKG #2'
   - HK2
+  - 香港|@ripaojiedian
+  - '🇭🇰 香港 | HKG #1'
   - 🇺🇸US-143.20.71.68-0196
   - 🇭🇰HK-156.245.232.239-5275
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
-  - 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  - Tel-@ProxyMtAlpha🐻 8
   - 🇭🇰 香港 | HKG
+  - Tel-@ProxyMtAlpha🐻 8
 rules:
 - MATCH,SELECT

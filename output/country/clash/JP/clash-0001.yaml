@@ -13,21 +13,14 @@ proxies:
 - type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
-  server: 149.22.87.204
-  port: 443
-  udp: true
-- type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
   name: 🇯🇵[www.v2nodes.com] ss-JP-9223...
   server: 149.22.87.241
   port: 443
   udp: true
 - type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  name: 日本3|@ripaojiedian
-  server: 139.162.91.182
+  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
+  name: 日本2|@ripaojiedian
+  server: 172.104.86.181
   port: 443
   udp: true
   network: ws
@@ -69,14 +62,21 @@ proxies:
 - type: ss
   cipher: aes-128-gcm
   password: shadowsocks
+  name: 🇯🇵[www.v2nodes.com] ss-JP-5141...
+  server: 149.22.87.204
+  port: 443
+  udp: true
+- type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
   name: 🇯🇵[www.v2nodes.com] ss-JP-1291...
   server: 149.22.87.240
   port: 443
   udp: true
 - type: vless
-  uuid: 010431f3-04f6-4404-a801-b93bf2e3c2b2
-  name: 日本2|@ripaojiedian
-  server: 172.104.86.181
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  name: 日本3|@ripaojiedian
+  server: 139.162.91.182
   port: 443
   udp: true
   network: ws
@@ -115,21 +115,6 @@ proxies:
   server: 47.245.40.193
   port: 5555
   udp: true
-- type: vmess
-  uuid: 1f01e389-fbcb-494c-e46a-210ec36329c2
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知29
-  server: 140.83.57.20
-  port: 13118
-  udp: true
-  tls: true
-  servername: sg.11160321.de5.net
-  ws-opts:
-    path: /
-    headers:
-      Host: sg.11160321.de5.net
 - type: vless
   uuid: 8840fac2-5361-4cb6-b887-cd1b95092394
   name: '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
@@ -146,33 +131,31 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
   - 🇯🇵[www.v2nodes.com] ss-JP-9223...
-  - 日本3|@ripaojiedian
+  - 日本2|@ripaojiedian
   - 日本|@ripaojiedian
   - 日本1|@ripaojiedian
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
   - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 日本2|@ripaojiedian
+  - 日本3|@ripaojiedian
   - 日本4|@ripaojiedian
   - 🇯🇵JP-168.138.205.100-0200
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 未知29
   - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
   - 🇯🇵[www.v2nodes.com] ss-JP-9223...
-  - 日本3|@ripaojiedian
+  - 日本2|@ripaojiedian
   - 日本|@ripaojiedian
   - 日本1|@ripaojiedian
+  - 🇯🇵[www.v2nodes.com] ss-JP-5141...
   - 🇯🇵[www.v2nodes.com] ss-JP-1291...
-  - 日本2|@ripaojiedian
+  - 日本3|@ripaojiedian
   - 日本4|@ripaojiedian
   - 🇯🇵JP-168.138.205.100-0200
   - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - 未知29
   - '🇯🇵[www.v2nodes.com] vless-JP-1... #1'
 rules:
 - MATCH,SELECT

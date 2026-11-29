@@ -10,9 +10,30 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: '🇩🇪 德国 | DEU #4'
+  server: 47.254.143.169
+  port: 443
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
+  server: 8.211.56.98
+  port: 443
+  udp: true
+- type: trojan
+  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
+  name: 🏳[www.v2nodes.com] trojan-
+  server: 193.108.119.78
+  port: 443
+  udp: true
+  sni: 193.108.119.78
 - type: vless
   uuid: adcaa148-7c66-4282-a81a-99ec8afa029d
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
   server: 82.118.19.153
   port: 443
   udp: true
@@ -22,47 +43,19 @@ proxies:
   servername: www.cloudflare.com
   client-fingerprint: chrome
 - type: vless
-  uuid: 9000a7f3-df2a-49a8-ae56-3e7777bd32f7
-  name: '🏳[www.v2nodes.com] vless- #2'
-  server: 109.248.17.252
-  port: 443
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  name: '🏳[www.v2nodes.com] vless- #3'
+  server: 185.125.50.21
+  port: 2053
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: v4.clequinix.globalinetforallalwaysandneverbanyoubelieveme.com
+  servername: 185.125.50.21
   client-fingerprint: firefox
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知143
-  server: 13.140.28.46
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  server: 8.211.56.98
-  port: 443
-  udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: '🇩🇪 德国 | DEU #1'
-  server: 47.254.143.169
-  port: 443
-  udp: true
 - type: vless
   uuid: 3af3f8f0-569f-4dd3-be99-2ef4bfe7867c
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   server: 185.134.203.106
   port: 443
   udp: true
@@ -74,80 +67,31 @@ proxies:
 - type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
   server: 47.254.170.95
   port: 443
   udp: true
-- type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知113
-  server: 193.108.117.54
-  port: 443
-  udp: true
-  tls: true
-  servername: aidrivercat.org
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: aidrivercat.org
-- type: trojan
-  password: 0ab6c98dae3b48e8b9c4a776b6c9c19a
-  name: 🏳[www.v2nodes.com] trojan-
-  server: 193.108.119.78
-  port: 443
-  udp: true
-  sni: 193.108.119.78
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知53
-  server: 111.88.74.167
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  server: 185.125.50.21
-  port: 2053
+  uuid: 9000a7f3-df2a-49a8-ae56-3e7777bd32f7
+  name: '🏳[www.v2nodes.com] vless- #2'
+  server: 109.248.17.252
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
+  network: grpc
   tls: true
-  servername: 185.125.50.21
+  servername: v4.clequinix.globalinetforallalwaysandneverbanyoubelieveme.com
   client-fingerprint: firefox
-- type: vmess
-  uuid: 7209d7ee-cfd0-46c0-a580-d92e2f0c801c
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知140
-  server: 167.233.242.189
-  port: 80
-  udp: true
-- type: vmess
-  uuid: 2ea9a4c4-820d-4c78-9bca-e86ec65a89da
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知39
-  server: 176.9.199.190
-  port: 44602
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: 1z5d6C3-0ZJ5pkhfYunAJg
+  name: '🇩🇪 德国 | DEU #10'
+  server: 204.174.100.19
+  port: 1032
   udp: true
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
-  name: 🇩🇪DE-57.129.113.16-0172
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
   server: 57.129.113.16
   port: 8388
   udp: true
@@ -160,15 +104,6 @@ proxies:
   sni: de2.jey.cc.cd
   skip-cert-verify: true
 - type: hysteria2
-  password: 5s7qa8f78hznlw8g
-  name: '@B2Hub'
-  server: 3.120.145.15
-  port: 41018
-  udp: true
-  sni: quotes.ali-khamenei.world
-  obfs: salamander
-  obfs-password: v0qq015d7c8zgzu7
-- type: hysteria2
   password: KevinZakarian
   name: 🩵+@Azarakhsh_Proxy+🩷
   server: 179.61.132.96
@@ -178,49 +113,50 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: KevinZakarian
+- type: hysteria2
+  password: 5s7qa8f78hznlw8g
+  name: '@B2Hub'
+  server: 3.120.145.15
+  port: 41018
+  udp: true
+  sni: quotes.ali-khamenei.world
+  obfs: salamander
+  obfs-password: v0qq015d7c8zgzu7
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
-  - '🏳[www.v2nodes.com] vless- #2'
-  - 未知143
+  - '🇩🇪 德国 | DEU #4'
   - 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  - '🇩🇪 德国 | DEU #1'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  - 未知113
   - 🏳[www.v2nodes.com] trojan-
-  - 未知53
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  - 未知140
-  - 未知39
-  - 🇩🇪DE-57.129.113.16-0172
+  - '🏳[www.v2nodes.com] vless- #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - '🏳[www.v2nodes.com] vless- #2'
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - '&obfs=salamander&obfs-password=Telegram@vpnjey#️⃣31@oneclickvpnkeys'
-  - '@B2Hub'
   - 🩵+@Azarakhsh_Proxy+🩷
+  - '@B2Hub'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
-  - '🏳[www.v2nodes.com] vless- #2'
-  - 未知143
+  - '🇩🇪 德国 | DEU #4'
   - 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  - '🇩🇪 德国 | DEU #1'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  - 未知113
   - 🏳[www.v2nodes.com] trojan-
-  - 未知53
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  - 未知140
-  - 未知39
-  - 🇩🇪DE-57.129.113.16-0172
+  - '🏳[www.v2nodes.com] vless- #3'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  - '🏳[www.v2nodes.com] vless- #2'
+  - '🇩🇪 德国 | DEU #10'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - '&obfs=salamander&obfs-password=Telegram@vpnjey#️⃣31@oneclickvpnkeys'
-  - '@B2Hub'
   - 🩵+@Azarakhsh_Proxy+🩷
+  - '@B2Hub'
 rules:
 - MATCH,SELECT
