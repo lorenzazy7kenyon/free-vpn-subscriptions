@@ -10,6 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇩🇪 德国 | DEU
+  server: 109.94.164.74
+  port: 2080
+  udp: true
+- type: vmess
+  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇩🇪 德国 | DEU 9
+  server: 109.94.164.74
+  port: 2080
+  udp: true
 - type: hysteria2
   password: lnka8ow0rcib39r1
   name: '@MigMigVPNSHOP'
@@ -32,12 +50,16 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 9
   - '@MigMigVPNSHOP'
   - '@OutlineReleasedKey #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 9
   - '@MigMigVPNSHOP'
   - '@OutlineReleasedKey #2'
 rules:

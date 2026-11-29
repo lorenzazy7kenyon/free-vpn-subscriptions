@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
+  udp: true
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
@@ -22,7 +29,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  name: '🏳[www.v2nodes.com] vless- #9'
+  name: '🏳[www.v2nodes.com] vless- #8'
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -31,13 +38,6 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #11'
-  server: 138.199.55.243
-  port: 19999
-  udp: true
 - type: hysteria2
   password: d4ca9415f0eac7897472e1e5b86d2e96
   name: 🇳🇱24@exclavevpn
@@ -46,23 +46,32 @@ proxies:
   udp: true
   sni: promo.betust.net
   skip-cert-verify: true
+- type: hysteria2
+  password: b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01
+  name: 🇸🇪233376 | ⚡️Telegram = t.me/L...
+  server: 172.232.136.76
+  port: 31443
+  udp: true
+  sni: ''
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🏳[www.v2nodes.com] vless- #9'
-  - '🏳[www.v2nodes.com] ss- #11'
+  - '🏳[www.v2nodes.com] vless- #8'
   - 🇳🇱24@exclavevpn
+  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - '🏳[www.v2nodes.com] vless- #9'
-  - '🏳[www.v2nodes.com] ss- #11'
+  - '🏳[www.v2nodes.com] vless- #8'
   - 🇳🇱24@exclavevpn
+  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
 rules:
 - MATCH,SELECT
