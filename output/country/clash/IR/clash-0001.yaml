@@ -11,23 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
-  network: tcp
-  name: 🇩🇪 德国 | DEU
-  server: 109.94.164.74
-  port: 2080
+  network: ws
+  name: 未知127
+  server: 185.143.234.120
+  port: 80
   udp: true
-- type: vmess
-  uuid: b7e3e8af-d1ca-45da-a95f-8b9ad77398b1
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇩🇪 德国 | DEU 9
-  server: 109.94.164.74
-  port: 2080
+  ws-opts:
+    path: /graphql
+    headers:
+      Host: koochehpas.com
+- type: hysteria2
+  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  name: '@OutlineReleasedKey #2'
+  server: 94.183.164.119
+  port: 24403
   udp: true
+  sni: docs.blog-forme.ru
 - type: hysteria2
   password: lnka8ow0rcib39r1
   name: '@MigMigVPNSHOP'
@@ -37,30 +39,21 @@ proxies:
   sni: 204.10.192.224
   obfs: salamander
   obfs-password: 4cti8h1yscdte7jk
-- type: hysteria2
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  name: '@OutlineReleasedKey #2'
-  server: 94.183.164.119
-  port: 24403
-  udp: true
-  sni: docs.blog-forme.ru
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU
-  - 🇩🇪 德国 | DEU 9
-  - '@MigMigVPNSHOP'
+  - 未知127
   - '@OutlineReleasedKey #2'
+  - '@MigMigVPNSHOP'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU
-  - 🇩🇪 德国 | DEU 9
-  - '@MigMigVPNSHOP'
+  - 未知127
   - '@OutlineReleasedKey #2'
+  - '@MigMigVPNSHOP'
 rules:
 - MATCH,SELECT

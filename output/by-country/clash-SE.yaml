@@ -10,13 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
+- type: vless
+  uuid: 848951d4-c5a5-484c-897d-d777929bcdc2
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 2.26.124.209
+  port: 443
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: firefox
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
@@ -27,6 +31,13 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
+  udp: true
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   name: '🏳[www.v2nodes.com] vless- #8'
@@ -38,40 +49,23 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- type: hysteria2
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  name: 🇳🇱24@exclavevpn
-  server: 50.7.38.243
-  port: 443
-  udp: true
-  sni: promo.betust.net
-  skip-cert-verify: true
-- type: hysteria2
-  password: b30a65eb02a5574777e74d752169bfcdbbde5da18317119f12d2f8404cd31e01
-  name: 🇸🇪233376 | ⚡️Telegram = t.me/L...
-  server: 172.232.136.76
-  port: 31443
-  udp: true
-  sni: ''
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🇸🇪 瑞典 | SWE #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '🏳[www.v2nodes.com] vless- #8'
-  - 🇳🇱24@exclavevpn
-  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🇸🇪 瑞典 | SWE #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '🏳[www.v2nodes.com] vless- #8'
-  - 🇳🇱24@exclavevpn
-  - 🇸🇪233376 | ⚡️Telegram = t.me/L...
 rules:
 - MATCH,SELECT

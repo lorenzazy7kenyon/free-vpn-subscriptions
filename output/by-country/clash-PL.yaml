@@ -11,19 +11,8 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  server: 82.118.22.161
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- type: vless
   uuid: d7121b33-e335-4921-bb00-4c0b157e7fc1
-  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
+  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   server: 94.183.167.172
   port: 443
   udp: true
@@ -32,16 +21,16 @@ proxies:
   servername: s8k4.scan-cdn.com
   client-fingerprint: chrome
 - type: vless
-  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
-  server: 150.251.113.34
+  server: 82.118.22.161
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
   servername: www.cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: safari
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,14 +38,12 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
 rules:
 - MATCH,SELECT

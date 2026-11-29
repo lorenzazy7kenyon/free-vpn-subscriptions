@@ -11,26 +11,43 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 4970c1cd-13e1-498a-920a-61d07be2fa65
-  name: 🇱🇺[www.v2nodes.com] vless-LU-1...
-  server: 107.189.7.176
-  port: 32752
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  name: 🇱🇺 卢森堡 | LUX
+  server: 85.234.84.227
+  port: 443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
+  servername: wargaming.net
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: Mxaw6zfHftkK1NBLqLKGTQ9NQjCcWSY4eHLSJGzI3Xc
+    short-id: c28fef206ef396db
+- type: vless
+  uuid: 12755d63-ea77-4c60-ad26-0d83ae7a2fed
+  name: '🇱🇺 卢森堡 | LUX #1'
+  server: 85.234.84.227
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: wargaming.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇺[www.v2nodes.com] vless-LU-1...
+  - 🇱🇺 卢森堡 | LUX
+  - '🇱🇺 卢森堡 | LUX #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇱🇺[www.v2nodes.com] vless-LU-1...
+  - 🇱🇺 卢森堡 | LUX
+  - '🇱🇺 卢森堡 | LUX #1'
 rules:
 - MATCH,SELECT

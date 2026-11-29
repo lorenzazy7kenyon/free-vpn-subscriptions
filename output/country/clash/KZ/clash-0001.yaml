@@ -12,8 +12,30 @@ dns:
 proxies:
 - type: vless
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  name: '🇩🇪 德国 | DEU #14'
+  name: 🇺🇸 美国 | USA
+  server: 196.198.111.173
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+- type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  name: '🇩🇪 德国 | DEU #15'
   server: 196.198.111.166
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+- type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  name: '🇺🇸 美国 | USA #15'
+  server: 196.198.111.173
   port: 8443
   udp: true
   flow: xtls-rprx-vision
@@ -32,19 +54,36 @@ proxies:
   tls: true
   servername: usr-6b09ce88-api-v3.alcors.net
   client-fingerprint: firefox
+- type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知102
+  server: 38.107.234.57
+  port: 80
+  udp: true
+  ws-opts:
+    path: /vmess/
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪 德国 | DEU #14'
+  - 🇺🇸 美国 | USA
+  - '🇩🇪 德国 | DEU #15'
+  - '🇺🇸 美国 | USA #15'
   - 🇩🇪 德国 | DEU
+  - 未知102
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪 德国 | DEU #14'
+  - 🇺🇸 美国 | USA
+  - '🇩🇪 德国 | DEU #15'
+  - '🇺🇸 美国 | USA #15'
   - 🇩🇪 德国 | DEU
+  - 未知102
 rules:
 - MATCH,SELECT

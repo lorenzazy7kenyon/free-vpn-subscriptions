@@ -10,19 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: '🇭🇰 香港 | HKG #2'
-  server: 47.244.120.197
-  port: 23026
-  udp: true
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
 - type: vless
   uuid: e9923122-5d88-43f1-8548-5771d7750ef5
   name: 香港|@ripaojiedian
@@ -38,11 +25,35 @@ proxies:
     headers:
       Host: senflarelink-node-71i.pages.dev
 - type: vmess
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   alterId: 0
   cipher: auto
   network: ws
   name: '🇭🇰 香港 | HKG #1'
+  server: 47.244.120.197
+  port: 23026
+  udp: true
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
+- type: vmess
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-47.244.120.197-5274
+  server: 47.244.120.197
+  port: 36703
+  udp: true
+  ws-opts:
+    path: /arki?ed=2048
+- type: vmess
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-47.244.120.197-0523
   server: 47.244.120.197
   port: 36703
   udp: true
@@ -50,7 +61,7 @@ proxies:
     path: /arki
 - type: vless
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: '🇭🇰 香港 | HKG #1'
+  name: '🇭🇰 香港 | HKG #2'
   server: 8.217.1.203
   port: 8443
   udp: true
@@ -64,31 +75,34 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: HK3
-  server: 47.243.194.125
+  name: HK2
+  server: 47.243.80.106
   port: 443
   udp: true
   tls: true
-  servername: nycqg19zkwacpm1b.v.3dns.vip
+  servername: wwafj5LHl6bI8aU9.v.3dns.vip
   ws-opts:
     path: /ws-vmess
     headers:
-      Host: nycqg19zkwacpm1b.v.3dns.vip
+      Host: wwafj5LHl6bI8aU9.v.3dns.vip
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
+  name: 🇺🇸US-143.20.71.68-0196
+  server: 143.20.71.68
+  port: 28014
+  udp: true
 - type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   alterId: 0
   cipher: auto
   network: ws
-  name: '🇭🇰 香港 | HKG #3'
-  server: 47.86.90.31
-  port: 443
+  name: 🇭🇰HK-156.245.232.239-5275
+  server: 156.245.232.239
+  port: 35043
   udp: true
-  tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
   ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
+    path: /
 - type: vless
   uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
   name: 🇭🇰[www.v2nodes.com] vless-HK-1...
@@ -107,13 +121,6 @@ proxies:
   server: 209.248.57.105
   port: 8388
   udp: true
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: abc62f00-95a8-4c2e-a85d-36a2cdc977da
-  name: '🏳[www.v2nodes.com] ss- #6'
-  server: 143.20.71.68
-  port: 28014
-  udp: true
 - type: hysteria2
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
   name: Tel-@ProxyMtAlpha🐻 8
@@ -123,35 +130,47 @@ proxies:
   sni: nas.aizhzo.com
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- type: hysteria2
+  password: ePPsH1bMFD
+  name: 🇭🇰 香港 | HKG
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇭🇰 香港 | HKG #2'
   - 香港|@ripaojiedian
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #1'
-  - HK3
-  - '🇭🇰 香港 | HKG #3'
+  - 🇭🇰HK-47.244.120.197-5274
+  - 🇭🇰HK-47.244.120.197-0523
+  - '🇭🇰 香港 | HKG #2'
+  - HK2
+  - 🇺🇸US-143.20.71.68-0196
+  - 🇭🇰HK-156.245.232.239-5275
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
   - 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  - '🏳[www.v2nodes.com] ss- #6'
   - Tel-@ProxyMtAlpha🐻 8
+  - 🇭🇰 香港 | HKG
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇭🇰 香港 | HKG #2'
   - 香港|@ripaojiedian
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #1'
-  - HK3
-  - '🇭🇰 香港 | HKG #3'
+  - 🇭🇰HK-47.244.120.197-5274
+  - 🇭🇰HK-47.244.120.197-0523
+  - '🇭🇰 香港 | HKG #2'
+  - HK2
+  - 🇺🇸US-143.20.71.68-0196
+  - 🇭🇰HK-156.245.232.239-5275
   - 🇭🇰[www.v2nodes.com] vless-HK-1...
   - 🇭🇰[www.v2nodes.com] ss-HK-1621...
-  - '🏳[www.v2nodes.com] ss- #6'
   - Tel-@ProxyMtAlpha🐻 8
+  - 🇭🇰 香港 | HKG
 rules:
 - MATCH,SELECT

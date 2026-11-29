@@ -10,14 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: hysteria2
-  password: 9a9f167d-b461-466f-be50-f0ffd598a6f8
+- type: vless
+  uuid: ee77291e-68c9-4eb8-8da0-53fe8350077d
   name: '🇧🇬 保加利亚 | BGR #1'
-  server: 87.121.112.83
-  port: 443
+  server: 185.120.136.187
+  port: 8443
   udp: true
-  sni: bulghys.live
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: bunny.net
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
