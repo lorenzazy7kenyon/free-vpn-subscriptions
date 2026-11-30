@@ -20,35 +20,32 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #7'
+  server: 151.241.19.29
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇳🇱[www.v2nodes.com] ss-NL-1614...
   server: 151.241.19.36
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  server: 151.241.19.29
-  port: 19999
-  udp: true
 - type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  uuid: 1f01e389-fbcb-494c-e46a-210ec36329c2
   alterId: 0
   cipher: auto
-  network: tcp
-  name: 未知67
-  server: 151.241.19.44
-  port: 1270
+  network: ws
+  name: 未知140
+  server: 140.83.57.20
+  port: 13118
   udp: true
   tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  server: 198.244.202.215
-  port: 19999
-  udp: true
+  servername: sg.11160321.de5.net
+  ws-opts:
+    path: /
+    headers:
+      Host: sg.11160321.de5.net
 - type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   name: '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
@@ -63,7 +60,7 @@ proxies:
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  name: '🏳[www.v2nodes.com] ss- #11'
   server: 102.37.156.224
   port: 443
   udp: true
@@ -74,22 +71,20 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - '🏳[www.v2nodes.com] ss- #7'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 未知67
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 未知140
   - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🏳[www.v2nodes.com] ss- #11'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - '🏳[www.v2nodes.com] ss- #7'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 未知67
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 未知140
   - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🏳[www.v2nodes.com] ss- #11'
 rules:
 - MATCH,SELECT

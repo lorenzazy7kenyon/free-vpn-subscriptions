@@ -10,6 +10,21 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知85
+  server: 145.63.134.175
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 - type: vless
   uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
@@ -21,17 +36,48 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: safari
+- type: vless
+  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
+  name: 🇫🇷 法国 | FRA
+  server: 2.152.87.3
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.yandex.ru
+  client-fingerprint: safari
+  reality-opts:
+    public-key: XF5dvyMrhWlKGN_zMsxwkWTsGQVkQgljpEUZmZLKuBA
+    short-id: 97b0c351
+- type: vless
+  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
+  name: '🇫🇷 法国 | FRA #1'
+  server: 2.152.87.3
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.yandex.ru
+  client-fingerprint: safari
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知85
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - 🇫🇷 法国 | FRA
+  - '🇫🇷 法国 | FRA #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知85
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - 🇫🇷 法国 | FRA
+  - '🇫🇷 法国 | FRA #1'
 rules:
 - MATCH,SELECT

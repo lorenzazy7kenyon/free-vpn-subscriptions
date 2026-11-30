@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   server: 84.235.244.108
   port: 22573
   udp: true
@@ -23,7 +23,7 @@ proxies:
       Host: uae.unixzone.us
 - type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  name: 🏳[www.v2nodes.com] vless-
+  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -32,6 +32,21 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
+- type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '@VPsave #2'
+  server: 128.254.186.222
+  port: 13337
+  udp: true
+  sni: mother-earth.fyi
+- type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: 📲12@oneclickvpnkeys
+  server: 128.254.186.82
+  port: 13337
+  udp: true
+  sni: 127.0.0.1
+  skip-cert-verify: true
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   name: '@OutlineReleasedKey #5'
@@ -60,46 +75,31 @@ proxies:
   port: 13337
   udp: true
   sni: mother-earth.fyi
-- type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 📲12@oneclickvpnkeys
-  server: 128.254.186.82
-  port: 13337
-  udp: true
-  sni: 127.0.0.1
-  skip-cert-verify: true
-- type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@VPsave #2'
-  server: 128.254.186.222
-  port: 13337
-  udp: true
-  sni: mother-earth.fyi
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - 🏳[www.v2nodes.com] vless-
+  - '@VPsave #2'
+  - 📲12@oneclickvpnkeys
   - '@OutlineReleasedKey #5'
   - '#️⃣11@oneclickvpnkeys'
   - '#️⃣3@oneclickvpnkeys'
   - 📲13@oneclickvpnkeys
-  - 📲12@oneclickvpnkeys
-  - '@VPsave #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - 🏳[www.v2nodes.com] vless-
+  - '@VPsave #2'
+  - 📲12@oneclickvpnkeys
   - '@OutlineReleasedKey #5'
   - '#️⃣11@oneclickvpnkeys'
   - '#️⃣3@oneclickvpnkeys'
   - 📲13@oneclickvpnkeys
-  - 📲12@oneclickvpnkeys
-  - '@VPsave #2'
 rules:
 - MATCH,SELECT

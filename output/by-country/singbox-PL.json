@@ -1,6 +1,27 @@
 {
   "outbounds": [
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "145.63.134.175",
+      "server_port": 443,
+      "tag": "未知85",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "renderer-stream-2-62.mirra.now"
+      },
+      "transport": {
+        "headers": {
+          "Host": "renderer-stream-2-62.mirra.now"
+        },
+        "path": "/api/v1/gpu-stream/socket",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "82.118.22.161",
       "server_port": 443,
@@ -18,9 +39,51 @@
       "uuid": "05488656-d4bf-4634-8b2e-e4ff5a56c7e2"
     },
     {
+      "flow": "xtls-rprx-vision",
+      "server": "2.152.87.3",
+      "server_port": 2053,
+      "tag": "🇫🇷 法国 | FRA",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "XF5dvyMrhWlKGN_zMsxwkWTsGQVkQgljpEUZmZLKuBA",
+          "short_id": "97b0c351"
+        },
+        "server_name": "www.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "type": "vless",
+      "uuid": "c749851d-0872-5c91-9454-42e3519ec1e8"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "2.152.87.3",
+      "server_port": 2053,
+      "tag": "🇫🇷 法国 | FRA #1",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.yandex.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "safari"
+        }
+      },
+      "type": "vless",
+      "uuid": "c749851d-0872-5c91-9454-42e3519ec1e8"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "🇵🇱[www.v2nodes.com] vless-PL-1... #1"
+        "未知85",
+        "🇵🇱[www.v2nodes.com] vless-PL-1... #1",
+        "🇫🇷 法国 | FRA",
+        "🇫🇷 法国 | FRA #1"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +92,10 @@
     {
       "outbounds": [
         "auto",
-        "🇵🇱[www.v2nodes.com] vless-PL-1... #1"
+        "未知85",
+        "🇵🇱[www.v2nodes.com] vless-PL-1... #1",
+        "🇫🇷 法国 | FRA",
+        "🇫🇷 法国 | FRA #1"
       ],
       "tag": "select",
       "type": "selector"

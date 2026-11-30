@@ -12,11 +12,24 @@ dns:
 proxies:
 - type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  name: '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
+  name: '🇻🇳[www.v2nodes.com] vless-VN-1... #2'
   server: 150.95.109.109
   port: 2086
   udp: true
   network: tcp
+- type: vless
+  uuid: 2144e802-a64f-4261-af53-41309fee1d99
+  name: '🇻🇳 越南 | VNM #1'
+  server: 221.133.21.135
+  port: 8444
+  udp: true
+  network: ws
+  tls: true
+  servername: www.bing.com
+  ws-opts:
+    path: /tkfp=chrome
+    headers:
+      Host: 221.133.21.135
 - type: vless
   uuid: 2144e802-a64f-4261-af53-41309fee1d99
   name: 🇻🇳 越南 | VNM
@@ -31,34 +44,21 @@ proxies:
     path: /tk
     headers:
       Host: 221.133.21.135
-- type: vless
-  uuid: 2144e802-a64f-4261-af53-41309fee1d99
-  name: '🇻🇳 越南 | VNM #1'
-  server: 221.133.21.135
-  port: 8444
-  udp: true
-  network: ws
-  tls: true
-  servername: www.bing.com
-  ws-opts:
-    path: /tkfp=chrome
-    headers:
-      Host: 221.133.21.135
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  - 🇻🇳 越南 | VNM
+  - '🇻🇳[www.v2nodes.com] vless-VN-1... #2'
   - '🇻🇳 越南 | VNM #1'
+  - 🇻🇳 越南 | VNM
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇻🇳[www.v2nodes.com] vless-VN-1... #1'
-  - 🇻🇳 越南 | VNM
+  - '🇻🇳[www.v2nodes.com] vless-VN-1... #2'
   - '🇻🇳 越南 | VNM #1'
+  - 🇻🇳 越南 | VNM
 rules:
 - MATCH,SELECT

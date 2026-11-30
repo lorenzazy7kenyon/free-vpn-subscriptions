@@ -10,6 +10,32 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 6c168fcc-2231-4f3b-8c1e-f6391692df4a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知134
+  server: 185.146.173.59
+  port: 443
+  udp: true
+  tls: true
+  servername: hms02.fxiaomi.sbs
+  ws-opts:
+    path: /link
+    headers:
+      Host: hms02.fxiaomi.sbs
+- type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  server: 5.178.109.174
+  port: 14430
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
@@ -23,32 +49,10 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  name: '🏳[www.v2nodes.com] ss- #10'
   server: 138.199.55.243
   port: 19999
   udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知10
-  server: 62.93.166.184
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  name: '🏳[www.v2nodes.com] vless- #10'
-  server: 5.178.109.174
-  port: 14430
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
 - type: hysteria2
   password: 6345ee32-7b62-4584-902d-07cfe588a02e
   name: 🇸🇪29@exclavevpn
@@ -63,19 +67,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知134
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 未知10
-  - '🏳[www.v2nodes.com] vless- #10'
+  - '🏳[www.v2nodes.com] ss- #10'
   - 🇸🇪29@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知134
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 未知10
-  - '🏳[www.v2nodes.com] vless- #10'
+  - '🏳[www.v2nodes.com] ss- #10'
   - 🇸🇪29@exclavevpn
 rules:
 - MATCH,SELECT
