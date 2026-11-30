@@ -11,18 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 57a3fb3c-5788-4777-933e-882dd22f5b82
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
   name: 🇮🇪 爱尔兰 | IRL
-  server: 83.141.73.252
+  server: 83.141.70.167
   port: 443
   udp: true
-  network: xhttp
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: bfb3f7x.nl13.h1clayd.click
-  client-fingerprint: firefox
+  servername: ch.primarymaster.online
+  client-fingerprint: chrome
   reality-opts:
-    public-key: hLLpX2tIyVWm1rIVVXa_UsCjSOA_p-vIJZNIuPel6RA
-    short-id: 679c0122c53ebd6d
+    public-key: rS6r3PZQHZp31tnOmJAuCme4xJgsak_JsZ5hTPwpuiY
+    short-id: 8b8dd8a1c0c468d3
+- type: vless
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  name: '🇮🇪 爱尔兰 | IRL #1'
+  server: 83.141.70.167
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: ch.primarymaster.online
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -30,10 +42,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇮🇪 爱尔兰 | IRL
+  - '🇮🇪 爱尔兰 | IRL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇮🇪 爱尔兰 | IRL
+  - '🇮🇪 爱尔兰 | IRL #1'
 rules:
 - MATCH,SELECT

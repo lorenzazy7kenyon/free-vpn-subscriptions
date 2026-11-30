@@ -11,14 +11,12 @@ dns:
   - 8.8.8.8
 proxies:
 - type: hysteria2
-  password: 321nvgmzfacmersy
-  name: '@meliproxyy'
-  server: 81.12.32.46
-  port: 2083
+  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
+  name: '@OutlineReleasedKey #1'
+  server: 94.183.164.119
+  port: 24403
   udp: true
-  sni: 136.148.64.82
-  obfs: salamander
-  obfs-password: 3vyzxpppehyn814c
+  sni: docs.blog-forme.ru
 - type: hysteria2
   password: lnka8ow0rcib39r1
   name: '@MigMigVPNSHOP'
@@ -29,27 +27,29 @@ proxies:
   obfs: salamander
   obfs-password: 4cti8h1yscdte7jk
 - type: hysteria2
-  password: 549766c3-fa5f-471e-8031-ffc1f8d5064f
-  name: '@OutlineReleasedKey #1'
-  server: 94.183.164.119
-  port: 24403
+  password: 321nvgmzfacmersy
+  name: '@meliproxyy'
+  server: 81.12.32.46
+  port: 2083
   udp: true
-  sni: docs.blog-forme.ru
+  sni: 136.148.64.82
+  obfs: salamander
+  obfs-password: 3vyzxpppehyn814c
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '@meliproxyy'
-  - '@MigMigVPNSHOP'
   - '@OutlineReleasedKey #1'
+  - '@MigMigVPNSHOP'
+  - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '@meliproxyy'
-  - '@MigMigVPNSHOP'
   - '@OutlineReleasedKey #1'
+  - '@MigMigVPNSHOP'
+  - '@meliproxyy'
 rules:
 - MATCH,SELECT

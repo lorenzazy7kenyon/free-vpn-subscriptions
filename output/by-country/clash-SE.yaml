@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🏳[www.v2nodes.com] vless- #9'
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   server: 138.124.86.230
   port: 48115
   udp: true
@@ -20,17 +20,13 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: vless
-  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  name: '🏳[www.v2nodes.com] vless- #10'
-  server: 5.178.109.174
-  port: 14430
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
   udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 5.178.109.174
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,13 +38,17 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
+- type: vless
+  uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
+  name: '🏳[www.v2nodes.com] vless- #10'
+  server: 5.178.109.174
+  port: 14430
   udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 5.178.109.174
 - type: hysteria2
   password: 6345ee32-7b62-4584-902d-07cfe588a02e
   name: 🇸🇪29@exclavevpn
@@ -63,19 +63,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] vless- #9'
-  - '🏳[www.v2nodes.com] vless- #10'
-  - 未知10
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 未知10
+  - '🏳[www.v2nodes.com] vless- #10'
   - 🇸🇪29@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] vless- #9'
-  - '🏳[www.v2nodes.com] vless- #10'
-  - 未知10
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 未知10
+  - '🏳[www.v2nodes.com] vless- #10'
   - 🇸🇪29@exclavevpn
 rules:
 - MATCH,SELECT
