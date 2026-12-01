@@ -10,21 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知134
-  server: 195.85.23.225
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
   uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
   name: 🇪🇸 西班牙 | ESP
@@ -35,19 +20,20 @@ proxies:
   tls: true
   servername: node43.lmdscdn.ru
   client-fingerprint: edge
+  reality-opts:
+    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
+    short-id: c5548af15927b698
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知134
   - 🇪🇸 西班牙 | ESP
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知134
   - 🇪🇸 西班牙 | ESP
 rules:
 - MATCH,SELECT
