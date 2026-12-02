@@ -32,6 +32,30 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- type: hysteria2
+  password: gf1
+  name: '@VPsave'
+  server: 185.156.44.99
+  port: 443
+  udp: true
+  sni: speedtest.tinkoff.ru
+  skip-cert-verify: true
+- type: hysteria2
+  password: Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0
+  name: 🇷🇴234388 | ⚡️Telegram = t.me/L...
+  server: 85.204.107.178
+  port: 8080
+  udp: true
+  sni: hopp-romania-new.roxa.org
+  skip-cert-verify: true
+- type: hysteria2
+  password: Jz40_mIJ934vK0_k9D3jz92_Vx48q_GHa1_sz0
+  name: 🇷🇴234390 | ⚡️Telegram = t.me/L...
+  server: 85.204.107.181
+  port: 8080
+  udp: true
+  sni: hopp-romania-new.roxa.org
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -40,11 +64,17 @@ proxy-groups:
   proxies:
   - 🇮🇱[www.v2nodes.com] vless-IL-1...
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - '@VPsave'
+  - 🇷🇴234388 | ⚡️Telegram = t.me/L...
+  - 🇷🇴234390 | ⚡️Telegram = t.me/L...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇮🇱[www.v2nodes.com] vless-IL-1...
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - '@VPsave'
+  - 🇷🇴234388 | ⚡️Telegram = t.me/L...
+  - 🇷🇴234390 | ⚡️Telegram = t.me/L...
 rules:
 - MATCH,SELECT

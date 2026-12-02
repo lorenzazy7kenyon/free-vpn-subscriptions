@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
   server: 196.196.148.76
   port: 443
   udp: true
@@ -21,17 +21,30 @@ proxies:
   tls: true
   servername: 8a2e72t.nl20.h1clayd.shop
   client-fingerprint: firefox
+- type: vless
+  uuid: cc7e05d4-33de-4fc5-862b-391484e5ae28
+  name: '🇬🇪 GE_78 #1'
+  server: 196.196.148.211
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 6583f4t.ge2.h1clayd.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
+  - '🇬🇪 GE_78 #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #3'
+  - '🇬🇪 GE_78 #1'
 rules:
 - MATCH,SELECT

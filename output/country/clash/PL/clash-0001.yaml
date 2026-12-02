@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知85
+  name: 未知81
   server: 145.63.134.175
   port: 443
   udp: true
@@ -26,58 +26,38 @@ proxies:
     headers:
       Host: renderer-stream-2-62.mirra.now
 - type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  server: 82.118.22.161
+  uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
+  name: 🇩🇪 德国 | DEU
+  server: 13.143.167.51
   port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
+  network: xhttp
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- type: vless
-  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
-  name: 🇫🇷 法国 | FRA
-  server: 2.152.87.3
-  port: 2053
+  servername: de3.vpsphones.site
+  client-fingerprint: edge
+- type: hysteria2
+  password: YutbgyXL1mGaSlBXDoEucWvYbrDCINgUcQ6R6_At5Pjr2xCc
+  name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑
+  server: 45.192.12.93
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.yandex.ru
-  client-fingerprint: safari
-  reality-opts:
-    public-key: XF5dvyMrhWlKGN_zMsxwkWTsGQVkQgljpEUZmZLKuBA
-    short-id: 97b0c351
-- type: vless
-  uuid: c749851d-0872-5c91-9454-42e3519ec1e8
-  name: '🇫🇷 法国 | FRA #1'
-  server: 2.152.87.3
-  port: 2053
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.yandex.ru
-  client-fingerprint: safari
+  sni: ''
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知85
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
+  - 未知81
+  - 🇩🇪 德国 | DEU
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知85
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇫🇷 法国 | FRA
-  - '🇫🇷 法国 | FRA #1'
+  - 未知81
+  - 🇩🇪 德国 | DEU
+  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ👑
 rules:
 - MATCH,SELECT

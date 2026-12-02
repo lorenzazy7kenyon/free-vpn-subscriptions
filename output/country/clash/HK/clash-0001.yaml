@@ -11,47 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 8fb93aa2-3d42-5781-b198-aca8a2eafef2
-  name: '🇳🇱 荷兰 | NLD #2'
-  server: 31.58.191.71
-  port: 41222
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: 🇭🇰 香港 | HKG
+  server: 8.217.1.203
+  port: 8443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: sso.passport.yandex.ru
-  client-fingerprint: firefox
-- type: vless
-  uuid: e9923122-5d88-43f1-8548-5771d7750ef5
-  name: 🇭🇰 香港|@ripaojiedian
-  server: 216.236.51.44
-  port: 1891
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-71i.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-71i.pages.dev
-- type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰 香港 | HKG
-  server: 47.244.120.197
-  port: 44867
-  udp: true
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
+  servername: www.apple.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
 - type: vmess
   uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇭🇰 香港 | HKG
+  name: 🇭🇰HK-47.244.120.197-0573
   server: 47.244.120.197
   port: 23026
   udp: true
@@ -60,22 +38,33 @@ proxies:
     headers:
       Host: 47.244.120.197
 - type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
   alterId: 0
   cipher: auto
   network: ws
-  name: HK 16.2KB/s
+  name: 🇭🇰HK-47.244.120.197-0574
   server: 47.244.120.197
-  port: 44867
+  port: 36703
   udp: true
   ws-opts:
-    path: /arki?ed=2048
+    path: /arki
+- type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-156.245.232.239-5745
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  ws-opts:
+    path: /
 - type: vmess
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   alterId: 0
   cipher: auto
   network: ws
-  name: '🇭🇰 香港 | HKG #1'
+  name: 🇭🇰HK-47.86.90.31-0541
   server: 47.86.90.31
   port: 443
   udp: true
@@ -85,28 +74,30 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
+- type: vmess
+  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: '🇭🇰 香港 | HKG #1'
+  server: 47.244.120.197
+  port: 44867
+  udp: true
+  ws-opts:
+    path: /arki
+    headers:
+      Host: 47.244.120.197
 - type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  name: '🇭🇰 香港 | HKG #2'
-  server: 8.210.92.38
+  uuid: 9bed887b-155e-4730-b9a3-9cc7528a3c86
+  name: 香港3|@ripaojiedian
+  server: 107.149.82.48
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.ebay.com
+  servername: www.17173.com
   client-fingerprint: chrome
-- type: vmess
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰 香港 | HKG
-  server: 47.244.120.197
-  port: 36703
-  udp: true
-  ws-opts:
-    path: /arki
 - type: vless
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   name: 香港|@ripaojiedian
@@ -121,53 +112,6 @@ proxies:
     path: /flow=
     headers:
       Host: senflarelink-node-8f0f7s.pages.dev
-- type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰HK-156.245.232.239-5745
-  server: 156.245.232.239
-  port: 35043
-  udp: true
-  ws-opts:
-    path: /
-- type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: '🇭🇰 香港 | HKG #3'
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: 🇭🇰 香港 | HKG
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
-    short-id: 0bf55f64
-- type: vless
-  uuid: 35cbae61-ee10-4cb9-abb8-4950b35e9851
-  name: 🇭🇰[www.v2nodes.com] vless-HK-1...
-  server: 156.226.168.221
-  port: 35193
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
 - type: hysteria2
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
   name: Tel-@ProxyMtAlpha🐻 8
@@ -183,37 +127,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇭🇰 香港|@ripaojiedian
   - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
-  - HK 16.2KB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - 🇭🇰 香港 | HKG
-  - 香港|@ripaojiedian
+  - 🇭🇰HK-47.244.120.197-0573
+  - 🇭🇰HK-47.244.120.197-0574
   - 🇭🇰HK-156.245.232.239-5745
-  - '🇭🇰 香港 | HKG #3'
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰[www.v2nodes.com] vless-HK-1...
+  - 🇭🇰HK-47.86.90.31-0541
+  - '🇭🇰 香港 | HKG #1'
+  - 香港3|@ripaojiedian
+  - 香港|@ripaojiedian
   - Tel-@ProxyMtAlpha🐻 8
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇭🇰 香港|@ripaojiedian
   - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
-  - HK 16.2KB/s
-  - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - 🇭🇰 香港 | HKG
-  - 香港|@ripaojiedian
+  - 🇭🇰HK-47.244.120.197-0573
+  - 🇭🇰HK-47.244.120.197-0574
   - 🇭🇰HK-156.245.232.239-5745
-  - '🇭🇰 香港 | HKG #3'
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰[www.v2nodes.com] vless-HK-1...
+  - 🇭🇰HK-47.86.90.31-0541
+  - '🇭🇰 香港 | HKG #1'
+  - 香港3|@ripaojiedian
+  - 香港|@ripaojiedian
   - Tel-@ProxyMtAlpha🐻 8
 rules:
 - MATCH,SELECT

@@ -10,42 +10,25 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  name: '🇹🇭 泰国 | THA #1'
-  server: 130.94.25.12
-  port: 443
+- type: hysteria2
+  password: 6f7a8009ecf6a12e10d03f9d88493c89
+  name: 🇹🇭234428 | ⚡️Telegram = t.me/L...
+  server: 167.179.34.13
+  port: 55443
   udp: true
-  network: tcp
-  tls: true
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: ed94398f-893f-40c6-b14c-bf02b5f6be16
-  name: 🇹🇭 泰国 | THA
-  server: 130.94.25.12
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: navi.bankrate.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: UT9tFQOdy54SeW_tg-XQN3QkGYoWUpO_88XFXijkrXc
-    short-id: 2da72ce6
+  sni: gorbachev-th.kvnfreetest.uk
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇹🇭 泰国 | THA #1'
-  - 🇹🇭 泰国 | THA
+  - 🇹🇭234428 | ⚡️Telegram = t.me/L...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇹🇭 泰国 | THA #1'
-  - 🇹🇭 泰国 | THA
+  - 🇹🇭234428 | ⚡️Telegram = t.me/L...
 rules:
 - MATCH,SELECT

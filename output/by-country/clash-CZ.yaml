@@ -11,29 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: bbbee51e-021e-4e65-ba03-bf7de175116f
-  name: 🇪🇸 西班牙 | ESP
-  server: 194.58.60.228
+  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
+  name: '🇨🇿 捷克 | CZE #3'
+  server: 91.199.147.41
   port: 443
   udp: true
-  network: grpc
+  network: ws
   tls: true
-  servername: node43.lmdscdn.ru
-  client-fingerprint: edge
-  reality-opts:
-    public-key: PVlnR_I9tZ8hKhOHW6ySpSofhsaShcBQ_JV2-0TePVA
-    short-id: c5548af15927b698
+  servername: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+  ws-opts:
+    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chrome
+    headers:
+      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 | ESP
+  - '🇨🇿 捷克 | CZE #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 | ESP
+  - '🇨🇿 捷克 | CZE #3'
 rules:
 - MATCH,SELECT

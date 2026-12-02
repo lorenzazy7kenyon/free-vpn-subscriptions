@@ -11,42 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 8197b9b9-8945-460f-99c9-325ef8a8a7c3
-  name: '🇬🇪 GE_130 #1'
-  server: 194.135.119.135
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: ge1.gofizzin.com
-  client-fingerprint: firefox
-- type: vless
-  uuid: 99c5b713-dedf-4a10-8070-916ff3f49b0e
-  name: 🇬🇪[www.v2nodes.com] vless-GE-1...
+  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
+  name: 🇬🇪 GE_52
   server: 194.135.119.82
   port: 2053
   udp: true
   network: ws
   tls: true
-  servername: fs.qicai99.com
+  servername: v4-77j.pages.dev
+  client-fingerprint: chrome
   ws-opts:
-    path: /fp=chrome
+    path: /
     headers:
-      Host: fs.qicai99.com
+      Host: v4-77j.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇬🇪 GE_130 #1'
-  - 🇬🇪[www.v2nodes.com] vless-GE-1...
+  - 🇬🇪 GE_52
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇬🇪 GE_130 #1'
-  - 🇬🇪[www.v2nodes.com] vless-GE-1...
+  - 🇬🇪 GE_52
 rules:
 - MATCH,SELECT
