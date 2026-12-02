@@ -10,94 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  server: 47.254.143.169
-  port: 443
+- type: vless
+  uuid: 0876cfec-41c7-4b1d-9e08-a082b735efa9
+  name: '🇩🇪 德国 | DEU #2'
+  server: 193.221.202.206
+  port: 11443
   udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: '🇩🇪 德国 | DEU #5'
-  server: 47.254.171.1
-  port: 443
-  udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 47.254.128.109
-  port: 443
-  udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  server: 47.254.170.95
-  port: 443
-  udp: true
-- type: vmess
-  uuid: 04621bae-ab36-11ec-b909-0242ac120002
-  alterId: 0
-  cipher: auto
   network: tcp
-  name: 未知16
-  server: 216.106.187.60
-  port: 22324
-  udp: true
-- type: vmess
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知45
-  server: 193.108.117.54
-  port: 443
-  udp: true
   tls: true
-  servername: aidrivercat.org
-  ws-opts:
-    path: /linkvws
-    headers:
-      Host: aidrivercat.org
-- type: vmess
-  uuid: 6b7cbc41-fb80-41a8-8eb6-b5bdb0e86147
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知80
-  server: 167.235.28.242
-  port: 443
-  udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知43
-  server: 13.140.28.46
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: aa8a26cd-94f4-4f11-a3b3-48f30a127627
-  alterId: 0
-  cipher: auto
-  network: grpc
-  name: 未知62
-  server: 136.243.83.105
-  port: 46277
-  udp: true
+  servername: alphatauri.com
+  client-fingerprint: chrome
 - type: vless
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
   server: 185.125.50.21
   port: 2053
   udp: true
@@ -107,22 +32,18 @@ proxies:
   servername: 185.125.50.21
   client-fingerprint: firefox
 - type: vless
-  uuid: 86baf393-1d50-44f2-ad6e-0bf0089fd334
-  name: '🇩🇪 德国 | DEU #3'
-  server: 144.31.236.106
+  uuid: 752a488f-1ac3-47d0-9165-6d80f1fc4b08
+  name: 🇺🇸US_24|2.4MB/s
+  server: 146.75.117.242
   port: 443
   udp: true
-  network: tcp
+  network: ws
   tls: true
-  servername: r-de10.vpspanel.shop
-  client-fingerprint: firefox
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: NcAXc0UZI6yQJE1p8QmOv8
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
-  server: 57.129.113.16
-  port: 8388
-  udp: true
+  servername: piracy-android.video-streams.org
+  ws-opts:
+    path: /wsfp=firefox
+    headers:
+      Host: piracy-android.video-streams.org
 - type: vless
   uuid: cfa7fab8-9aef-4291-b4a2-9b0fd464457a
   name: '🇳🇱 荷兰 | NLD #4'
@@ -134,63 +55,104 @@ proxies:
   tls: true
   servername: 1.3.3.7
   client-fingerprint: firefox
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: '🏳[www.v2nodes.com] ss- #4'
+  server: 47.254.128.109
+  port: 443
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: 🇩🇪DE_8|3.2MB/s
+  server: 47.254.149.216
+  port: 443
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: 🇩🇪DE_1|1.8MB/s
+  server: 47.254.143.169
+  port: 443
+  udp: true
 - type: vless
-  uuid: 0bd8c571-79e9-413a-8d82-e59ee8654834
-  name: 🇩🇪 德国 | DEU 2
-  server: 77.90.161.15
+  uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
+  name: 🇩🇪 德国 | DEU
+  server: 179.254.166.8
   port: 443
   udp: true
   network: grpc
   tls: true
-  servername: help-b8i3.saffronheath.org
-  client-fingerprint: chrome
+  servername: rankbackoff.cleanfoodshop.org
+  client-fingerprint: firefox
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: '🏳[www.v2nodes.com] ss- #3'
+  server: 47.254.170.95
+  port: 443
+  udp: true
 - type: vmess
-  uuid: b49af8c9-0cf1-4212-8ed8-35b70d9f2cf4
+  uuid: 678a8a2c-aca8-11f1-b342-afa6288e22f8
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇫🇷FR-162.19.192.89-0263
-  server: 162.19.192.89
-  port: 16622
+  name: 未知78
+  server: 51.75.74.253
+  port: 10000
   udp: true
+  ws-opts:
+    path: /vpnjantit
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 8yO3ANWefuuGs1lRKXECQA1FEhxlWFV2ppQMcBaZo5Y=
+  name: 🇩🇪DE_5|2.1MB/s
+  server: 47.254.171.1
+  port: 443
+  udp: true
+- type: vmess
+  uuid: 11edc5c6-bd3f-48f5-ae44-7b61758f323b
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知11
+  server: 128.140.49.30
+  port: 443
+  udp: true
+  tls: true
+  servername: germanyhetz.onlinernet.ir
   ws-opts:
     path: /
     headers:
-      Host: 3416cbe57b7c52733721859d4e23be39.mobgslb.tbcache.com
-- type: vless
-  uuid: 366d045b-511c-416f-8083-f469fcd58d1a
-  name: '🇦🇪 阿联酋 | ARE #2'
-  server: 130.78.25.129
-  port: 38813
+      Host: germanyhetz.onlinernet.ir
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: NcAXc0UZI6yQJE1p8QmOv8
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  server: 57.129.113.16
+  port: 8388
   udp: true
+- type: vless
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  name: 🇺🇸US_13|1.3MB/s
+  server: 83.141.73.90
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
   network: tcp
   tls: true
-  servername: ae.jetstoreapp.ru
+  servername: e293c7t.us6.h1clayd.click
   client-fingerprint: firefox
 - type: hysteria2
-  password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  name: 🇩🇪 德国 | DEU
-  server: 13.143.133.204
-  port: 443
+  password: 71rv8razg7dylovi
+  name: '@EXPRESSVPN_420'
+  server: 128.140.7.223
+  port: 30000
   udp: true
-  sni: node.unlocknet.store
-  skip-cert-verify: true
-- type: hysteria2
-  password: Oz_Kx9342gefwJ89x3_M9z32kzf9KJq003_s
-  name: '@V2rayNPVTConfig #2'
-  server: 205.237.109.163
-  port: 8443
-  udp: true
-  sni: hopp-netherland-new.dynuddns.net
-  skip-cert-verify: true
-- type: hysteria2
-  password: 2691cbe7c20cced8b0aeb12c812d09077e5b3eec7669fb8f
-  name: 🇩🇪234386 | ⚡️Telegram = t.me/L...
-  server: 144.31.148.87
-  port: 443
-  udp: true
-  sni: replay.wwwinternetvideo.click
-  skip-cert-verify: true
+  sni: dash.mahdighofran.xyz
+  obfs: salamander
+  obfs-password: ovhugc2itg9w5jyx
 - type: hysteria2
   password: KevinZakarian
   name: 🩵+@Azarakhsh_Proxy+🩷
@@ -201,64 +163,47 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: KevinZakarian
-- type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a
-  name: 📲65@oneclickvpnkeys
-  server: 45.88.12.202
-  port: 443
-  udp: true
-  sni: n55.neproxy.net
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  - '🇩🇪 德国 | DEU #5'
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  - 未知16
-  - 未知45
-  - 未知80
-  - 未知43
-  - 未知62
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  - '🇩🇪 德国 | DEU #3'
-  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  - '🇩🇪 德国 | DEU #2'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - 🇺🇸US_24|2.4MB/s
   - '🇳🇱 荷兰 | NLD #4'
-  - 🇩🇪 德国 | DEU 2
-  - 🇫🇷FR-162.19.192.89-0263
-  - '🇦🇪 阿联酋 | ARE #2'
+  - '🏳[www.v2nodes.com] ss- #4'
+  - 🇩🇪DE_8|3.2MB/s
+  - 🇩🇪DE_1|1.8MB/s
   - 🇩🇪 德国 | DEU
-  - '@V2rayNPVTConfig #2'
-  - 🇩🇪234386 | ⚡️Telegram = t.me/L...
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 未知78
+  - 🇩🇪DE_5|2.1MB/s
+  - 未知11
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  - 🇺🇸US_13|1.3MB/s
+  - '@EXPRESSVPN_420'
   - 🩵+@Azarakhsh_Proxy+🩷
-  - 📲65@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪[www.v2nodes.com] ss-DE-1608...
-  - '🇩🇪 德国 | DEU #5'
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  - 未知16
-  - 未知45
-  - 未知80
-  - 未知43
-  - 未知62
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #3'
-  - '🇩🇪 德国 | DEU #3'
-  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  - '🇩🇪 德国 | DEU #2'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - 🇺🇸US_24|2.4MB/s
   - '🇳🇱 荷兰 | NLD #4'
-  - 🇩🇪 德国 | DEU 2
-  - 🇫🇷FR-162.19.192.89-0263
-  - '🇦🇪 阿联酋 | ARE #2'
+  - '🏳[www.v2nodes.com] ss- #4'
+  - 🇩🇪DE_8|3.2MB/s
+  - 🇩🇪DE_1|1.8MB/s
   - 🇩🇪 德国 | DEU
-  - '@V2rayNPVTConfig #2'
-  - 🇩🇪234386 | ⚡️Telegram = t.me/L...
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 未知78
+  - 🇩🇪DE_5|2.1MB/s
+  - 未知11
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
+  - 🇺🇸US_13|1.3MB/s
+  - '@EXPRESSVPN_420'
   - 🩵+@Azarakhsh_Proxy+🩷
-  - 📲65@oneclickvpnkeys
 rules:
 - MATCH,SELECT

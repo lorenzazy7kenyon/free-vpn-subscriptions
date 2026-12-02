@@ -10,32 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知40
-  server: 5.101.122.59
-  port: 443
+- type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  name: 🇪🇪EE_1|2.2MB/s
+  server: 31.58.212.76
+  port: 8443
   udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
+  servername: frames.larchstatic.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知40
+  - 🇪🇪EE_1|2.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知40
+  - 🇪🇪EE_1|2.2MB/s
 rules:
 - MATCH,SELECT

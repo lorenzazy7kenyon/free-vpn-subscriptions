@@ -12,6 +12,16 @@ dns:
 proxies:
 - type: vless
   uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  name: '🏳[www.v2nodes.com] vless- #4'
+  server: 196.198.111.166
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+- type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
   name: 🇪🇪[www.v2nodes.com] vless-EE-1...
   server: 196.198.111.173
   port: 8443
@@ -22,39 +32,30 @@ proxies:
   servername: usr-6b09ce88-api-v3.alcors.net
   client-fingerprint: firefox
 - type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  name: 🇫🇮[www.v2nodes.com] vless-FI-1...
-  server: 196.198.111.166
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: usr-6b09ce88-api-v3.alcors.net
-  client-fingerprint: firefox
-- type: hysteria2
-  password: lvu_91e903b6c2218d583b288fadecef3df3_8cdf83566204d7af21171f575ab2820a:np2.1.YPKilUXn7wrTip51qu0PblEbA0CuaopMSEDrIGoMv2k
-  name: 🇰🇿 哈萨克斯坦 | KAZ
-  server: 5.180.27.81
+  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
+  name: 🇱🇻LV_1|1.7MB/s
+  server: 46.247.41.18
   port: 443
   udp: true
-  sni: n51.neproxy.net
-  skip-cert-verify: true
+  network: grpc
+  tls: true
+  servername: g-it-3.newdomainreska.beer
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🏳[www.v2nodes.com] vless- #4'
   - 🇪🇪[www.v2nodes.com] vless-EE-1...
-  - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇱🇻LV_1|1.7MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🏳[www.v2nodes.com] vless- #4'
   - 🇪🇪[www.v2nodes.com] vless-EE-1...
-  - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 🇱🇻LV_1|1.7MB/s
 rules:
 - MATCH,SELECT

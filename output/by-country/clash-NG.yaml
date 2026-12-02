@@ -12,25 +12,26 @@ dns:
 proxies:
 - type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  name: 🇪🇸[www.v2nodes.com] vless-ES-1...
-  server: 196.196.149.80
+  name: 🇩🇪DE_2|1.5MB/s
+  server: 196.196.149.18
   port: 443
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: b3cd32g.es1.h1clayd.click
-  client-fingerprint: firefox
+  servername: 4935e4t.de25.h1clayd.click
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
+  - 🇩🇪DE_2|1.5MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
+  - 🇩🇪DE_2|1.5MB/s
 rules:
 - MATCH,SELECT

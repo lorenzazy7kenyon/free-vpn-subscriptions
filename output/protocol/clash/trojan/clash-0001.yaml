@@ -11,8 +11,21 @@ dns:
   - 8.8.8.8
 proxies:
 - type: trojan
+  password: '123456'
+  name: 🏳[www.v2nodes.com] trojan-
+  server: 104.18.35.86
+  port: 2096
+  udp: true
+  sni: 321dfbc6.uir-9i6.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 321dfbc6.uir-9i6.pages.dev
+- type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: 🇸🇬 新加坡 | SGP 2
+  name: 🇸🇬SG_1|3.5MB/s
   server: www.wto.org
   port: 8443
   udp: true
@@ -25,11 +38,19 @@ proxies:
       Host: jiangjc.pages.dev
 - type: trojan
   password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  name: 🇯🇵 日本 | JPN
-  server: sclass-c2.catcat321.com
-  port: 20161
+  name: 🇹🇷 土耳其 | TUR
+  server: sclass-01.catcat321.com
+  port: 20018
   udp: true
-  sni: sg.catxstar.com
+  sni: hk.catxstar.com
+  skip-cert-verify: true
+- type: trojan
+  password: zhs000666
+  name: 🇫🇷 法国 | FRA
+  server: 146.59.105.122
+  port: 443
+  udp: true
+  sni: 666-4sd.pages.dev
   skip-cert-verify: true
 - type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
@@ -38,21 +59,35 @@ proxies:
   port: 443
   udp: true
   sni: 47.250.84.25
+- type: trojan
+  password: gMUkHwfqLVQNr_Wb0GLnz8Vj-YAmHhAB
+  name: 🇫🇮[www.v2nodes.com] trojan-FI-...
+  server: msl-fl-100.marshonet.store
+  port: 8228
+  udp: true
+  sni: msl-fl-100.marshonet.store
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇯🇵 日本 | JPN
+  - 🏳[www.v2nodes.com] trojan-
+  - 🇸🇬SG_1|3.5MB/s
+  - 🇹🇷 土耳其 | TUR
+  - 🇫🇷 法国 | FRA
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 🇫🇮[www.v2nodes.com] trojan-FI-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇬 新加坡 | SGP 2
-  - 🇯🇵 日本 | JPN
+  - 🏳[www.v2nodes.com] trojan-
+  - 🇸🇬SG_1|3.5MB/s
+  - 🇹🇷 土耳其 | TUR
+  - 🇫🇷 法国 | FRA
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 🇫🇮[www.v2nodes.com] trojan-FI-...
 rules:
 - MATCH,SELECT

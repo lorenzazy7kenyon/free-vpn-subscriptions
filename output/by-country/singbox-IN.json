@@ -15,19 +15,6 @@
       "uuid": "68512eac-cd53-4de3-8d1e-08f6e04af1a9"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "152.67.8.205",
-      "server_port": 80,
-      "tag": "🇮🇳IN-152.67.8.205-0245",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
-    },
-    {
       "server": "147.93.171.8",
       "server_port": 8443,
       "tag": "🇮🇳[www.v2nodes.com] vless-IN-1...",
@@ -47,11 +34,45 @@
       "uuid": "591e7de6-f2dd-4ff9-ae21-8e00d5affa2a"
     },
     {
+      "server": "187.127.191.9",
+      "server_port": 8443,
+      "tag": "🇮🇳IN_1|2.2MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "ftp.debian.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "qq"
+        }
+      },
+      "transport": {
+        "service_name": "ftp.debian.org",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "e3b4183a-a631-4afa-ba34-e092ed662b6c"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "152.67.8.205",
+      "server_port": 80,
+      "tag": "🇮🇳IN-152.67.8.205-0245",
+      "transport": {
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "9db4c708-aef8-4359-821b-38e47990be0d"
+    },
+    {
       "interval": "5m",
       "outbounds": [
         "🇮🇳[www.v2nodes.com] vless-IN-1... #1",
-        "🇮🇳IN-152.67.8.205-0245",
-        "🇮🇳[www.v2nodes.com] vless-IN-1..."
+        "🇮🇳[www.v2nodes.com] vless-IN-1...",
+        "🇮🇳IN_1|2.2MB/s",
+        "🇮🇳IN-152.67.8.205-0245"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -61,8 +82,9 @@
       "outbounds": [
         "auto",
         "🇮🇳[www.v2nodes.com] vless-IN-1... #1",
-        "🇮🇳IN-152.67.8.205-0245",
-        "🇮🇳[www.v2nodes.com] vless-IN-1..."
+        "🇮🇳[www.v2nodes.com] vless-IN-1...",
+        "🇮🇳IN_1|2.2MB/s",
+        "🇮🇳IN-152.67.8.205-0245"
       ],
       "tag": "select",
       "type": "selector"
