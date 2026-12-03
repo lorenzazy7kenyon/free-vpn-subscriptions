@@ -10,33 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 13b52763-554e-4988-b537-94fd853f696a
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知96
-  server: 81.12.34.156
-  port: 5003
-  udp: true
-- type: vmess
-  uuid: 13b52763-554e-4988-b537-94fd853f696a
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知74
-  server: 81.12.34.157
-  port: 5007
-  udp: true
-- type: hysteria2
-  password: 321nvgmzfacmersy
-  name: '@meliproxyy'
-  server: 81.12.32.46
-  port: 2083
-  udp: true
-  sni: 136.148.64.82
-  obfs: salamander
-  obfs-password: 3vyzxpppehyn814c
 - type: hysteria2
   password: lnka8ow0rcib39r1
   name: '@MigMigVPNSHOP'
@@ -52,17 +25,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知96
-  - 未知74
-  - '@meliproxyy'
   - '@MigMigVPNSHOP'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知96
-  - 未知74
-  - '@meliproxyy'
   - '@MigMigVPNSHOP'
 rules:
 - MATCH,SELECT

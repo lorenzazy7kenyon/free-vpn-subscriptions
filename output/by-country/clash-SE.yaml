@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
+  udp: true
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
@@ -20,13 +27,6 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
-  udp: true
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
@@ -38,6 +38,13 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
+- type: hysteria2
+  password: f8f87f99e9b828f9312359debb1a8f6e0d326e08d59c0661774a1603b822d98e
+  name: 🇸🇪236214 | ⚡️Telegram = t.me/S...
+  server: 172.238.255.24
+  port: 31443
+  udp: true
+  sni: ''
 - type: hysteria2
   password: 6345ee32-7b62-4584-902d-07cfe588a02e
   name: 🇸🇪29@exclavevpn
@@ -52,17 +59,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪236214 | ⚡️Telegram = t.me/S...
   - 🇸🇪29@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪236214 | ⚡️Telegram = t.me/S...
   - 🇸🇪29@exclavevpn
 rules:
 - MATCH,SELECT

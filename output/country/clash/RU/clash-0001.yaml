@@ -11,15 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: f961f022-999a-4ab0-b875-d19c03ad2c1c
-  name: '🇳🇱 荷兰 | NLD #6'
-  server: 196.240.125.18
-  port: 8443
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
+  server: 91.215.43.114
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls
+    headers:
+      Host: session.stream-stars.org
+- type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  name: 🇳🇱 荷兰 | NLD 4
+  server: 188.225.38.82
+  port: 443
+  udp: true
+  network: grpc
   tls: true
-  servername: api-v1-6b0eb825.vmagnum.win
+  servername: origin.dgmasterai.org
   client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
@@ -28,96 +38,6 @@ proxies:
   server: 90.156.203.62
   port: 5112
   udp: true
-- type: vless
-  uuid: 62713f49-9138-410b-b249-7a53c843c5d2
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  server: 5.23.53.44
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: baza221.wba-pn.ru
-  ws-opts:
-    path: /fp=edge
-- type: vless
-  uuid: 5c9c01b2-91dd-44d9-90de-318e9c94308d
-  name: '🏳[www.v2nodes.com] vless- #6'
-  server: 85.208.86.68
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: river-3-317.rtbcdn.ru
-  client-fingerprint: edge
-- type: vmess
-  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知130
-  server: 37.220.161.247
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-129.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-129.mirra.now
-- type: vless
-  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  server: 72.56.238.135
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: cobblestone.merlano.monster
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
-- type: vless
-  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 72.56.38.83
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: absolute-disaster.org
-  client-fingerprint: edge
-  reality-opts:
-    public-key: ZzIetLcQtENjIXQ9XZqFo8p3J81p8Emj0wi51Uy07n8
-- type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  name: 🇨🇭CH_1|2.2MB/s
-  server: 83.141.70.167
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
 - type: vless
   uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
@@ -132,28 +52,89 @@ proxies:
     headers:
       Host: foliose.merlano.monster
 - type: vless
-  uuid: e5a80650-1c87-42c8-b10b-688475d05b84
-  name: '🇷🇺[www.v2nodes.com] vless-RU-1... #1'
-  server: 201.34.129.176
-  port: 8443
-  udp: true
-  network: grpc
-  tls: true
-  servername: v18.tiraru.globalinetforallalwaysandneverbanyoubelieveme.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 188.225.44.208
+  uuid: 749b1c56-e658-4bf5-94bd-5c3286a4aed1
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  server: 72.56.238.135
   port: 443
   udp: true
   network: grpc
   tls: true
-  servername: origin.dgmasterai.org
-  client-fingerprint: ios
+  servername: cobblestone.merlano.monster
+  client-fingerprint: firefox
+- type: vless
+  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
+  name: '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
+  server: 165.231.157.178
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: usr-6b09ce88-api-v3.alcors.net
+  client-fingerprint: firefox
+- type: vless
+  uuid: 4c9cb013-d0c5-575d-b0bd-c41aacd1445e
+  name: 🇳🇱 荷兰 | NLD
+  server: 31.58.191.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: m.polar-tram.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: NltGYviwBgvbJ7O_6ZYQtP5wX7IZsFjMEweAvWy_eBI
+    short-id: f78ccf4fd0f2fbc8
+- type: vless
+  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
+  name: 🇨🇭CH_1|3.4MB/s
+  server: 83.141.70.167
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: ch.primarymaster.online
+  client-fingerprint: chrome
+- type: vless
+  uuid: fb721937-6284-00ca-9cbd-c3ba2cb66b4a
+  name: 🇵🇱PL_1|2.9MB/s
+  server: 171.22.138.6
+  port: 8437
+  udp: true
+  network: tcp
+  tls: true
+  servername: 171-22-138-6.sslip.io
+  client-fingerprint: firefox
+- type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知40
+  server: 37.220.161.247
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-129.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+- type: vless
+  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
+  name: 🇫🇮FI_1|2.2MB/s
+  server: 45.92.143.1
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 6ff5f9t.fi7.h1clayd.click
+  client-fingerprint: firefox
 - type: vless
   uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
-  name: 🇫🇮FI_2|1.0MB/s
+  name: 🇫🇮FI_2|2.8MB/s
   server: 45.92.143.2
   port: 443
   udp: true
@@ -161,39 +142,60 @@ proxies:
   network: tcp
   tls: true
   servername: f309e0t.fi24.h1clayd.shop
+  client-fingerprint: safari
+- type: vless
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+  name: '🇨🇿 捷克 | CZE #1'
+  server: 5.59.206.255
+  port: 24443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: de.chick-team.ru
   client-fingerprint: firefox
 - type: vless
-  uuid: c36ff30a-6f32-46e0-bb2f-fc2f64b0e21f
-  name: 🇫🇮FI_1|1.0MB/s
-  server: 45.92.143.1
+  uuid: e894c08a-fecc-46f5-bf03-c95d0274c79d
+  name: 🇳🇱NL_12|1.5MB/s
+  server: 45.15.186.165
   port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: a6888ft.nl24.h1clayd.shop
+  client-fingerprint: firefox
+- type: vless
+  uuid: d0edc9fb-caa0-55ec-9f73-6e96b27df785
+  name: 🇳🇱 荷兰 | NLD
+  server: 31.58.191.132
+  port: 41232
   udp: true
   network: tcp
   tls: true
-  servername: 6ff5f9t.fi7.h1clayd.click
+  servername: sso.passport.yandex.ru
   client-fingerprint: chrome
-- type: hysteria2
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  name: '@VPsave #2'
-  server: 136.234.38.2
-  port: 8451
+  reality-opts:
+    public-key: NNT_0Ls62gRGBG3ohpNKiWpLxF6-EXKawMsDQe7mZgg
+    short-id: 9c0a9eaa94e8bb22
+- type: vless
+  uuid: 910cc7cb-4255-432b-80c3-873e610ac73c
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 45.141.76.216
+  port: 24443
   udp: true
-  sni: edge-ru3.dataload-cdn.ru
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: de.chick-team.ru
+  client-fingerprint: edge
 - type: hysteria2
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  name: 🇮🇷28@exclavevpn
-  server: 85.8.201.247
+  name: '@OutlineReleasedKey #10'
+  server: 5.35.89.180
   port: 443
   udp: true
-  sni: cdn.mornismp.ru
-  skip-cert-verify: true
-- type: hysteria2
-  password: 58cdc3b0-6ea8-4995-9329-6b93919b6d7d
-  name: '@VPsave #1'
-  server: 136.234.38.2
-  port: 8450
-  udp: true
-  sni: edge-ru3.dataload-cdn.ru
+  sni: 5-35-89-180.sslip.io
 - type: hysteria2
   password: 87bb2ac4-b7a1-0001-b11d-2107709ea6cb
   name: '@OutlineReleasedKey #3'
@@ -208,47 +210,45 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #6'
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇳🇱 荷兰 | NLD 4
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🏳[www.v2nodes.com] vless- #6'
-  - 未知130
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - 🇳🇱 荷兰 | NLD
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇨🇭CH_1|2.2MB/s
-  - '🇳🇱 荷兰 | NLD #1'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '🇷🇺[www.v2nodes.com] vless-RU-1... #1'
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇫🇮FI_2|1.0MB/s
-  - 🇫🇮FI_1|1.0MB/s
-  - '@VPsave #2'
-  - 🇮🇷28@exclavevpn
-  - '@VPsave #1'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
+  - 🇳🇱 荷兰 | NLD
+  - 🇨🇭CH_1|3.4MB/s
+  - 🇵🇱PL_1|2.9MB/s
+  - 未知40
+  - 🇫🇮FI_1|2.2MB/s
+  - 🇫🇮FI_2|2.8MB/s
+  - '🇨🇿 捷克 | CZE #1'
+  - 🇳🇱NL_12|1.5MB/s
+  - 🇳🇱 荷兰 | NLD
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '@OutlineReleasedKey #10'
   - '@OutlineReleasedKey #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #6'
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇳🇱 荷兰 | NLD 4
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🏳[www.v2nodes.com] vless- #6'
-  - 未知130
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - 🇳🇱 荷兰 | NLD
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇨🇭CH_1|2.2MB/s
-  - '🇳🇱 荷兰 | NLD #1'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
-  - '🇷🇺[www.v2nodes.com] vless-RU-1... #1'
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇫🇮FI_2|1.0MB/s
-  - 🇫🇮FI_1|1.0MB/s
-  - '@VPsave #2'
-  - 🇮🇷28@exclavevpn
-  - '@VPsave #1'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
+  - 🇳🇱 荷兰 | NLD
+  - 🇨🇭CH_1|3.4MB/s
+  - 🇵🇱PL_1|2.9MB/s
+  - 未知40
+  - 🇫🇮FI_1|2.2MB/s
+  - 🇫🇮FI_2|2.8MB/s
+  - '🇨🇿 捷克 | CZE #1'
+  - 🇳🇱NL_12|1.5MB/s
+  - 🇳🇱 荷兰 | NLD
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '@OutlineReleasedKey #10'
   - '@OutlineReleasedKey #3'
 rules:
 - MATCH,SELECT

@@ -10,17 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  name: '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
-  server: 13.140.56.100
-  port: 14430
-  udp: true
+- type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
   network: ws
+  name: 🇮🇳IN-152.67.8.205-0300
+  server: 152.67.8.205
+  port: 80
+  udp: true
   ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
+    path: /
 - type: vless
   uuid: 591e7de6-f2dd-4ff9-ae21-8e00d5affa2a
   name: 🇮🇳[www.v2nodes.com] vless-IN-1...
@@ -35,43 +35,31 @@ proxies:
     headers:
       Host: 147-93-171-8.sslip.io
 - type: vless
-  uuid: e3b4183a-a631-4afa-ba34-e092ed662b6c
-  name: 🇮🇳IN_1|2.2MB/s
-  server: 187.127.191.9
-  port: 8443
+  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
+  name: '🏳[www.v2nodes.com] vless- #5'
+  server: 13.140.56.100
+  port: 14430
   udp: true
-  network: grpc
-  tls: true
-  servername: ftp.debian.org
-  client-fingerprint: qq
-- type: vmess
-  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
-  alterId: 0
-  cipher: auto
   network: ws
-  name: 🇮🇳IN-152.67.8.205-0245
-  server: 152.67.8.205
-  port: 80
-  udp: true
   ws-opts:
-    path: /
+    path: /vless
+    headers:
+      Host: 13.140.56.100
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
+  - 🇮🇳IN-152.67.8.205-0300
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 🇮🇳IN_1|2.2MB/s
-  - 🇮🇳IN-152.67.8.205-0245
+  - '🏳[www.v2nodes.com] vless- #5'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
+  - 🇮🇳IN-152.67.8.205-0300
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 🇮🇳IN_1|2.2MB/s
-  - 🇮🇳IN-152.67.8.205-0245
+  - '🏳[www.v2nodes.com] vless- #5'
 rules:
 - MATCH,SELECT

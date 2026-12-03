@@ -10,28 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 8197b9b9-8945-460f-99c9-325ef8a8a7c3
-  name: '🇪🇬 埃及 | EGY #1'
-  server: 41.196.0.128
+- type: ss
+  cipher: aes-256-gcm
+  password: pKEW8JPByTVTLtM
+  name: 🇪🇬[www.v2nodes.com] ss-EG-1599...
+  server: 38.54.59.102
   port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: eg1.gofizz.in
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇬 埃及 | EGY #1'
+  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇬 埃及 | EGY #1'
+  - 🇪🇬[www.v2nodes.com] ss-EG-1599...
 rules:
 - MATCH,SELECT

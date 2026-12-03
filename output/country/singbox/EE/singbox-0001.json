@@ -1,26 +1,96 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision-udp443",
+      "flow": "xtls-rprx-vision",
       "server": "31.58.212.76",
       "server_port": 8443,
-      "tag": "🇪🇪EE_1|2.2MB/s",
+      "tag": "🇪🇪 爱沙尼亚 | EST",
       "tls": {
         "enabled": true,
         "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM",
+          "short_id": "8c5d1aac44870976"
+        },
         "server_name": "frames.larchstatic.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "firefox"
+          "fingerprint": "chrome"
         }
       },
       "type": "vless",
       "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
     },
     {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "31.58.212.76",
+      "server_port": 8443,
+      "tag": "🇪🇪EE_2|2.7MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "frames.larchstatic.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "d6f86ea2-e932-4ee8-aa54-e5203d42c173"
+    },
+    {
+      "server": "107.150.93.52",
+      "server_port": 443,
+      "tag": "🇩🇪 德国 | DEU",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "30b206c7.ferrin.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    },
+    {
+      "server": "107.150.93.52",
+      "server_port": 443,
+      "tag": "🇩🇪 德国 | DEU #10",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "30b206c7.ferrin.uk",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "30b206c7-d2b5-4ba7-acf6-5e09b67fc602"
+    },
+    {
+      "password": "89a4df1a-9b59-42e9-8dea-f859b0161d29",
+      "server": "94.183.170.54",
+      "server_port": 443,
+      "tag": "@OutlineReleasedKey #4",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "w2y31bt.codyone.ru"
+      },
+      "type": "hysteria2"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "🇪🇪EE_1|2.2MB/s"
+        "🇪🇪 爱沙尼亚 | EST",
+        "🇪🇪EE_2|2.7MB/s",
+        "🇩🇪 德国 | DEU",
+        "🇩🇪 德国 | DEU #10",
+        "@OutlineReleasedKey #4"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +99,11 @@
     {
       "outbounds": [
         "auto",
-        "🇪🇪EE_1|2.2MB/s"
+        "🇪🇪 爱沙尼亚 | EST",
+        "🇪🇪EE_2|2.7MB/s",
+        "🇩🇪 德国 | DEU",
+        "🇩🇪 德国 | DEU #10",
+        "@OutlineReleasedKey #4"
       ],
       "tag": "select",
       "type": "selector"
