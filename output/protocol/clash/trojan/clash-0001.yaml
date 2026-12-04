@@ -11,21 +11,8 @@ dns:
   - 8.8.8.8
 proxies:
 - type: trojan
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: 🇨🇦[www.v2nodes.com] trojan-CA-...
-  server: www.wto.org
-  port: 8443
-  udp: true
-  sni: jiangjc.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
-- type: trojan
   password: '123456'
-  name: 🏳[www.v2nodes.com] trojan-
+  name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   server: 104.18.35.86
   port: 2096
   udp: true
@@ -37,46 +24,23 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
 - type: trojan
-  password: 19877587-ed94-4033-88cd-4ac50a5e8718
-  name: 🇺🇸US_3|2.9MB/s
-  server: 104.18.153.182
-  port: 443
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  name: '🏳[www.v2nodes.com] trojan- #2'
+  server: www.wto.org
+  port: 8443
   udp: true
-  sni: dimskiee.biz.id
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
   network: ws
   ws-opts:
-    path: /WangCai-8
-- type: trojan
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  name: 🇳🇱NL_19|1.3MB/s
-  server: 104.21.79.17
-  port: 443
-  udp: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  network: ws
-  ws-opts:
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
 - type: trojan
   password: 40a8a71b-91d3-4b63-9907-5e12ad2259c1
   name: '🇮🇳 印度 | IND #1'
   server: sclass-c2.catcat321.com
   port: 20034
-  udp: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- type: trojan
-  password: 7ad79fc1-d708-45cb-8bfc-a3cbe1400957
-  name: 🇨🇳 CN_45
-  server: sclass-01.catcat321.com
-  port: 20114
-  udp: true
-  sni: hk.catxstar.com
-  skip-cert-verify: true
-- type: trojan
-  password: 086d7ac4-72c9-46e6-bd40-c925715ceb88
-  name: 🇯🇵 日本 | JPN
-  server: qlql-b.catcat321.com
-  port: 20082
   udp: true
   sni: hk.catxstar.com
   skip-cert-verify: true
@@ -90,7 +54,7 @@ proxies:
   skip-cert-verify: true
 - type: trojan
   password: Z5lvhmLqSc
-  name: 🇸🇬 新加坡 | SGP
+  name: '🇸🇬 新加坡 | SGP #3'
   server: 173.234.15.84
   port: 48994
   udp: true
@@ -98,50 +62,32 @@ proxies:
   skip-cert-verify: true
 - type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
-  name: 🇲🇾[www.v2nodes.com] trojan-MY-...
+  name: '🏳[www.v2nodes.com] trojan- #1'
   server: 47.250.84.25
   port: 443
   udp: true
   sni: 47.250.84.25
-- type: trojan
-  password: Z5lvhmLqSc
-  name: 🇸🇬 新加坡 | SGP
-  server: matrix.phonicsindia.mobi
-  port: 48994
-  udp: true
-  sni: m.microsoft.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇦[www.v2nodes.com] trojan-CA-...
-  - 🏳[www.v2nodes.com] trojan-
-  - 🇺🇸US_3|2.9MB/s
-  - 🇳🇱NL_19|1.3MB/s
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - '🏳[www.v2nodes.com] trojan- #2'
   - '🇮🇳 印度 | IND #1'
-  - 🇨🇳 CN_45
-  - 🇯🇵 日本 | JPN
   - 🇫🇮[www.v2nodes.com] trojan-FI-...
-  - 🇸🇬 新加坡 | SGP
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇸🇬 新加坡 | SGP
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🏳[www.v2nodes.com] trojan- #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇨🇦[www.v2nodes.com] trojan-CA-...
-  - 🏳[www.v2nodes.com] trojan-
-  - 🇺🇸US_3|2.9MB/s
-  - 🇳🇱NL_19|1.3MB/s
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - '🏳[www.v2nodes.com] trojan- #2'
   - '🇮🇳 印度 | IND #1'
-  - 🇨🇳 CN_45
-  - 🇯🇵 日本 | JPN
   - 🇫🇮[www.v2nodes.com] trojan-FI-...
-  - 🇸🇬 新加坡 | SGP
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇸🇬 新加坡 | SGP
+  - '🇸🇬 新加坡 | SGP #3'
+  - '🏳[www.v2nodes.com] trojan- #1'
 rules:
 - MATCH,SELECT

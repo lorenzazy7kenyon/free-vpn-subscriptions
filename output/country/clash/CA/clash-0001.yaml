@@ -10,56 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
-  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
-  server: 188.114.97.1
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: orc.a56.me
-  ws-opts:
-    path: /cdnwsfp=chrome
-    headers:
-      Host: orc.a56.me
-- type: vless
-  uuid: 4bde8d55-d91c-45e9-9b36-e6448a194527
-  name: 🇳🇱NL_8|2.8MB/s
-  server: 188.114.97.6
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: dfsuporte.garena.com.ex33r.eu.cc
-  ws-opts:
-    path: /sg-amzfp=chrome
-    headers:
-      Host: dfsuporte.garena.com.ex33r.eu.cc
-- type: vless
-  uuid: fc60147e-76b8-4bc5-b691-90b2da79e3d2
-  name: 🇳🇱NL_13|1.6MB/s
-  server: 188.114.97.6
-  port: 8080
-  udp: true
-  network: ws
-  ws-opts:
-    path: /138.2.74.219-28616
-    headers:
-      Host: nautica-cff.kloningstrife002.workers.dev
-- type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  name: 🇳🇱NL_17|2.3MB/s
-  server: 188.114.98.0
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-2ott2x.pages.dev
-  ws-opts:
-    path: /flow=fp=unsafe
-    headers:
-      Host: senflarelink-node-2ott2x.pages.dev
 - type: vmess
   uuid: c8b455ad-fff1-43e9-9af9-d97585c4534a
   alterId: 0
@@ -75,6 +25,26 @@ proxies:
     path: /ryinsocksv2board
     headers:
       Host: ny-v2ray.ryin.vip
+- type: vless
+  uuid: 7f3a9c21-4b8e-4d01-a502-1a2b3c4d0311
+  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
+  server: 188.114.97.1
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: orc.a56.me
+  ws-opts:
+    path: /cdnwsfp=chrome
+    headers:
+      Host: orc.a56.me
+- type: ss
+  cipher: aes-256-gcm
+  password: Y6R9pAtvxxzmGC
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
+  server: 51.222.200.165
+  port: 5000
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
@@ -88,20 +58,6 @@ proxies:
   name: '🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
   server: 51.222.155.32
   port: 5003
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: Y6R9pAtvxxzmGC
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1558...
-  server: 51.222.200.165
-  port: 5000
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: kDWvXYZoTBcGkC4
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
-  server: 51.222.136.236
-  port: 8882
   udp: true
 - type: ss
   cipher: aes-256-gcm
@@ -120,16 +76,16 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: kDWvXYZoTBcGkC4
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
-  server: 51.79.49.116
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1557...
+  server: 51.222.136.236
   port: 8882
   udp: true
 - type: ss
   cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
-  server: 51.79.85.185
-  port: 8118
+  password: kDWvXYZoTBcGkC4
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1545...
+  server: 51.79.49.116
+  port: 8882
   udp: true
 - type: ss
   cipher: rc4-md5
@@ -138,43 +94,44 @@ proxies:
   server: 137.184.174.93
   port: 8080
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
+  server: 51.79.85.185
+  port: 8118
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇳🇱NL_13|1.6MB/s
-  - 🇳🇱NL_17|2.3MB/s
   - 未知131
+  - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - 🇨🇦[www.v2nodes.com] ss-CA-1558...
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - '🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 🇨🇦[www.v2nodes.com] ss-CA-1558...
-  - 🇨🇦[www.v2nodes.com] ss-CA-1557...
   - 🇨🇦[www.v2nodes.com] ss-CA-1546...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 🇨🇦[www.v2nodes.com] ss-CA-1557...
   - 🇨🇦[www.v2nodes.com] ss-CA-1545...
-  - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   - 🇨🇦CA-137.184.174.93-0240
+  - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇳🇱NL_13|1.6MB/s
-  - 🇳🇱NL_17|2.3MB/s
   - 未知131
+  - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - 🇨🇦[www.v2nodes.com] ss-CA-1558...
   - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - '🇨🇦[www.v2nodes.com] ss-CA-1546... #1'
-  - 🇨🇦[www.v2nodes.com] ss-CA-1558...
-  - 🇨🇦[www.v2nodes.com] ss-CA-1557...
   - 🇨🇦[www.v2nodes.com] ss-CA-1546...
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 🇨🇦[www.v2nodes.com] ss-CA-1557...
   - 🇨🇦[www.v2nodes.com] ss-CA-1545...
-  - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   - 🇨🇦CA-137.184.174.93-0240
+  - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
 rules:
 - MATCH,SELECT

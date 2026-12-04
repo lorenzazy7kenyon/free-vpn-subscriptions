@@ -10,25 +10,37 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: zhs000666
-  name: 🇫🇷 法国 | FRA
-  server: 146.59.105.122
+- type: vless
+  uuid: d7d724b5-17ce-4f3c-877d-dfbf0f07afa1
+  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  server: 150.251.113.34
   port: 443
   udp: true
-  sni: 666-4sd.pages.dev
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  name: '@VPsave'
+  server: 91.211.27.231
+  port: 42848
+  udp: true
+  sni: ''
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 | FRA
+  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - '@VPsave'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 | FRA
+  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - '@VPsave'
 rules:
 - MATCH,SELECT

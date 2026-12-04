@@ -10,30 +10,30 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 35d25899-ed20-46d9-9c7c-99c0d414d5e4
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇦🇺AU-139.99.237.62-0056
-  server: 139.99.237.62
-  port: 80
+- type: vless
+  uuid: 8be20011-59b1-4118-91ed-83e8e6b662cd
+  name: '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
+  server: 202.166.187.132
+  port: 443
   udp: true
+  network: ws
+  tls: true
+  servername: f.yoptybla.ru
   ws-opts:
-    path: /user
+    path: /fp=chrome
     headers:
-      Host: static.azadrah22.com
+      Host: f.yoptybla.ru
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺AU-139.99.237.62-0056
+  - '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇺AU-139.99.237.62-0056
+  - '🇫🇮[www.v2nodes.com] vless-FI-1... #2'
 rules:
 - MATCH,SELECT

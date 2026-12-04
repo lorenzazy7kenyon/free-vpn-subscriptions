@@ -29,15 +29,6 @@ proxies:
   port: 40647
   udp: true
 - type: hysteria2
-  password: 6aab8efdf13945829ae3699c342be406
-  name: Telegram:@v2rayng3
-  server: 31.76.80.69
-  port: 443
-  udp: true
-  sni: fiproxy1.lockdwn.com
-  obfs: salamander
-  obfs-password: uw9b2qq5rx
-- type: hysteria2
   password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
   name: '@vasl_bashim #2'
   server: 152.234.218.196
@@ -46,11 +37,20 @@ proxies:
   sni: media.embrofree.org
 - type: hysteria2
   password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  name: '@OutlineReleasedKey #5'
+  name: '@OutlineReleasedKey #4'
   server: 48.102.214.173
   port: 4444
   udp: true
   sni: fl1.edgeport.cloud
+- type: hysteria2
+  password: 6aab8efdf13945829ae3699c342be406
+  name: Telegram:@v2rayng3
+  server: 31.76.80.69
+  port: 443
+  udp: true
+  sni: fiproxy1.lockdwn.com
+  obfs: salamander
+  obfs-password: uw9b2qq5rx
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -59,17 +59,17 @@ proxy-groups:
   proxies:
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - Telegram:@v2rayng3
   - '@vasl_bashim #2'
-  - '@OutlineReleasedKey #5'
+  - '@OutlineReleasedKey #4'
+  - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - Telegram:@v2rayng3
   - '@vasl_bashim #2'
-  - '@OutlineReleasedKey #5'
+  - '@OutlineReleasedKey #4'
+  - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT

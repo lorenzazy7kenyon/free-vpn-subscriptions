@@ -11,31 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  name: 🇪🇪 爱沙尼亚 | EST
-  server: 31.58.212.76
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: wnFfa53eVYfaa1v98XRqL69tON4bzHRjTN0lA0w50BM
-    short-id: 8c5d1aac44870976
-- type: vless
-  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
-  name: 🇪🇪EE_2|2.7MB/s
-  server: 31.58.212.76
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: frames.larchstatic.com
-  client-fingerprint: chrome
-- type: vless
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
   name: 🇩🇪 德国 | DEU
   server: 107.150.93.52
@@ -47,7 +22,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  name: '🇩🇪 德国 | DEU #10'
+  name: '🇩🇪 德国 | DEU #1'
   server: 107.150.93.52
   port: 443
   udp: true
@@ -57,7 +32,7 @@ proxies:
   client-fingerprint: firefox
 - type: hysteria2
   password: 89a4df1a-9b59-42e9-8dea-f859b0161d29
-  name: '@OutlineReleasedKey #4'
+  name: '@OutlineReleasedKey #3'
   server: 94.183.170.54
   port: 443
   udp: true
@@ -69,19 +44,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪EE_2|2.7MB/s
   - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #10'
-  - '@OutlineReleasedKey #4'
+  - '🇩🇪 德国 | DEU #1'
+  - '@OutlineReleasedKey #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇪🇪EE_2|2.7MB/s
   - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #10'
-  - '@OutlineReleasedKey #4'
+  - '🇩🇪 德国 | DEU #1'
+  - '@OutlineReleasedKey #3'
 rules:
 - MATCH,SELECT

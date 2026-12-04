@@ -19,6 +19,17 @@ proxies:
   server: 46.8.237.242
   port: 80
   udp: true
+- type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  name: 🇳🇴[www.v2nodes.com] vless-NO-1...
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  client-fingerprint: qq
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -26,10 +37,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 未知135
+  - 🇳🇴[www.v2nodes.com] vless-NO-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知135
+  - 🇳🇴[www.v2nodes.com] vless-NO-1...
 rules:
 - MATCH,SELECT
