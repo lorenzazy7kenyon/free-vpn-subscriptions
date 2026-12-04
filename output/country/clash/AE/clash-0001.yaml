@@ -10,9 +10,22 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇦🇪AE-185.215.235.21-0031
+  server: 185.215.235.21
+  port: 80
+  udp: true
+  ws-opts:
+    path: /graphql
+    headers:
+      Host: koochehpas.com
 - type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  name: 🏳[www.v2nodes.com] vless-
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -23,14 +36,6 @@ proxies:
       Host: 95.174.68.188
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 🛜33@oneclickvpnkeys
-  server: 128.254.186.146
-  port: 13337
-  udp: true
-  sni: 'off'
-  skip-cert-verify: true
-- type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   name: '@OutlineReleasedKey #5'
   server: 128.254.186.38
   port: 13337
@@ -38,28 +43,29 @@ proxies:
   sni: mother-earth.fyi
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@OutlineReleasedKey #6'
-  server: 128.254.186.57
+  name: 🛜33@oneclickvpnkeys
+  server: 128.254.186.146
   port: 13337
   udp: true
-  sni: mother-earth.fyi
+  sni: 'off'
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - 🛜33@oneclickvpnkeys
+  - 🇦🇪AE-185.215.235.21-0031
+  - 🏳[www.v2nodes.com] vless-
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
+  - 🛜33@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - 🛜33@oneclickvpnkeys
+  - 🇦🇪AE-185.215.235.21-0031
+  - 🏳[www.v2nodes.com] vless-
   - '@OutlineReleasedKey #5'
-  - '@OutlineReleasedKey #6'
+  - 🛜33@oneclickvpnkeys
 rules:
 - MATCH,SELECT

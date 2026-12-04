@@ -12,24 +12,13 @@ dns:
 proxies:
 - type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  name: '🇸🇪 瑞典 | SWE #1'
+  name: '🇪🇪 爱沙尼亚 | EST #1'
   server: 196.196.148.227
   port: 443
   udp: true
   network: tcp
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  server: 196.196.148.76
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 8a2e72t.nl20.h1clayd.shop
   client-fingerprint: firefox
 - type: vless
   uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
@@ -42,8 +31,21 @@ proxies:
   servername: 6bab49t.pl4.h1clayd.click
   client-fingerprint: firefox
 - type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  name: 🇸🇪 瑞典 | SWE
+  server: 196.196.148.227
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
+    short-id: 5d790b096b251cd7
+- type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
   server: 196.196.148.85
   port: 443
   udp: true
@@ -57,17 +59,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - 🇸🇪 瑞典 | SWE
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇪 瑞典 | SWE #1'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - 🇸🇪 瑞典 | SWE
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
 rules:
 - MATCH,SELECT

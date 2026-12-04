@@ -1,12 +1,15 @@
 {
   "outbounds": [
     {
-      "method": "aes-256-gcm",
-      "password": "qpowi_vip_tunnel_2026_secure",
-      "server": "211.233.33.228",
-      "server_port": 8388,
-      "tag": "🇰🇷[www.v2nodes.com] ss-KR-1624...",
-      "type": "ss"
+      "server": "152.69.226.63",
+      "server_port": 25555,
+      "tag": "🇰🇷[www.v2nodes.com] vless-KR-1...",
+      "transport": {
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -26,22 +29,45 @@
       "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de"
     },
     {
-      "server": "152.69.226.63",
-      "server_port": 25555,
-      "tag": "🏳[www.v2nodes.com] vless- #4",
-      "transport": {
-        "path": "/",
-        "type": "ws"
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure",
+      "server": "211.233.33.228",
+      "server_port": 8388,
+      "tag": "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+      "type": "ss"
+    },
+    {
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "server": "3.35.171.12",
+      "server_port": 443,
+      "tag": "🇰🇷 韩国 | KOR #1",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com"
       },
-      "type": "vless",
-      "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d"
+      "type": "hysteria2"
+    },
+    {
+      "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
+      "server": "43.203.236.65",
+      "server_port": 443,
+      "tag": "🇰🇷 韩国 | KOR",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.bing.com"
+      },
+      "type": "hysteria2"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇰🇷[www.v2nodes.com] ss-KR-1624...",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🏳[www.v2nodes.com] vless- #4"
+        "🇰🇷[www.v2nodes.com] vless-KR-1...",
+        "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+        "🇰🇷 韩国 | KOR #1",
+        "🇰🇷 韩国 | KOR"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -50,9 +76,11 @@
     {
       "outbounds": [
         "auto",
-        "🇰🇷[www.v2nodes.com] ss-KR-1624...",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🏳[www.v2nodes.com] vless- #4"
+        "🇰🇷[www.v2nodes.com] vless-KR-1...",
+        "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+        "🇰🇷 韩国 | KOR #1",
+        "🇰🇷 韩国 | KOR"
       ],
       "tag": "select",
       "type": "selector"

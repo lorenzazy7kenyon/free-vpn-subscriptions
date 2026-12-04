@@ -12,21 +12,21 @@ dns:
 proxies:
 - type: vless
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  name: 🇩🇪 德国 | DEU
+  name: '🇩🇪 德国 | DEU #5'
   server: 107.150.93.52
   port: 443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: 30b206c7.ferrin.uk
   client-fingerprint: firefox
 - type: vless
   uuid: 30b206c7-d2b5-4ba7-acf6-5e09b67fc602
-  name: '🇩🇪 德国 | DEU #1'
+  name: 🇪🇪 爱沙尼亚 | EST
   server: 107.150.93.52
   port: 443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
   servername: 30b206c7.ferrin.uk
   client-fingerprint: firefox
@@ -44,15 +44,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #1'
+  - '🇩🇪 德国 | DEU #5'
+  - 🇪🇪 爱沙尼亚 | EST
   - '@OutlineReleasedKey #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #1'
+  - '🇩🇪 德国 | DEU #5'
+  - 🇪🇪 爱沙尼亚 | EST
   - '@OutlineReleasedKey #3'
 rules:
 - MATCH,SELECT
