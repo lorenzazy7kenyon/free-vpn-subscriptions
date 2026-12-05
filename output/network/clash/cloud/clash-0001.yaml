@@ -38,6 +38,54 @@ proxies:
   server: 151.241.19.29
   port: 19999
   udp: true
+- type: vmess
+  uuid: 1f01e389-fbcb-494c-e46a-210ec36329c2
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知115
+  server: 140.83.57.20
+  port: 13118
+  udp: true
+  tls: true
+  servername: sg.11160321.de5.net
+  ws-opts:
+    path: /
+    headers:
+      Host: sg.11160321.de5.net
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 🇭🇰 香港 | HKG 3
+  server: 165.245.181.78
+  port: 443
+  udp: true
+  sni: hkk-2-8hhh.ccc3cosmo.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: hkk-2-8hhh.ccc3cosmo.top
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 🇲🇾 马来西亚 | MYS 5
+  server: 46.250.244.12
+  port: 443
+  udp: true
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  server: 102.37.156.224
+  port: 443
+  udp: true
 - type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   name: '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
@@ -49,13 +97,6 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  server: 102.37.156.224
-  port: 443
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -66,8 +107,11 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
+  - 未知115
+  - 🇭🇰 香港 | HKG 3
+  - 🇲🇾 马来西亚 | MYS 5
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
 - name: SELECT
   type: select
   proxies:
@@ -76,7 +120,10 @@ proxy-groups:
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
+  - 未知115
+  - 🇭🇰 香港 | HKG 3
+  - 🇲🇾 马来西亚 | MYS 5
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🇮🇳[www.v2nodes.com] vless-IN-1... #1'
 rules:
 - MATCH,SELECT

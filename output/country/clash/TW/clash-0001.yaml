@@ -10,26 +10,30 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: a5206a55-d5bd-41b9-92a5-bd27a90355ff
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: TW2
-  server: 103.160.180.26
-  port: 22222
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 🇲🇾 马来西亚 | MYS 4
+  server: 85.237.207.141
+  port: 443
   udp: true
+  sni: 44-ml-2.ccc4vortex.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: 44-ml-2.ccc4vortex.top
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - TW2
+  - 🇲🇾 马来西亚 | MYS 4
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - TW2
+  - 🇲🇾 马来西亚 | MYS 4
 rules:
 - MATCH,SELECT
