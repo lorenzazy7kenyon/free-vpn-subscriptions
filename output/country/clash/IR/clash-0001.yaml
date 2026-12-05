@@ -11,6 +11,19 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知74
+  server: 37.202.229.101
+  port: 8880
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 37.202.229.101
+- type: vmess
   uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
   alterId: 0
   cipher: auto
@@ -25,11 +38,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知74
   - 🇩🇪 德国 | DEU 6
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知74
   - 🇩🇪 德国 | DEU 6
 rules:
 - MATCH,SELECT

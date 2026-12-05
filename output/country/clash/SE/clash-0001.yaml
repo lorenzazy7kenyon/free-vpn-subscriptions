@@ -13,10 +13,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  name: '🏳[www.v2nodes.com] ss- #5'
   server: 138.199.55.243
   port: 19999
   udp: true
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: '🏳[www.v2nodes.com] vless- #13'
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
@@ -29,30 +39,49 @@ proxies:
     headers:
       Host: 5.178.109.174
 - type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🏳[www.v2nodes.com] vless- #10'
-  server: 138.124.86.230
-  port: 48115
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  name: 🇸🇪SE_1|1.6MB/s
+  server: 94.185.83.38
+  port: 443
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: key-master-saver.com
   client-fingerprint: firefox
+- type: vless
+  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
+  name: 🇸🇪 瑞典 | SWE
+  server: 94.185.83.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: key-master-saver.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
+    short-id: 1c3e8241a8743df9
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🏳[www.v2nodes.com] ss- #5'
+  - '🏳[www.v2nodes.com] vless- #13'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🏳[www.v2nodes.com] vless- #10'
+  - 🇸🇪SE_1|1.6MB/s
+  - 🇸🇪 瑞典 | SWE
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🏳[www.v2nodes.com] ss- #5'
+  - '🏳[www.v2nodes.com] vless- #13'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🏳[www.v2nodes.com] vless- #10'
+  - 🇸🇪SE_1|1.6MB/s
+  - 🇸🇪 瑞典 | SWE
 rules:
 - MATCH,SELECT

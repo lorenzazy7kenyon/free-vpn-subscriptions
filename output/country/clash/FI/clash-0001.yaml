@@ -28,21 +28,6 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知82
-  server: 132.243.22.80
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: hysteria2
   password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
   name: '@vasl_bashim #2'
@@ -50,13 +35,6 @@ proxies:
   port: 443
   udp: true
   sni: media.embrofree.org
-- type: hysteria2
-  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  name: '@OutlineReleasedKey #4'
-  server: 48.102.214.173
-  port: 4444
-  udp: true
-  sni: fl1.edgeport.cloud
 - type: hysteria2
   password: 6aab8efdf13945829ae3699c342be406
   name: Telegram:@v2rayng3
@@ -66,6 +44,13 @@ proxies:
   sni: fiproxy1.lockdwn.com
   obfs: salamander
   obfs-password: uw9b2qq5rx
+- type: hysteria2
+  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
+  name: '@OutlineReleasedKey #4'
+  server: 48.102.214.173
+  port: 4444
+  udp: true
+  sni: fl1.edgeport.cloud
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -74,19 +59,17 @@ proxy-groups:
   proxies:
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - 未知82
   - '@vasl_bashim #2'
-  - '@OutlineReleasedKey #4'
   - Telegram:@v2rayng3
+  - '@OutlineReleasedKey #4'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
-  - 未知82
   - '@vasl_bashim #2'
-  - '@OutlineReleasedKey #4'
   - Telegram:@v2rayng3
+  - '@OutlineReleasedKey #4'
 rules:
 - MATCH,SELECT

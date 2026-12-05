@@ -1,26 +1,51 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
-      "server": "5.181.158.195",
-      "server_port": 8463,
-      "tag": "🇩🇪[www.v2nodes.com] vless-DE-1... #13",
+      "server": "94.103.2.48",
+      "server_port": 443,
+      "tag": "🇳🇱 荷兰 | NLD",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "svoboda2.bystriynet.online",
+        "reality": {
+          "enabled": true,
+          "public_key": "WScRDlKWcs7NSnn1ljMxB-eN4fcMhpc_Zgb_J3XmzDU",
+          "short_id": "8f6b499e"
+        },
+        "server_name": "www.nespresso.com",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
       "type": "vless",
-      "uuid": "1c8f7130-8c1a-4949-831d-1d45b39c795b"
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217"
+    },
+    {
+      "server": "94.103.2.48",
+      "server_port": 443,
+      "tag": "🇳🇱NL_4|1.7MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.nespresso.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "service_name": "grpc",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "ca416814-a49f-4994-8558-b0475df6b217"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇩🇪[www.v2nodes.com] vless-DE-1... #13"
+        "🇳🇱 荷兰 | NLD",
+        "🇳🇱NL_4|1.7MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +54,8 @@
     {
       "outbounds": [
         "auto",
-        "🇩🇪[www.v2nodes.com] vless-DE-1... #13"
+        "🇳🇱 荷兰 | NLD",
+        "🇳🇱NL_4|1.7MB/s"
       ],
       "tag": "select",
       "type": "selector"

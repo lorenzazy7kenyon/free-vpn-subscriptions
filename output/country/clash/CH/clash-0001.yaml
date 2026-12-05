@@ -10,6 +10,31 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: fda89998-7e9a-4494-857a-cd0d00661b58
+  name: 🇬🇧 英国 | GBR
+  server: 194.147.173.117
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: uk1.connectsuite.org
+  client-fingerprint: chrome
+  ws-opts:
+    path: /cdn-cgi/ws
+    headers:
+      Host: uk1.connectsuite.org
+- type: vless
+  uuid: 3950b45e-740d-4dca-ac95-505ec8534592
+  name: '🏳[www.v2nodes.com] vless- #3'
+  server: 45.90.59.15
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -37,6 +62,8 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇬🇧 英国 | GBR
+  - '🏳[www.v2nodes.com] vless- #3'
   - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
@@ -44,6 +71,8 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - 🇬🇧 英国 | GBR
+  - '🏳[www.v2nodes.com] vless- #3'
   - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'

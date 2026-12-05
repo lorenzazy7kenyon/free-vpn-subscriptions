@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  name: 🇱🇹LT_1|2.1MB/s
+  name: 🇱🇹 立陶宛 | LTU
   server: 89.40.0.183
   port: 443
   udp: true
@@ -20,17 +20,20 @@ proxies:
   tls: true
   servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
+  reality-opts:
+    public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
+    short-id: 0b7a02ad3ef5b4e3
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹LT_1|2.1MB/s
+  - 🇱🇹 立陶宛 | LTU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇱🇹LT_1|2.1MB/s
+  - 🇱🇹 立陶宛 | LTU
 rules:
 - MATCH,SELECT

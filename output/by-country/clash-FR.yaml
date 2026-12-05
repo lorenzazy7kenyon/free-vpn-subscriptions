@@ -11,12 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: '🏳[www.v2nodes.com] vless- #5'
-  server: 62.210.91.2
-  port: 23576
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  name: 🇫🇷[www.v2nodes.com] vless-FR-1...
+  server: 138.124.70.41
+  port: 14430
   udp: true
-  network: tcp
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 138.124.70.41
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  server: 38.109.228.110
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  server: 23.162.152.22
+  port: 19999
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -38,6 +56,13 @@ proxies:
   server: 167.17.64.175
   port: 19999
   udp: true
+- type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  name: '🏳[www.v2nodes.com] vless- #7'
+  server: 62.210.91.2
+  port: 23576
+  udp: true
+  network: tcp
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -45,84 +70,46 @@ proxies:
   server: 167.17.64.22
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  server: 23.162.152.22
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  server: 38.109.228.110
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 2bc80e77-9590-4ded-a48b-0eda493f611b
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知110
-  server: 145.239.55.210
-  port: 80
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
 - type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  server: 62.210.91.10
-  port: 23576
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇪🇸 西班牙 | ESP
+  server: 196.242.3.9
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: fuck.rkn
+  servername: c12d96t.es7.h1clayd.click
   client-fingerprint: chrome
-- type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  name: 🇫🇷[www.v2nodes.com] vless-FR-1...
-  server: 138.124.70.41
-  port: 14430
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] vless- #5'
+  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '🏳[www.v2nodes.com] vless- #7'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 未知110
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - 🇪🇸 西班牙 | ESP
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] vless- #5'
+  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '🏳[www.v2nodes.com] vless- #7'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - 未知110
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - 🇪🇸 西班牙 | ESP
 rules:
 - MATCH,SELECT
