@@ -10,26 +10,38 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #5'
-  server: 138.199.55.243
-  port: 19999
+- type: vmess
+  uuid: 6c168fcc-2231-4f3b-8c1e-f6391692df4a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知67
+  server: 185.146.173.59
+  port: 443
   udp: true
-- type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🏳[www.v2nodes.com] vless- #13'
-  server: 138.124.86.230
-  port: 48115
-  udp: true
-  network: grpc
   tls: true
-  servername: 138-124-86-230.sslip.io
+  servername: hms02.fxiaomi.sbs
+  ws-opts:
+    path: /link
+    headers:
+      Host: hms02.fxiaomi.sbs
+- type: vless
+  uuid: d6f86ea2-e932-4ee8-aa54-e5203d42c173
+  name: 🇸🇪 瑞典 | SWE
+  server: 31.57.211.76
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: thumbs.larchstatic.com
   client-fingerprint: firefox
+  reality-opts:
+    public-key: fEhncEschVKaOwFN1EEOabwKqc-zaq_3MdHoxYNJim8
+    short-id: 441f606393768ae4
 - type: vless
   uuid: 80de563a-cac8-40ea-8cb0-4cb082dd92f9
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   server: 5.178.109.174
   port: 14430
   udp: true
@@ -38,50 +50,51 @@ proxies:
     path: /vless
     headers:
       Host: 5.178.109.174
-- type: vless
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  name: 🇸🇪SE_1|1.6MB/s
-  server: 94.185.83.38
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
   udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
   tls: true
-  servername: key-master-saver.com
+  servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: vless
-  uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  name: 🇸🇪 瑞典 | SWE
-  server: 94.185.83.38
+- type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  name: '@VPsave #1'
+  server: 2.27.23.242
   port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: key-master-saver.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: 6VMgXXhZdJCiOG05EyK_zTHh00kpFGrZJeZIEPgqhjY
-    short-id: 1c3e8241a8743df9
+  sni: se-reserv.alderfield.apruxdomain.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] ss- #5'
-  - '🏳[www.v2nodes.com] vless- #13'
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪SE_1|1.6MB/s
+  - 未知67
   - 🇸🇪 瑞典 | SWE
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - '@VPsave #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] ss- #5'
-  - '🏳[www.v2nodes.com] vless- #13'
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪SE_1|1.6MB/s
+  - 未知67
   - 🇸🇪 瑞典 | SWE
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - '@VPsave #1'
 rules:
 - MATCH,SELECT

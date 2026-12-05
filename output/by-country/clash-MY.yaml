@@ -17,13 +17,6 @@ proxies:
   port: 443
   udp: true
   sni: 47.250.84.25
-- type: ss
-  cipher: aes-256-cfb
-  password: amazonskr05
-  name: 🇲🇾MY-47.254.200.156-0605
-  server: 47.254.200.156
-  port: 443
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -31,12 +24,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇲🇾MY-47.254.200.156-0605
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇲🇾MY-47.254.200.156-0605
 rules:
 - MATCH,SELECT
