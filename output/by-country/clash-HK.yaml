@@ -10,60 +10,23 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 🇭🇰 香港 | HKG 4
-  server: 23.147.232.7
-  port: 2096
-  udp: true
-  sni: hkk-2-8hhh.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: hkk-2-8hhh.ccc3cosmo.top
-- type: vmess
-  uuid: 45b83519-9c4f-4052-a11b-02e017b636d4
-  alterId: 0
-  cipher: auto
-  network: ws
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   name: '🇭🇰 香港 | HKG #1'
-  server: 47.244.120.197
-  port: 36703
+  server: 8.217.1.203
+  port: 8443
   udp: true
-  ws-opts:
-    path: /arki
-- type: vmess
-  uuid: b9de1bc9-baa7-41ac-86f7-ccd59695cb21
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: '🇭🇰 香港 | HKG #2'
-  server: 47.244.120.197
-  port: 23026
-  udp: true
-  ws-opts:
-    path: /arki
-    headers:
-      Host: 47.244.120.197
-- type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰HK-47.244.120.197-5389
-  server: 47.244.120.197
-  port: 44867
-  udp: true
-  ws-opts:
-    path: /arki
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
 - type: vmess
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇭🇰HK-47.86.90.31-0576
+  name: '🇭🇰 香港 | HKG #3'
   server: 47.86.90.31
   port: 443
   udp: true
@@ -75,7 +38,7 @@ proxies:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
 - type: vless
   uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  name: 🇭🇰 香港 | HKG
+  name: '🇭🇰 香港 | HKG #4'
   server: 8.210.92.38
   port: 443
   udp: true
@@ -84,77 +47,52 @@ proxies:
   tls: true
   servername: www.ebay.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
-    short-id: d78318845237d9a9
-- type: vmess
-  uuid: 845e6b08-2919-4290-ade0-5dc7dcea59ca
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: HK
-  server: 47.244.120.197
-  port: 44867
-  udp: true
-  ws-opts:
-    path: /arki?ed=2048
-- type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰HK-156.245.232.239-0303
-  server: 156.245.232.239
-  port: 35043
-  udp: true
-  ws-opts:
-    path: /
 - type: hysteria2
-  password: ePPsH1bMFD
-  name: '@VPsave #5'
-  server: 23.141.172.229
-  port: 50541
+  password: H7mP2xY9kJ4nQ8wR5tF6vB3z
+  name: 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  server: 202.146.222.54
+  port: 443
   udp: true
-  sni: is1-ssl.mzstatic.com
+  sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
 - type: hysteria2
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  name: '@V2rayNPVTConfig'
+  name: '@ConfigV2RayNG 🇭🇰'
   server: 152.32.254.68
   port: 5010
   udp: true
   sni: nas.aizhzo.com
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
+- type: hysteria2
+  password: ePPsH1bMFD
+  name: '@VPsave #6'
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 香港 | HKG 4
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - 🇭🇰HK-47.244.120.197-5389
-  - 🇭🇰HK-47.86.90.31-0576
-  - 🇭🇰 香港 | HKG
-  - HK
-  - 🇭🇰HK-156.245.232.239-0303
-  - '@VPsave #5'
-  - '@V2rayNPVTConfig'
+  - '🇭🇰 香港 | HKG #3'
+  - '🇭🇰 香港 | HKG #4'
+  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  - '@ConfigV2RayNG 🇭🇰'
+  - '@VPsave #6'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 香港 | HKG 4
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
-  - 🇭🇰HK-47.244.120.197-5389
-  - 🇭🇰HK-47.86.90.31-0576
-  - 🇭🇰 香港 | HKG
-  - HK
-  - 🇭🇰HK-156.245.232.239-0303
-  - '@VPsave #5'
-  - '@V2rayNPVTConfig'
+  - '🇭🇰 香港 | HKG #3'
+  - '🇭🇰 香港 | HKG #4'
+  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  - '@ConfigV2RayNG 🇭🇰'
+  - '@VPsave #6'
 rules:
 - MATCH,SELECT

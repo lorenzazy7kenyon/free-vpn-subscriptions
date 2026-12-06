@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  server: 213.176.92.148
-  port: 40647
-  udp: true
 - type: vless
   uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
   name: 🇫🇮[www.v2nodes.com] vless-FI-1...
@@ -28,17 +21,17 @@ proxies:
     path: /vless
     headers:
       Host: 45.144.234.157
-- type: hysteria2
-  password: 8ea3b839-a364-4402-992d-aa6b5d3d2166
-  name: '@OutlineReleasedKey #2'
-  server: 48.102.214.173
-  port: 4444
+- type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  sni: fl1.edgeport.cloud
 - type: hysteria2
-  password: fbc6b9d3-92fe-4937-9e73-5a9a75263a9c
-  name: '@vasl_bashim #3'
-  server: 152.234.218.196
+  password: 8bc569d4-ecad-4e0a-adda-4aabf731e1b0
+  name: 🇫🇮FI_2|2.3MB/s
+  server: 138.124.241.81
   port: 443
   udp: true
   sni: media.embrofree.org
@@ -57,19 +50,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - '@OutlineReleasedKey #2'
-  - '@vasl_bashim #3'
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 🇫🇮FI_2|2.3MB/s
   - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - '@OutlineReleasedKey #2'
-  - '@vasl_bashim #3'
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 🇫🇮FI_2|2.3MB/s
   - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT

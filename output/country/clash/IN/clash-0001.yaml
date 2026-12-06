@@ -10,9 +10,20 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 9db4c708-aef8-4359-821b-38e47990be0d
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇮🇳IN-152.67.8.205-5361
+  server: 152.67.8.205
+  port: 80
+  udp: true
+  ws-opts:
+    path: /
 - type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  name: '🏳[www.v2nodes.com] vless- #3'
+  name: '🏳[www.v2nodes.com] vless- #4'
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -27,11 +38,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] vless- #3'
+  - 🇮🇳IN-152.67.8.205-5361
+  - '🏳[www.v2nodes.com] vless- #4'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] vless- #3'
+  - 🇮🇳IN-152.67.8.205-5361
+  - '🏳[www.v2nodes.com] vless- #4'
 rules:
 - MATCH,SELECT

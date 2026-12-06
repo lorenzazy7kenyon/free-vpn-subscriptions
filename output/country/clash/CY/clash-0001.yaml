@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-203.24.108.8-0034
+  name: 🏁RELAY-203.24.108.8-0067
   server: 203.24.108.8
   port: 443
   udp: true
@@ -25,34 +25,17 @@ proxies:
     path: /ECTCJ0DF
     headers:
       Host: lg1.trump2023.us
-- type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-203.24.108.8-0339
-  server: 203.24.108.8
-  port: 443
-  udp: true
-  tls: true
-  servername: lg1.trump2023.us
-  ws-opts:
-    path: /
-    headers:
-      Host: lg1.trump2023.us
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-203.24.108.8-0034
-  - 🏁RELAY-203.24.108.8-0339
+  - 🏁RELAY-203.24.108.8-0067
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-203.24.108.8-0034
-  - 🏁RELAY-203.24.108.8-0339
+  - 🏁RELAY-203.24.108.8-0067
 rules:
 - MATCH,SELECT

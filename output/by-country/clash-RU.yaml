@@ -11,66 +11,15 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 7d01ce6f-a998-4f16-b76f-ca42461d44f3
-  name: '🇳🇱 荷兰 | NLD #4'
-  server: 196.240.5.22
-  port: 443
+  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
+  name: '🇺🇸 美国 | USA #2'
+  server: 196.240.125.230
+  port: 8443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 7d01ce6f.ferrin.uk
-  client-fingerprint: chrome
-- type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  name: '🏳[www.v2nodes.com] vless- #7'
-  server: 91.215.43.114
-  port: 443
-  udp: true
-  network: ws
-  ws-opts:
-    path: /gateway/v1/ws/791f9a4d19f715c2ffaedfbaf99d88bdsecurity=tls
-    headers:
-      Host: session.stream-stars.org
-- type: vless
-  uuid: 7d01ce6f-a998-4f16-b76f-ca42461d44f3
-  name: 🇳🇱 荷兰 | NLD
-  server: 196.240.5.22
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 7d01ce6f.ferrin.uk
-  client-fingerprint: chrome
-- type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  server: 188.225.44.208
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: origin.dgmasterai.org
-  client-fingerprint: ios
-- type: vless
-  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  server: 188.225.38.82
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: origin.dgmasterai.org
-  client-fingerprint: firefox
-- type: vless
-  uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-  name: 🇦🇹AT_1|2.9MB/s
-  server: 13.143.137.15
-  port: 31010
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
+  servername: api-v1-6b10251e.vmagnum.win
   client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
@@ -80,49 +29,8 @@ proxies:
   port: 5112
   udp: true
 - type: vless
-  uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  name: 🇷🇺RU_2|2.4MB/s
-  server: 48.102.213.255
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: ru1.meowcat.me
-  client-fingerprint: chrome
-- type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  name: '🇺🇸 美国 | USA #6'
-  server: 48.102.48.94
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
-- type: trojan
-  password: 5GLNLmNZFM
-  name: 🇳🇱NL_8|2.8MB/s
-  server: 159.194.246.98
-  port: 2053
-  udp: true
-  sni: 159.194.246.98
-- type: vless
-  uuid: 3f053e97-3329-459c-bf20-d8c74ca7d03a
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 95.81.123.150
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: make-academy.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: oRgfT_i7AzI-jnMtdxD1rUTQPTYZYQT2azgGN4xyMWs
-    short-id: 11fabcaec9235f38
-- type: vless
   uuid: 400a220c-4092-4a6c-96e5-55d63d88eb67
-  name: 🇪🇸 西班牙 | ESP
+  name: '🇪🇸 西班牙 | ESP #1'
   server: 13.143.137.15
   port: 31001
   udp: true
@@ -131,19 +39,35 @@ proxies:
   tls: true
   servername: a7e9803d2255.j.cloudfront.hls.ttvnw.net
   client-fingerprint: firefox
-  reality-opts:
-    public-key: 2gPjlDKHzQ8r5bfg_m7ekyEOfyh16WxD21-1GZYISXc
-    short-id: 5bc6cbb663c9561d
 - type: trojan
   password: 5GLNLmNZFM
-  name: 🇬🇧GB_2|1.8MB/s
+  name: 🇳🇱 荷兰 | NLD 4
+  server: 159.194.246.98
+  port: 2053
+  udp: true
+  sni: 159.194.246.98
+  skip-cert-verify: true
+- type: trojan
+  password: 5GLNLmNZFM
+  name: 🇬🇧 英国 | GBR
   server: 159.194.246.98
   port: 2095
   udp: true
   sni: 159.194.246.98
+  skip-cert-verify: true
+- type: vless
+  uuid: 774c9b17-929d-464a-bff6-08fa22cc5742
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  server: 188.225.38.82
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: origin.dgmasterai.org
+  client-fingerprint: firefox
 - type: hysteria2
   password: fb721937-6284-4892-9cbd-c3ba2cb66b4a
-  name: '@OutlineReleasedKey #8'
+  name: '@OutlineReleasedKey #7'
   server: 5.35.89.180
   port: 443
   udp: true
@@ -154,37 +78,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #4'
-  - '🏳[www.v2nodes.com] vless- #7'
-  - 🇳🇱 荷兰 | NLD
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  - 🇦🇹AT_1|2.9MB/s
+  - '🇺🇸 美国 | USA #2'
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 🇷🇺RU_2|2.4MB/s
-  - '🇺🇸 美国 | USA #6'
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇪🇸 西班牙 | ESP
-  - 🇬🇧GB_2|1.8MB/s
-  - '@OutlineReleasedKey #8'
+  - '🇪🇸 西班牙 | ESP #1'
+  - 🇳🇱 荷兰 | NLD 4
+  - 🇬🇧 英国 | GBR
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  - '@OutlineReleasedKey #7'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #4'
-  - '🏳[www.v2nodes.com] vless- #7'
-  - 🇳🇱 荷兰 | NLD
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  - 🇦🇹AT_1|2.9MB/s
+  - '🇺🇸 美国 | USA #2'
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 🇷🇺RU_2|2.4MB/s
-  - '🇺🇸 美国 | USA #6'
-  - 🇳🇱NL_8|2.8MB/s
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇪🇸 西班牙 | ESP
-  - 🇬🇧GB_2|1.8MB/s
-  - '@OutlineReleasedKey #8'
+  - '🇪🇸 西班牙 | ESP #1'
+  - 🇳🇱 荷兰 | NLD 4
+  - 🇬🇧 英国 | GBR
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  - '@OutlineReleasedKey #7'
 rules:
 - MATCH,SELECT

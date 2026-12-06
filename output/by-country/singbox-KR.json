@@ -1,11 +1,42 @@
 {
   "outbounds": [
     {
+      "method": "aes-256-gcm",
+      "password": "qpowi_vip_tunnel_2026_secure",
+      "server": "211.233.33.228",
+      "server_port": 8388,
+      "tag": "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+      "type": "ss"
+    },
+    {
+      "server": "131.186.16.166",
+      "server_port": 443,
+      "tag": "🇰🇷 韩国 | KOR",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "6t.us.ci",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "6t.us.ci"
+        },
+        "path": "/9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "9e6de9ae-8c01-403b-a4eb-0ce846d3734c"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "132.145.80.230",
       "server_port": 80,
-      "tag": "🇰🇷KR-132.145.80.230-0268",
+      "tag": "🇰🇷KR-132.145.80.230-0215",
       "transport": {
         "headers": {
           "Host": "kr02.a0a.xyz"
@@ -15,14 +46,6 @@
       },
       "type": "vmess",
       "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "qpowi_vip_tunnel_2026_secure",
-      "server": "211.233.33.228",
-      "server_port": 8388,
-      "tag": "🇰🇷[www.v2nodes.com] ss-KR-1624...",
-      "type": "ss"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -42,22 +65,6 @@
       "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "132.145.80.230",
-      "server_port": 80,
-      "tag": "🇰🇷KR-132.145.80.230-1101",
-      "transport": {
-        "headers": {
-          "Host": "kr02.a0a.xyz"
-        },
-        "path": "/cctv13.m3u8",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "5155860e-d07d-46c3-9128-3afbd84626c7"
-    },
-    {
       "server": "152.69.226.63",
       "server_port": 25555,
       "tag": "🇰🇷[www.v2nodes.com] vless-KR-1...",
@@ -69,10 +76,23 @@
       "uuid": "27c5483f-17f4-48ae-9a04-def53d88440d"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "161.118.136.62",
+      "server_port": 23620,
+      "tag": "🇰🇷 韩国 | KOR #2",
+      "transport": {
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "6843fee4-fb63-4e90-bda9-039e68aa0c43"
+    },
+    {
       "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "server": "54.180.227.175",
+      "server": "13.124.183.181",
       "server_port": 443,
-      "tag": "🇰🇷 韩国 | KOR",
+      "tag": "🇰🇷 韩国 | KOR #1",
       "tls": {
         "enabled": true,
         "insecure": true,
@@ -83,12 +103,13 @@
     {
       "interval": "5m",
       "outbounds": [
-        "🇰🇷KR-132.145.80.230-0268",
         "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+        "🇰🇷 韩国 | KOR",
+        "🇰🇷KR-132.145.80.230-0215",
         "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
-        "🇰🇷KR-132.145.80.230-1101",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🇰🇷 韩国 | KOR"
+        "🇰🇷 韩国 | KOR #2",
+        "🇰🇷 韩国 | KOR #1"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -97,12 +118,13 @@
     {
       "outbounds": [
         "auto",
-        "🇰🇷KR-132.145.80.230-0268",
         "🇰🇷[www.v2nodes.com] ss-KR-1624...",
+        "🇰🇷 韩国 | KOR",
+        "🇰🇷KR-132.145.80.230-0215",
         "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
-        "🇰🇷KR-132.145.80.230-1101",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🇰🇷 韩国 | KOR"
+        "🇰🇷 韩国 | KOR #2",
+        "🇰🇷 韩国 | KOR #1"
       ],
       "tag": "select",
       "type": "selector"

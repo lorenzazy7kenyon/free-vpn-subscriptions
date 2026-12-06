@@ -11,18 +11,8 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  name: 🇱🇹[www.v2nodes.com] vless-LT-1...
-  server: 89.40.0.183
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt3.h1clayd.click
-  client-fingerprint: firefox
-- type: vless
   uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  name: 🇵🇱PL_2|1.4MB/s
+  name: 🇵🇱 波兰 | POL 2
   server: 89.40.1.66
   port: 443
   udp: true
@@ -36,13 +26,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
-  - 🇵🇱PL_2|1.4MB/s
+  - 🇵🇱 波兰 | POL 2
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
-  - 🇵🇱PL_2|1.4MB/s
+  - 🇵🇱 波兰 | POL 2
 rules:
 - MATCH,SELECT

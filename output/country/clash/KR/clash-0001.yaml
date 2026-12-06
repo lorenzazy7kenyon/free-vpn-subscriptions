@@ -10,19 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇰🇷KR-132.145.80.230-0268
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: kr02.a0a.xyz
 - type: ss
   cipher: aes-256-gcm
   password: qpowi_vip_tunnel_2026_secure
@@ -30,6 +17,33 @@ proxies:
   server: 211.233.33.228
   port: 8388
   udp: true
+- type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  name: 🇰🇷 韩国 | KOR
+  server: 131.186.16.166
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: 6t.us.ci
+  client-fingerprint: chrome
+  ws-opts:
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
+    headers:
+      Host: 6t.us.ci
+- type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇰🇷KR-132.145.80.230-0215
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: kr02.a0a.xyz
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -41,19 +55,6 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇰🇷KR-132.145.80.230-1101
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: kr02.a0a.xyz
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -63,10 +64,21 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: '🇰🇷 韩国 | KOR #2'
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  ws-opts:
+    path: /
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: 🇰🇷 韩国 | KOR
-  server: 54.180.227.175
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 13.124.183.181
   port: 443
   udp: true
   sni: www.bing.com
@@ -77,21 +89,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷KR-132.145.80.230-0268
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - 🇰🇷KR-132.145.80.230-1101
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 🇰🇷 韩国 | KOR
+  - 🇰🇷KR-132.145.80.230-0215
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - '🇰🇷 韩国 | KOR #2'
+  - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷KR-132.145.80.230-0268
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - 🇰🇷KR-132.145.80.230-1101
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 🇰🇷 韩国 | KOR
+  - 🇰🇷KR-132.145.80.230-0215
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - '🇰🇷 韩国 | KOR #2'
+  - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT

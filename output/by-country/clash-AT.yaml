@@ -17,30 +17,16 @@ proxies:
   server: 152.53.1.57
   port: 8388
   udp: true
-- type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 🇺🇸 美国 | USA 4
-  server: 193.219.97.183
+- type: vless
+  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
+  name: 🇵🇱PL_2|1.3MB/s
+  server: 152.53.19.95
   port: 443
   udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
   network: tcp
-  name: 未知98
-  server: 154.47.19.225
-  port: 1270
-  udp: true
   tls: true
-  servername: xmfhlpy.com
+  servername: mama542.baklajann.ru
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -48,14 +34,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 🇺🇸 美国 | USA 4
-  - 未知98
+  - 🇵🇱PL_2|1.3MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 🇺🇸 美国 | USA 4
-  - 未知98
+  - 🇵🇱PL_2|1.3MB/s
 rules:
 - MATCH,SELECT

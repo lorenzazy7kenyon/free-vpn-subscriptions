@@ -10,39 +10,47 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 5deae1c9-3e07-49ad-b71c-41bcd526796d
+  name: 马来西亚|@ripaojiedian
+  server: 156.59.62.115
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
 - type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
-  name: 🇲🇾[www.v2nodes.com] trojan-MY-...
+  name: '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
   server: 47.250.84.25
   port: 443
   udp: true
   sni: 47.250.84.25
-- type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 🇺🇸 美国 | USA 22
-  server: 47.250.81.46
-  port: 2087
+- type: hysteria2
+  password: N1_cT1DWTo8QV5q0GckpOynd
+  name: 🇲🇾MY_1|2.7MB/s
+  server: 156.59.62.115
+  port: 443
   udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
+  sni: my.zen.fastline0927.com
   skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇺🇸 美国 | USA 22
+  - 马来西亚|@ripaojiedian
+  - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
+  - 🇲🇾MY_1|2.7MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇺🇸 美国 | USA 22
+  - 马来西亚|@ripaojiedian
+  - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
+  - 🇲🇾MY_1|2.7MB/s
 rules:
 - MATCH,SELECT

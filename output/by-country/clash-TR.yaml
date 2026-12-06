@@ -11,27 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: f5f293ed-e177-4c91-84df-ccf4c9a3e262
+  uuid: 01c3e638-85d9-4907-a7cc-9c951a98d255
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知101
-  server: 93.114.98.23
-  port: 2083
+  name: 未知52
+  server: 206.1.101.206
+  port: 8080
   udp: true
-  tls: true
-  servername: ty7v85hv2391.dx1dx.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知101
+  - 未知52
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知101
+  - 未知52
 rules:
 - MATCH,SELECT

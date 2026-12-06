@@ -10,12 +10,38 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 50414e45-4c5f-5a45-5553-2f2dd630eb13
+  name: 🇺🇸US_3|1021KB/s
+  server: 45.131.209.239
+  port: 2052
+  udp: true
+  network: ws
+  ws-opts:
+    path: /stream/PANEL_ZEUS/2f2dd630eb13
+    headers:
+      Host: 49zbw8e1u7ps.samanlolom3.workers.dev
+- type: vmess
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.30.188.120-0071
+  server: 203.30.188.120
+  port: 443
+  udp: true
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
 - type: vmess
   uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-203.30.190.190-0035
+  name: 🏁RELAY-203.30.190.190-0066
   server: 203.30.190.190
   port: 443
   udp: true
@@ -30,14 +56,14 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-203.30.190.190-0338
-  server: 203.30.190.190
+  name: 🏁RELAY-203.30.188.188-0059
+  server: 203.30.188.188
   port: 443
   udp: true
   tls: true
   servername: lg1.trump2023.us
   ws-opts:
-    path: /
+    path: /ECTCJ0DF
     headers:
       Host: lg1.trump2023.us
 proxy-groups:
@@ -46,13 +72,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-203.30.190.190-0035
-  - 🏁RELAY-203.30.190.190-0338
+  - 🇺🇸US_3|1021KB/s
+  - 🏁RELAY-203.30.188.120-0071
+  - 🏁RELAY-203.30.190.190-0066
+  - 🏁RELAY-203.30.188.188-0059
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-203.30.190.190-0035
-  - 🏁RELAY-203.30.190.190-0338
+  - 🇺🇸US_3|1021KB/s
+  - 🏁RELAY-203.30.188.120-0071
+  - 🏁RELAY-203.30.190.190-0066
+  - 🏁RELAY-203.30.188.188-0059
 rules:
 - MATCH,SELECT

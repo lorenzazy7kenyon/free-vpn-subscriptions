@@ -11,31 +11,65 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 5f1d6d32-76b3-4562-8982-df2b7c122708
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知62
-  server: 190.93.244.201
+  name: 🏁RELAY-190.93.244.200-0077
+  server: 190.93.244.200
   port: 443
   udp: true
   tls: true
-  servername: argo-tunnel.111874.xyz
+  servername: opfr1.v2rayfree1.xyz
   ws-opts:
-    path: /5f1d6d32-76b3-4562-8982-df2b7c122708-vm
+    path: /IYKLD53M
     headers:
-      Host: argo-tunnel.111874.xyz
+      Host: opfr1.v2rayfree1.xyz
+- type: vmess
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.245.170-0076
+  server: 190.93.245.170
+  port: 443
+  udp: true
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
+- type: vmess
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.246.195-0075
+  server: 190.93.246.195
+  port: 443
+  udp: true
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知62
+  - 🏁RELAY-190.93.244.200-0077
+  - 🏁RELAY-190.93.245.170-0076
+  - 🏁RELAY-190.93.246.195-0075
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知62
+  - 🏁RELAY-190.93.244.200-0077
+  - 🏁RELAY-190.93.245.170-0076
+  - 🏁RELAY-190.93.246.195-0075
 rules:
 - MATCH,SELECT
