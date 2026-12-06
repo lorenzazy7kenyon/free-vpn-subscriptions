@@ -23,6 +23,17 @@ proxies:
     path: /fp=chrome
     headers:
       Host: f.yoptybla.ru
+- type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  name: 🇮🇱[www.v2nodes.com] vless-IL-1...
+  server: 196.242.10.64
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 805c0et.il1.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -30,10 +41,12 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇮🇱[www.v2nodes.com] vless-IL-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇫🇮[www.v2nodes.com] vless-FI-1... #1'
+  - 🇮🇱[www.v2nodes.com] vless-IL-1...
 rules:
 - MATCH,SELECT

@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知15
+  server: 62.93.166.184
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,16 +28,6 @@ proxies:
   server: 138.199.55.243
   port: 19999
   udp: true
-- type: vless
-  uuid: 7df34350-ff59-41a2-a5b4-cb6d335f7c0d
-  name: 🇵🇱PL_1|1.2MB/s
-  server: 153.92.126.221
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 51.baklajann.ru
-  client-fingerprint: chrome
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
@@ -39,7 +40,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: e7fcb8cf-318b-0002-bf77-890dda2ca769
-  name: '🇸🇪 瑞典 | SWE #1'
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   server: 94.185.83.38
   port: 443
   udp: true
@@ -65,19 +66,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知15
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 🇵🇱PL_1|1.2MB/s
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇸🇪 瑞典 | SWE #1'
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知15
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 🇵🇱PL_1|1.2MB/s
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇸🇪 瑞典 | SWE #1'
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
 rules:
 - MATCH,SELECT

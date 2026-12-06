@@ -10,25 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: hysteria2
-  password: gf1
-  name: '@VPsave'
-  server: 185.156.44.99
+- type: vless
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
+  name: 🇷🇴[www.v2nodes.com] vless-RO-1...
+  server: 46.28.67.55
   port: 443
   udp: true
-  sni: speedtest.tinkoff.ru
-  skip-cert-verify: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '@VPsave'
+  - 🇷🇴[www.v2nodes.com] vless-RO-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '@VPsave'
+  - 🇷🇴[www.v2nodes.com] vless-RO-1...
 rules:
 - MATCH,SELECT

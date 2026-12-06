@@ -1,21 +1,26 @@
 {
   "outbounds": [
     {
-      "password": "gf1",
-      "server": "185.156.44.99",
+      "flow": "xtls-rprx-vision",
+      "server": "46.28.67.55",
       "server_port": 443,
-      "tag": "@VPsave",
+      "tag": "🇷🇴[www.v2nodes.com] vless-RO-1...",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "speedtest.tinkoff.ru"
+        "insecure": false,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "type": "hysteria2"
+      "type": "vless",
+      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "@VPsave"
+        "🇷🇴[www.v2nodes.com] vless-RO-1..."
       ],
       "tag": "auto",
       "type": "urltest",
@@ -24,7 +29,7 @@
     {
       "outbounds": [
         "auto",
-        "@VPsave"
+        "🇷🇴[www.v2nodes.com] vless-RO-1..."
       ],
       "tag": "select",
       "type": "selector"

@@ -47,6 +47,37 @@ proxies:
   tls: true
   servername: www.ebay.com
   client-fingerprint: chrome
+- type: vmess
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: HK
+  server: 47.243.194.125
+  port: 443
+  udp: true
+  tls: true
+  servername: nycqg19zkwacpm1b.v.3dns.vip
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: nycqg19zkwacpm1b.v.3dns.vip
+- type: hysteria2
+  password: ePPsH1bMFD
+  name: '@VPsave #6'
+  server: 23.141.172.229
+  port: 50541
+  udp: true
+  sni: is1-ssl.mzstatic.com
+  skip-cert-verify: true
+- type: hysteria2
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  name: 🇭🇰HK_1|1.1MB/s
+  server: 45.196.221.231
+  port: 50099
+  udp: true
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
 - type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   name: 🇭🇰238268 | ⚡️Telegram = t.me/S...
@@ -54,6 +85,14 @@ proxies:
   port: 443
   udp: true
   sni: vpn-hk-004.fastervpn.world
+  skip-cert-verify: true
+- type: hysteria2
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  name: 🇭🇰HK_1|2.0MB/s
+  server: 45.196.221.231
+  port: 52891
+  udp: true
+  sni: iosapps.itunes.apple.com
   skip-cert-verify: true
 - type: hysteria2
   password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
@@ -64,14 +103,6 @@ proxies:
   sni: nas.aizhzo.com
   obfs: salamander
   obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
-- type: hysteria2
-  password: ePPsH1bMFD
-  name: '@VPsave #6'
-  server: 23.141.172.229
-  port: 50541
-  udp: true
-  sni: is1-ssl.mzstatic.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -81,9 +112,12 @@ proxy-groups:
   - '🇭🇰 香港 | HKG #1'
   - '🇭🇰 香港 | HKG #3'
   - '🇭🇰 香港 | HKG #4'
-  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
-  - '@ConfigV2RayNG 🇭🇰'
+  - HK
   - '@VPsave #6'
+  - 🇭🇰HK_1|1.1MB/s
+  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  - 🇭🇰HK_1|2.0MB/s
+  - '@ConfigV2RayNG 🇭🇰'
 - name: SELECT
   type: select
   proxies:
@@ -91,8 +125,11 @@ proxy-groups:
   - '🇭🇰 香港 | HKG #1'
   - '🇭🇰 香港 | HKG #3'
   - '🇭🇰 香港 | HKG #4'
-  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
-  - '@ConfigV2RayNG 🇭🇰'
+  - HK
   - '@VPsave #6'
+  - 🇭🇰HK_1|1.1MB/s
+  - 🇭🇰238268 | ⚡️Telegram = t.me/S...
+  - 🇭🇰HK_1|2.0MB/s
+  - '@ConfigV2RayNG 🇭🇰'
 rules:
 - MATCH,SELECT

@@ -10,6 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知108
+  server: 185.143.232.178
+  port: 8080
+  udp: true
+  ws-opts:
+    path: /s2BSpP6uUOPQ499phpYH87TsXl
+    headers:
+      Host: cdn.tr.one.nemava.com
 - type: vless
   uuid: 6cf23cdc-8797-473d-9fc6-634a76439cf9
   name: '🇩🇪 德国 | DEU #1'
@@ -20,28 +33,19 @@ proxies:
   tls: true
   servername: mother-earth.fyi
   client-fingerprint: firefox
-- type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知23
-  server: 94.182.145.114
-  port: 5390
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知108
   - '🇩🇪 德国 | DEU #1'
-  - 未知23
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知108
   - '🇩🇪 德国 | DEU #1'
-  - 未知23
 rules:
 - MATCH,SELECT

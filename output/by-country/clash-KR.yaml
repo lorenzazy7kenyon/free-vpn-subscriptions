@@ -31,19 +31,6 @@ proxies:
     path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048
     headers:
       Host: 6t.us.ci
-- type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇰🇷KR-132.145.80.230-0215
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: kr02.a0a.xyz
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -64,6 +51,16 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
+  name: 🇰🇷KR_1|1.1MB/s
+  server: 151.245.106.49
+  port: 2053
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
 - type: vmess
   uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
@@ -91,9 +88,9 @@ proxy-groups:
   proxies:
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇰🇷 韩国 | KOR
-  - 🇰🇷KR-132.145.80.230-0215
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷KR_1|1.1MB/s
   - '🇰🇷 韩国 | KOR #2'
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
@@ -102,9 +99,9 @@ proxy-groups:
   - AUTO
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇰🇷 韩国 | KOR
-  - 🇰🇷KR-132.145.80.230-0215
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷KR_1|1.1MB/s
   - '🇰🇷 韩国 | KOR #2'
   - '🇰🇷 韩国 | KOR #1'
 rules:
