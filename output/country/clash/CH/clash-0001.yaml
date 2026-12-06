@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭[www.v2nodes.com] ss-CH-1616...
-  server: 23.166.88.127
-  port: 19999
-  udp: true
 - type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 🇲🇾 马来西亚 | MYS 3
@@ -33,15 +26,15 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
-  server: 186.190.215.251
+  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  server: 79.127.184.104
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
-  server: 79.127.184.104
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1616...
+  server: 23.166.88.127
   port: 19999
   udp: true
 - type: vless
@@ -55,25 +48,32 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: firefox
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  server: 186.190.215.251
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇲🇾 马来西亚 | MYS 3
-  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🏳[www.v2nodes.com] vless-
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇲🇾 马来西亚 | MYS 3
-  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
   - '🇨🇭[www.v2nodes.com] ss-CH-1615... #1'
+  - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🏳[www.v2nodes.com] vless-
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
 rules:
 - MATCH,SELECT

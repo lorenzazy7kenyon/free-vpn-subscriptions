@@ -10,30 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇦🇪AE-185.215.235.21-0031
-  server: 185.215.235.21
-  port: 80
-  udp: true
-  ws-opts:
-    path: /graphql
-    headers:
-      Host: koochehpas.com
-- type: vless
-  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
-  server: 95.174.68.188
-  port: 14430
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 95.174.68.188
 - type: vless
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
@@ -45,9 +21,27 @@ proxies:
     path: /
     headers:
       Host: uae.unixzone.us
+- type: vless
+  uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
+  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  server: 95.174.68.188
+  port: 14430
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 95.174.68.188
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@OutlineReleasedKey #3'
+  name: '@vasl_bashim #1'
+  server: 128.254.186.113
+  port: 13337
+  udp: true
+  sni: mother-earth.fyi
+- type: hysteria2
+  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
+  name: '@OutlineReleasedKey #4'
   server: 128.254.186.38
   port: 13337
   udp: true
@@ -62,8 +56,8 @@ proxies:
   skip-cert-verify: true
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@vasl_bashim #1'
-  server: 128.254.186.113
+  name: '@OutlineReleasedKey #3'
+  server: 128.254.186.190
   port: 13337
   udp: true
   sni: mother-earth.fyi
@@ -73,21 +67,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪AE-185.215.235.21-0031
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '@OutlineReleasedKey #3'
-  - 🛜33@oneclickvpnkeys
+  - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '@vasl_bashim #1'
+  - '@OutlineReleasedKey #4'
+  - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇪AE-185.215.235.21-0031
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
-  - '@OutlineReleasedKey #3'
-  - 🛜33@oneclickvpnkeys
+  - 🇦🇪[www.v2nodes.com] vless-AE-1...
   - '@vasl_bashim #1'
+  - '@OutlineReleasedKey #4'
+  - 🛜33@oneclickvpnkeys
+  - '@OutlineReleasedKey #3'
 rules:
 - MATCH,SELECT

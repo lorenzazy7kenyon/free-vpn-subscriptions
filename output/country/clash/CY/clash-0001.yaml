@@ -25,17 +25,21 @@ proxies:
     path: /ECTCJ0DF
     headers:
       Host: lg1.trump2023.us
-- type: vless
-  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
-  name: 🇨🇾[www.v2nodes.com] vless-CY-1...
-  server: 213.111.177.107
+- type: vmess
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.24.108.8-0339
+  server: 203.24.108.8
   port: 443
   udp: true
-  network: ws
+  tls: true
+  servername: lg1.trump2023.us
   ws-opts:
-    path: /fp=chromesecurity=tls
+    path: /
     headers:
-      Host: vlso5.1d.mom
+      Host: lg1.trump2023.us
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -43,12 +47,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🏁RELAY-203.24.108.8-0034
-  - 🇨🇾[www.v2nodes.com] vless-CY-1...
+  - 🏁RELAY-203.24.108.8-0339
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🏁RELAY-203.24.108.8-0034
-  - 🇨🇾[www.v2nodes.com] vless-CY-1...
+  - 🏁RELAY-203.24.108.8-0339
 rules:
 - MATCH,SELECT

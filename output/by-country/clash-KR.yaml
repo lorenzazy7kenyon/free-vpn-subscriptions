@@ -15,12 +15,12 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇰🇷KR-132.145.80.230-1111
+  name: 🇰🇷KR-132.145.80.230-0268
   server: 132.145.80.230
   port: 80
   udp: true
   ws-opts:
-    path: /cctv13.m3u8
+    path: /
     headers:
       Host: kr02.a0a.xyz
 - type: ss
@@ -32,7 +32,7 @@ proxies:
   udp: true
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   server: 47.80.19.173
   port: 2053
   udp: true
@@ -41,9 +41,22 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
+- type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇰🇷KR-132.145.80.230-1101
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  ws-opts:
+    path: /cctv13.m3u8
+    headers:
+      Host: kr02.a0a.xyz
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  name: '🏳[www.v2nodes.com] vless- #3'
+  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   server: 152.69.226.63
   port: 25555
   udp: true
@@ -52,16 +65,8 @@ proxies:
     path: /
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: '🇰🇷 韩国 | KOR #1'
-  server: 13.124.59.246
-  port: 443
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: 🇰🇷 韩国 | KOR
-  server: 3.36.73.23
+  server: 54.180.227.175
   port: 443
   udp: true
   sni: www.bing.com
@@ -72,21 +77,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷KR-132.145.80.230-1111
+  - 🇰🇷KR-132.145.80.230-0268
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷KR-132.145.80.230-1101
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🏳[www.v2nodes.com] vless- #3'
-  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷KR-132.145.80.230-1111
+  - 🇰🇷KR-132.145.80.230-0268
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷KR-132.145.80.230-1101
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🏳[www.v2nodes.com] vless- #3'
-  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷 韩国 | KOR
 rules:
 - MATCH,SELECT

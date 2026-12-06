@@ -22,9 +22,31 @@
       "uuid": "40d496a6-ceeb-4096-baeb-4cc52b205621"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "203.30.190.190",
+      "server_port": 443,
+      "tag": "🏁RELAY-203.30.190.190-0338",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "lg1.trump2023.us"
+      },
+      "transport": {
+        "headers": {
+          "Host": "lg1.trump2023.us"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "40d496a6-ceeb-4096-baeb-4cc52b205621"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "🏁RELAY-203.30.190.190-0035"
+        "🏁RELAY-203.30.190.190-0035",
+        "🏁RELAY-203.30.190.190-0338"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -33,7 +55,8 @@
     {
       "outbounds": [
         "auto",
-        "🏁RELAY-203.30.190.190-0035"
+        "🏁RELAY-203.30.190.190-0035",
+        "🏁RELAY-203.30.190.190-0338"
       ],
       "tag": "select",
       "type": "selector"

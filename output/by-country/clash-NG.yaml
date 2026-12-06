@@ -11,19 +11,16 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
-  name: 🇪🇸 西班牙 | ESP
-  server: 196.196.149.18
-  port: 443
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  name: 🇪🇸ES_1|1.7MB/s
+  server: 196.196.149.13
+  port: 25661
   udp: true
-  flow: xtls-rprx-vision
+  flow: xtls-rprx-vision-udp443
   network: tcp
   tls: true
-  servername: 4935e4t.de25.h1clayd.click
+  servername: drive-spain.peregrine-sub.net
   client-fingerprint: chrome
-  reality-opts:
-    public-key: MzgB17ZFbKqs8pbC3EscTzHid_ENc-k_Cp6nXl-2knw
-    short-id: 6976d670818644cc
 - type: vless
   uuid: 4201786b-d99b-4147-a5f0-20d47acddb81
   name: '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
@@ -35,6 +32,19 @@ proxies:
   tls: true
   servername: 4935e4t.de25.h1clayd.click
   client-fingerprint: chrome
+- type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  name: 🇺🇸 美国 | USA
+  server: 196.196.149.34
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: 35295cx.us8.h1clayd.click
+  client-fingerprint: qq
+  reality-opts:
+    public-key: LsaTohbE6CqCH9UbYKwIybVXG3E5Wgz_X9czqas2LAI
+    short-id: 9acff4d98e2fbcc6
 - type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
   name: '🇺🇸 美国 | USA #17'
@@ -51,15 +61,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸ES_1|1.7MB/s
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - 🇺🇸 美国 | USA
   - '🇺🇸 美国 | USA #17'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸ES_1|1.7MB/s
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #1'
+  - 🇺🇸 美国 | USA
   - '🇺🇸 美国 | USA #17'
 rules:
 - MATCH,SELECT

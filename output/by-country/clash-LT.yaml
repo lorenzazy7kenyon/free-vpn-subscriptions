@@ -20,6 +20,16 @@ proxies:
   tls: true
   servername: bdc5a0t.lt3.h1clayd.click
   client-fingerprint: firefox
+- type: vless
+  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
+  name: 🇵🇱PL_2|1.4MB/s
+  server: 89.40.1.66
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: 4f008dg.pl9.nodegate.club
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -27,10 +37,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - 🇵🇱PL_2|1.4MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - 🇵🇱PL_2|1.4MB/s
 rules:
 - MATCH,SELECT
