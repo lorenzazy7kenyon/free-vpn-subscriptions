@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: trojan
+  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
+  name: 🇰🇷KR-138.2.115.240-3457
+  server: 138.2.115.240
+  port: 443
+  udp: true
+  sni: 138.2.115.240
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -21,16 +28,13 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  name: '🇰🇷 韩国 | KOR #2'
-  server: 151.245.106.49
-  port: 2053
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  server: 115.161.136.145
+  port: 10099
   udp: true
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: qpowi_vip_tunnel_2026_secure
@@ -38,19 +42,6 @@ proxies:
   server: 211.233.33.228
   port: 8388
   udp: true
-- type: vless
-  uuid: 97b915bb-f536-4565-8044-8c11b6cf8fd7
-  name: 🇰🇷 韩国 | KOR
-  server: 151.245.106.49
-  port: 2053
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY
-    short-id: c78cf8492031bfb0
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -62,8 +53,8 @@ proxies:
     path: /
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: '🇰🇷 韩国 | KOR #1'
-  server: 43.201.35.76
+  name: '🇰🇷 韩国 | KOR #3'
+  server: 3.36.78.57
   port: 443
   udp: true
   sni: www.bing.com
@@ -74,21 +65,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇰🇷KR-138.2.115.240-3457
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - '🇰🇷 韩国 | KOR #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - 🇰🇷 韩国 | KOR
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🇰🇷 韩国 | KOR #1'
+  - '🇰🇷 韩国 | KOR #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇰🇷KR-138.2.115.240-3457
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - '🇰🇷 韩国 | KOR #2'
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - 🇰🇷 韩国 | KOR
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🇰🇷 韩国 | KOR #1'
+  - '🇰🇷 韩国 | KOR #3'
 rules:
 - MATCH,SELECT

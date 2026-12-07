@@ -1,6 +1,17 @@
 {
   "outbounds": [
     {
+      "password": "3a2c0c6c-9ee5-c05f-c951-fcd73831983e",
+      "server": "138.2.115.240",
+      "server_port": 443,
+      "tag": "🇰🇷KR-138.2.115.240-3457",
+      "tls": {
+        "enabled": true,
+        "insecure": false
+      },
+      "type": "trojan"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "47.80.19.173",
       "server_port": 2053,
@@ -18,20 +29,12 @@
       "uuid": "319d5ffb-57e8-4bbd-ac0c-5d55d0c253de"
     },
     {
-      "server": "151.245.106.49",
-      "server_port": 2053,
-      "tag": "🇰🇷 韩国 | KOR #2",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7"
+      "method": "chacha20-ietf-poly1305",
+      "password": "12242",
+      "server": "115.161.136.145",
+      "server_port": 10099,
+      "tag": "🇰🇷[www.v2nodes.com] ss-KR-1126...",
+      "type": "ss"
     },
     {
       "method": "aes-256-gcm",
@@ -40,27 +43,6 @@
       "server_port": 8388,
       "tag": "🇰🇷[www.v2nodes.com] ss-KR-1624...",
       "type": "ss"
-    },
-    {
-      "server": "151.245.106.49",
-      "server_port": 2053,
-      "tag": "🇰🇷 韩国 | KOR",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "x5_irOppHeO29eglqk9Nia4vHuYNEtzl6hSaSJlG_nY",
-          "short_id": "c78cf8492031bfb0"
-        },
-        "server_name": "www.cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
-      },
-      "type": "vless",
-      "uuid": "97b915bb-f536-4565-8044-8c11b6cf8fd7"
     },
     {
       "server": "152.69.226.63",
@@ -75,9 +57,9 @@
     },
     {
       "password": "7e68e32f-8015-4f37-9082-70e8b0b58043",
-      "server": "43.201.35.76",
+      "server": "3.36.78.57",
       "server_port": 443,
-      "tag": "🇰🇷 韩国 | KOR #1",
+      "tag": "🇰🇷 韩国 | KOR #3",
       "tls": {
         "enabled": true,
         "insecure": true,
@@ -88,12 +70,12 @@
     {
       "interval": "5m",
       "outbounds": [
+        "🇰🇷KR-138.2.115.240-3457",
         "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
-        "🇰🇷 韩国 | KOR #2",
+        "🇰🇷[www.v2nodes.com] ss-KR-1126...",
         "🇰🇷[www.v2nodes.com] ss-KR-1624...",
-        "🇰🇷 韩国 | KOR",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🇰🇷 韩国 | KOR #1"
+        "🇰🇷 韩国 | KOR #3"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -102,12 +84,12 @@
     {
       "outbounds": [
         "auto",
+        "🇰🇷KR-138.2.115.240-3457",
         "🇰🇷[www.v2nodes.com] vless-KR-1... #1",
-        "🇰🇷 韩国 | KOR #2",
+        "🇰🇷[www.v2nodes.com] ss-KR-1126...",
         "🇰🇷[www.v2nodes.com] ss-KR-1624...",
-        "🇰🇷 韩国 | KOR",
         "🇰🇷[www.v2nodes.com] vless-KR-1...",
-        "🇰🇷 韩国 | KOR #1"
+        "🇰🇷 韩国 | KOR #3"
       ],
       "tag": "select",
       "type": "selector"

@@ -10,37 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  server: 82.118.22.161
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: safari
-- type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  name: 🇵🇱PL_4|2.3MB/s
-  server: 151.245.112.156
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
-- type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  name: 🇪🇸ES_1|1.4MB/s
-  server: 199.19.77.70
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: 035677g.es2.hopnode.icu
-  client-fingerprint: chrome
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -54,17 +23,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱PL_4|2.3MB/s
-  - 🇪🇸ES_1|1.4MB/s
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱PL_4|2.3MB/s
-  - 🇪🇸ES_1|1.4MB/s
   - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT

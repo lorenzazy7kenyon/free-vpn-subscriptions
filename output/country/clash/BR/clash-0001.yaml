@@ -23,6 +23,17 @@ proxies:
     path: /fp=chrome
     headers:
       Host: dkfsoyk9ju2as.cloudfront.net
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知111
+  server: 103.14.27.207
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -30,10 +41,12 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - 未知111
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - 未知111
 rules:
 - MATCH,SELECT

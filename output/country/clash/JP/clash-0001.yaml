@@ -11,27 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
-  name: 日本3|@ripaojiedian
-  server: 139.162.91.182
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
-- type: ss
-  cipher: aes-256-gcm
-  password: '123456'
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  server: 47.245.40.193
-  port: 5555
-  udp: true
-- type: vless
   uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   name: 日本4|@ripaojiedian
   server: 172.105.197.24
@@ -59,6 +38,38 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
+- type: vless
+  uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
+  name: 日本3|@ripaojiedian
+  server: 139.162.91.182
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
+- type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇯🇵JP-168.110.63.247-5764
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  ws-opts:
+    path: /vless
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  server: 47.245.40.193
+  port: 5555
+  udp: true
 - type: ss
   cipher: aes-128-gcm
   password: Bwlqh7GcFB
@@ -67,16 +78,20 @@ proxies:
   port: 53758
   udp: true
 - type: vmess
-  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  uuid: f23bb427c1f94373876c2f43e9f790f3
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇯🇵JP-168.110.63.247-0221
-  server: 168.110.63.247
-  port: 8081
+  name: 未知88
+  server: 210.138.37.53
+  port: 443
   udp: true
+  tls: true
+  servername: DrBKg16eGf3FZlM3.v.3dns.vip
   ws-opts:
-    path: /
+    path: /ws-vmess
+    headers:
+      Host: DrBKg16eGf3FZlM3.v.3dns.vip
 - type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
@@ -91,31 +106,46 @@ proxies:
   server: 84.247.155.196
   port: 443
   udp: true
+- type: vmess
+  uuid: c3bde296-8e44-4b8c-a325-577d5b3cc7c8
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇯🇵JP-168.110.63.247-0221
+  server: 168.110.63.247
+  port: 8081
+  udp: true
+  ws-opts:
+    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 日本3|@ripaojiedian
-  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 日本4|@ripaojiedian
   - 日本2|@ripaojiedian
+  - 日本3|@ripaojiedian
+  - 🇯🇵JP-168.110.63.247-5764
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 🇯🇵JP-168.138.205.100-0249
-  - 🇯🇵JP-168.110.63.247-0221
+  - 未知88
   - 🇯🇵[www.v2nodes.com] ss-JP-1544...
   - 🇯🇵JP-84.247.155.196-0258
+  - 🇯🇵JP-168.110.63.247-0221
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 日本3|@ripaojiedian
-  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 日本4|@ripaojiedian
   - 日本2|@ripaojiedian
+  - 日本3|@ripaojiedian
+  - 🇯🇵JP-168.110.63.247-5764
+  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
   - 🇯🇵JP-168.138.205.100-0249
-  - 🇯🇵JP-168.110.63.247-0221
+  - 未知88
   - 🇯🇵[www.v2nodes.com] ss-JP-1544...
   - 🇯🇵JP-84.247.155.196-0258
+  - 🇯🇵JP-168.110.63.247-0221
 rules:
 - MATCH,SELECT
