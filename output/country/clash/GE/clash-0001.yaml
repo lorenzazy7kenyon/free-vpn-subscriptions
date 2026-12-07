@@ -11,30 +11,26 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: bf14dc50-e9f2-49fd-8642-620446edeafb
-  name: 🇬🇪 GE_52
-  server: 194.135.119.82
-  port: 2053
+  uuid: 2da4ad05-f029-43a1-927c-fa50b817f2b5
+  name: 🇩🇪DE_11|1.8MB/s
+  server: 217.11.164.93
+  port: 443
   udp: true
-  network: ws
+  network: tcp
   tls: true
-  servername: v4-77j.pages.dev
+  servername: 3e043ex.de40.hopnode.icu
   client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: v4-77j.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇪 GE_52
+  - 🇩🇪DE_11|1.8MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇬🇪 GE_52
+  - 🇩🇪DE_11|1.8MB/s
 rules:
 - MATCH,SELECT

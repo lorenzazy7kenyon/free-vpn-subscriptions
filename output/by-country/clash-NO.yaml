@@ -10,24 +10,56 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: ARgvGZywA+gacgGV26Bvmu05+wZmRW/j+AdU+Z8Bt44=
-  name: '🏳[www.v2nodes.com] ss- #9'
-  server: 185.213.23.63
-  port: 990
+- type: trojan
+  password: f426d3c9-fb43-43c0-868b-898dfa451a74
+  name: 🇳🇴NO_1|2.2MB/s
+  server: 194.5.98.83
+  port: 8443
   udp: true
+  sni: likejennie.pages.dev
+  network: ws
+  ws-opts:
+    path: /
+- type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  name: '🇳🇴 挪威 | NOR #1'
+  server: 91.217.206.61
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: no2.starmy.store
+  client-fingerprint: chrome
+- type: vless
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  name: 🇳🇴 挪威 | NOR
+  server: 91.217.206.61
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: no2.starmy.store
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: dKvUWTu7FLs8g46_N_-FSMeGd9OWBFH3x9NrS71bNFM
+    short-id: e956f10dc81ca4e0
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] ss- #9'
+  - 🇳🇴NO_1|2.2MB/s
+  - '🇳🇴 挪威 | NOR #1'
+  - 🇳🇴 挪威 | NOR
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] ss- #9'
+  - 🇳🇴NO_1|2.2MB/s
+  - '🇳🇴 挪威 | NOR #1'
+  - 🇳🇴 挪威 | NOR
 rules:
 - MATCH,SELECT

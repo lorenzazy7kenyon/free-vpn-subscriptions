@@ -10,28 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 8c0676ea-ac9f-4de5-9c6f-b0de31e38704
-  name: '🇮🇪 爱尔兰 | IRL #1'
-  server: 83.141.70.167
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  name: 🇩🇪DE_2|2.5MB/s
+  server: 54.75.77.67
   port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: ch.primarymaster.online
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇪 爱尔兰 | IRL #1'
+  - 🇩🇪DE_2|2.5MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇪 爱尔兰 | IRL #1'
+  - 🇩🇪DE_2|2.5MB/s
 rules:
 - MATCH,SELECT

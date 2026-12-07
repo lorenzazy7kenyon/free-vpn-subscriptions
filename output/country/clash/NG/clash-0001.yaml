@@ -12,7 +12,18 @@ dns:
 proxies:
 - type: vless
   uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
-  name: '🇱🇾 LY_48 #1'
+  name: 🇪🇸ES_1|2.5MB/s
+  server: 196.196.149.13
+  port: 25661
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: drive-spain.peregrine-sub.net
+  client-fingerprint: chrome
+- type: vless
+  uuid: 53a44f0c-a480-4042-802c-92e796ed77c9
+  name: 🇱🇾 LY_46
   server: 196.196.149.13
   port: 25661
   udp: true
@@ -21,17 +32,22 @@ proxies:
   tls: true
   servername: drive-spain.peregrine-sub.net
   client-fingerprint: firefox
+  reality-opts:
+    public-key: 6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4
+    short-id: 515609a16c7e755d
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇱🇾 LY_48 #1'
+  - 🇪🇸ES_1|2.5MB/s
+  - 🇱🇾 LY_46
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇱🇾 LY_48 #1'
+  - 🇪🇸ES_1|2.5MB/s
+  - 🇱🇾 LY_46
 rules:
 - MATCH,SELECT

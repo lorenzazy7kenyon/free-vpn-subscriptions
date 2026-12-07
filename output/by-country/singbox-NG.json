@@ -1,13 +1,35 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
+      "flow": "xtls-rprx-vision-udp443",
       "server": "196.196.149.13",
       "server_port": 25661,
-      "tag": "🇱🇾 LY_48 #1",
+      "tag": "🇪🇸ES_1|2.5MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
+        "server_name": "drive-spain.peregrine-sub.net",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "196.196.149.13",
+      "server_port": 25661,
+      "tag": "🇱🇾 LY_46",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
+          "short_id": "515609a16c7e755d"
+        },
         "server_name": "drive-spain.peregrine-sub.net",
         "utls": {
           "enabled": true,
@@ -20,7 +42,8 @@
     {
       "interval": "5m",
       "outbounds": [
-        "🇱🇾 LY_48 #1"
+        "🇪🇸ES_1|2.5MB/s",
+        "🇱🇾 LY_46"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +52,8 @@
     {
       "outbounds": [
         "auto",
-        "🇱🇾 LY_48 #1"
+        "🇪🇸ES_1|2.5MB/s",
+        "🇱🇾 LY_46"
       ],
       "tag": "select",
       "type": "selector"
