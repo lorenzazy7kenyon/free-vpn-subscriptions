@@ -10,30 +10,30 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 🇺🇸 美国 | USA 13
-  server: 5.181.158.96
+- type: vless
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  name: '🇷🇴 罗马尼亚 | ROU #1'
+  server: 5.181.156.158
   port: 443
   udp: true
-  sni: uuu-2-8uuu.ccc3cosmo.top
-  skip-cert-verify: true
   network: ws
+  tls: true
+  servername: proxytunnel-3uq.pages.dev
   ws-opts:
-    path: /images
+    path: /fp=chrome
     headers:
-      Host: uuu-2-8uuu.ccc3cosmo.top
+      Host: proxytunnel-3uq.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA 13
+  - '🇷🇴 罗马尼亚 | ROU #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 | USA 13
+  - '🇷🇴 罗马尼亚 | ROU #1'
 rules:
 - MATCH,SELECT

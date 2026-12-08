@@ -24,17 +24,6 @@ proxies:
   server: 198.244.201.129
   port: 19999
   udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知15
-  server: 151.241.19.44
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -49,9 +38,16 @@ proxies:
   server: 151.241.19.36
   port: 19999
   udp: true
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  server: 102.37.156.224
+  port: 443
+  udp: true
 - type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  name: '🏳[www.v2nodes.com] vless- #9'
+  name: '🏳[www.v2nodes.com] vless- #8'
   server: 13.140.56.100
   port: 14430
   udp: true
@@ -60,13 +56,6 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  server: 102.37.156.224
-  port: 443
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -75,21 +64,19 @@ proxy-groups:
   proxies:
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - 未知15
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - '🏳[www.v2nodes.com] vless- #9'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🏳[www.v2nodes.com] vless- #8'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - 未知15
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
-  - '🏳[www.v2nodes.com] vless- #9'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🏳[www.v2nodes.com] vless- #8'
 rules:
 - MATCH,SELECT

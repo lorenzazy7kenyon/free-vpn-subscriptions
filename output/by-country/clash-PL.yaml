@@ -17,6 +17,16 @@ proxies:
   port: 42848
   udp: true
   sni: ''
+- type: hysteria2
+  password: tg_7011805559_kochkodevocka_ix3
+  name: 🇵🇱7@exclavevpn
+  server: 194.35.226.195
+  port: 443
+  udp: true
+  sni: network-pl.cpay.life
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +34,12 @@ proxy-groups:
   interval: 300
   proxies:
   - '@OutlineReleasedKey'
+  - 🇵🇱7@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '@OutlineReleasedKey'
+  - 🇵🇱7@exclavevpn
 rules:
 - MATCH,SELECT

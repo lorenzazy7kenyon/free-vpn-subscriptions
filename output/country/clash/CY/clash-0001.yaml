@@ -11,31 +11,48 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-203.24.108.8-0067
-  server: 203.24.108.8
+  name: 🏁RELAY-203.24.108.10-0083
+  server: 203.24.108.10
   port: 443
   udp: true
   tls: true
-  servername: lg1.trump2023.us
+  servername: lg10.cfcdn1.xyz
   ws-opts:
-    path: /ECTCJ0DF
+    path: /A2DJOPFT
     headers:
-      Host: lg1.trump2023.us
+      Host: lg10.cfcdn1.xyz
+- type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.24.108.9-0104
+  server: 203.24.108.9
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-203.24.108.8-0067
+  - 🏁RELAY-203.24.108.10-0083
+  - 🏁RELAY-203.24.108.9-0104
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-203.24.108.8-0067
+  - 🏁RELAY-203.24.108.10-0083
+  - 🏁RELAY-203.24.108.9-0104
 rules:
 - MATCH,SELECT

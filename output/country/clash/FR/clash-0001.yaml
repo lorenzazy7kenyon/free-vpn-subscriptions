@@ -10,32 +10,22 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  server: 138.124.70.41
+  port: 14430
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 138.124.70.41
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
   server: 23.162.152.22
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  server: 38.109.228.110
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  server: 167.17.64.27
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  server: 172.99.189.142
   port: 19999
   udp: true
 - type: ss
@@ -52,20 +42,48 @@ proxies:
   server: 167.17.64.22
   port: 19999
   udp: true
-- type: vless
-  uuid: 83e25355-f95f-4cba-bb7c-1a3cd0013ada
-  name: 🇩🇪 德国 | DEU
-  server: 99.86.109.20
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  server: 38.109.228.110
+  port: 19999
   udp: true
-  network: ws
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  server: 172.99.189.142
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 400a9bd2-6399-46c6-9f53-8cb8ffb2ba81
+  name: 🇫🇷FR_7|4.9MB/s
+  server: 78.17.208.185
+  port: 8444
+  udp: true
+  network: grpc
   tls: true
-  servername: d2z9bcyvvu13wk.cloudfront.net
-  client-fingerprint: chrome
-  ws-opts:
-    path: /?Telegram---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24---@iranping24//
-    headers:
-      Host: d2z9bcyvvu13wk.cloudfront.net
+  servername: 78-17-208-185.sslip.io
+  client-fingerprint: firefox
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知135
+  server: 46.105.222.155
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  server: 167.17.64.27
+  port: 19999
+  udp: true
 - type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   name: 🇪🇸[www.v2nodes.com] vless-ES-1...
@@ -79,36 +97,23 @@ proxies:
 - type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  name: '🇩🇪 德国 | DEU #5'
-  server: 13.39.112.201
+  name: 🇩🇪 德国 | DEU
+  server: 15.188.78.80
   port: 443
   udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知106
-  server: 90.127.143.135
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
-  uuid: 6cc745e3-4eb9-46c8-a4a1-85dee7b87edc
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  server: 138.124.70.41
-  port: 14430
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇪🇸 西班牙 | ESP
+  server: 196.242.3.9
+  port: 443
   udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 138.124.70.41
+  network: tcp
+  tls: true
+  servername: c12d96t.es7.h1clayd.click
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9XQoqN7-WFqEQyy7qCfnduEISTbInIc3O-JOCB7PM2w
+    short-id: 81aa48dc17a132ee
 - type: hysteria2
   password: capadma26f24cf
   name: ✅8@oneclickvpnkeys
@@ -134,34 +139,36 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - 🇩🇪 德国 | DEU
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - 🇫🇷FR_7|4.9MB/s
+  - 未知135
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - '🇩🇪 德国 | DEU #5'
-  - 未知106
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇩🇪 德国 | DEU
+  - 🇪🇸 西班牙 | ESP
   - ✅8@oneclickvpnkeys
   - AhmadV2ray 🇫🇷
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - 🇩🇪 德国 | DEU
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  - 🇫🇷FR_7|4.9MB/s
+  - 未知135
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - '🇩🇪 德国 | DEU #5'
-  - 未知106
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - 🇩🇪 德国 | DEU
+  - 🇪🇸 西班牙 | ESP
   - ✅8@oneclickvpnkeys
   - AhmadV2ray 🇫🇷
 rules:

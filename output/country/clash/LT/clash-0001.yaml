@@ -12,16 +12,6 @@ dns:
 proxies:
 - type: vless
   uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  name: 🇵🇱 波兰 | POL 3
-  server: 89.40.1.66
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: 4f008dg.pl9.nodegate.club
-  client-fingerprint: firefox
-- type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
   name: 🇵🇱 波兰 | POL
   server: 89.40.1.66
   port: 443
@@ -30,22 +20,17 @@ proxies:
   tls: true
   servername: 4f008dg.pl9.nodegate.club
   client-fingerprint: firefox
-  reality-opts:
-    public-key: k-gJmF2YZMvHT0BEhPwFwfggKar4SVwmven3j6PthEo
-    short-id: 5a315c38f545398e
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 | POL 3
   - 🇵🇱 波兰 | POL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 | POL 3
   - 🇵🇱 波兰 | POL
 rules:
 - MATCH,SELECT

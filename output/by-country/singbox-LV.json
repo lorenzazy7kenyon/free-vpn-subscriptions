@@ -1,10 +1,30 @@
 {
   "outbounds": [
     {
+      "server": "91.108.189.10",
+      "server_port": 443,
+      "tag": "🇱🇻LV_1|3.4MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "91-108-189-10.sslip.io",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "service_name": "grpc",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "400a9bd2-6399-46c6-9f53-8cb8ffb2ba81"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "94.183.234.245",
       "server_port": 443,
-      "tag": "🇱🇹[www.v2nodes.com] vless-LT-1... #1",
+      "tag": "🇫🇷[www.v2nodes.com] vless-FR-1...",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -20,7 +40,8 @@
     {
       "interval": "5m",
       "outbounds": [
-        "🇱🇹[www.v2nodes.com] vless-LT-1... #1"
+        "🇱🇻LV_1|3.4MB/s",
+        "🇫🇷[www.v2nodes.com] vless-FR-1..."
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +50,8 @@
     {
       "outbounds": [
         "auto",
-        "🇱🇹[www.v2nodes.com] vless-LT-1... #1"
+        "🇱🇻LV_1|3.4MB/s",
+        "🇫🇷[www.v2nodes.com] vless-FR-1..."
       ],
       "tag": "select",
       "type": "selector"

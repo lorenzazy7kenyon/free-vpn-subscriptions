@@ -10,31 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
-  name: 🇫🇮FI_1|1.1MB/s
-  server: 5.222.59.141
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: forall.proasist.cl
-  client-fingerprint: chrome
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知118
-  server: 95.81.126.119
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: ss
   cipher: aes-256-gcm
   password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
@@ -43,8 +18,49 @@ proxies:
   port: 40647
   udp: true
 - type: vless
+  uuid: 59b0d30e-9b29-4fda-a35c-b2901ec32db7
+  name: 🇫🇮[www.v2nodes.com] vless-FI-1...
+  server: 45.144.234.157
+  port: 14430
+  udp: true
+  network: ws
+  ws-opts:
+    path: /vless
+    headers:
+      Host: 45.144.234.157
+- type: vless
+  uuid: 6692a5a0-22b6-403f-b41a-e12eedfc50d6
+  name: 🇩🇪 德国 | DEU 9
+  server: 5.222.59.141
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: forall.proasist.cl
+  client-fingerprint: chrome
+- type: trojan
+  password: ibfM46RKgkn6AzpmqWlosaD1-s8z2qY1fRiavfD16Zs
+  name: 🇫🇮FI_2|2.5MB/s
+  server: 5.222.50.86
+  port: 443
+  udp: true
+  sni: 5.222.50.86
+  network: ws
+  ws-opts:
+    path: /connect/c793b4d749868ce5ebc23da06570f20e
+- type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  name: '🇳🇱 荷兰 | NLD #3'
+  name: 🇳🇱NL_2|3.2MB/s
+  server: 164.5.225.125
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
+- type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  name: 🇳🇱 荷兰 | NLD
   server: 164.5.225.125
   port: 443
   udp: true
@@ -52,36 +68,9 @@ proxies:
   tls: true
   servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: firefox
-- type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  name: '🇺🇸 美国 | USA #3'
-  server: 164.5.225.119
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 16b245t.us15.safetunn.shop
-  client-fingerprint: firefox
-- type: vless
-  uuid: fa68695f-0b9a-444b-9c7a-654cdc44203d
-  name: '🇺🇸 美国 | USA #2'
-  server: 164.5.225.118
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 16b245t.us15.safetunn.shop
-  client-fingerprint: firefox
-- type: hysteria2
-  password: 96c05d38-f509-4968-8970-4a11918983ec
-  name: 🚹62@oneclickvpnkeys
-  server: 177.202.65.183
-  port: 443
-  udp: true
-  sni: fi.alderfield.apruxdomain.xyz
-  skip-cert-verify: true
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
 - type: hysteria2
   password: 6aab8efdf13945829ae3699c342be406
   name: Telegram:@v2rayng3
@@ -91,31 +80,39 @@ proxies:
   sni: fiproxy1.lockdwn.com
   obfs: salamander
   obfs-password: uw9b2qq5rx
+- type: hysteria2
+  password: 96c05d38-f509-4968-8970-4a11918983ec
+  name: 🚹62@oneclickvpnkeys
+  server: 177.202.65.183
+  port: 443
+  udp: true
+  sni: fi.alderfield.apruxdomain.xyz
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮FI_1|1.1MB/s
-  - 未知118
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #2'
-  - 🚹62@oneclickvpnkeys
+  - 🇫🇮[www.v2nodes.com] vless-FI-1...
+  - 🇩🇪 德国 | DEU 9
+  - 🇫🇮FI_2|2.5MB/s
+  - 🇳🇱NL_2|3.2MB/s
+  - 🇳🇱 荷兰 | NLD
   - Telegram:@v2rayng3
+  - 🚹62@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇮FI_1|1.1MB/s
-  - 未知118
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - '🇳🇱 荷兰 | NLD #3'
-  - '🇺🇸 美国 | USA #3'
-  - '🇺🇸 美国 | USA #2'
-  - 🚹62@oneclickvpnkeys
+  - 🇫🇮[www.v2nodes.com] vless-FI-1...
+  - 🇩🇪 德国 | DEU 9
+  - 🇫🇮FI_2|2.5MB/s
+  - 🇳🇱NL_2|3.2MB/s
+  - 🇳🇱 荷兰 | NLD
   - Telegram:@v2rayng3
+  - 🚹62@oneclickvpnkeys
 rules:
 - MATCH,SELECT

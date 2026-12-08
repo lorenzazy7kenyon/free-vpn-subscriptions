@@ -11,29 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
+  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知108
-  server: 185.143.232.178
-  port: 8080
+  name: 未知115
+  server: 37.202.229.101
+  port: 8880
   udp: true
   ws-opts:
-    path: /s2BSpP6uUOPQ499phpYH87TsXl
+    path: /
     headers:
-      Host: cdn.tr.one.nemava.com
+      Host: 37.202.229.101
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知108
+  - 未知115
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知108
+  - 未知115
 rules:
 - MATCH,SELECT

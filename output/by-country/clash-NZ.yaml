@@ -11,29 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 5aafc2be-9348-4dec-b896-f4a91253bbca
-  name: EPODONIOS
-  server: 202.37.33.80
+  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
+  name: '🇳🇿 新西兰 | NZL #1'
+  server: 185.71.230.237
   port: 443
   udp: true
   network: ws
   tls: true
-  servername: support.zoom.us.yxls.eu.cc
+  servername: proxytunnel-3uq.pages.dev
   ws-opts:
-    path: /id-tksi/?TELEGRAM-leviconfigs_leviconfigs?ed=512
+    path: /fp=chrome
     headers:
-      Host: support.zoom.us.yxls.eu.cc
+      Host: proxytunnel-3uq.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - EPODONIOS
+  - '🇳🇿 新西兰 | NZL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - EPODONIOS
+  - '🇳🇿 新西兰 | NZL #1'
 rules:
 - MATCH,SELECT

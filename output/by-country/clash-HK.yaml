@@ -10,12 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: trojan
+  password: b26e31e5-eac1-45b0-9069-83830bd69521
+  name: 🇭🇰HK-20.187.85.198-5227
+  server: 20.187.85.198
+  port: 443
+  udp: true
+  sni: hkt.iamnotagoodman.com
 - type: vmess
   uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
   alterId: 0
   cipher: auto
   network: ws
-  name: '🇭🇰 香港 | HKG #3'
+  name: '🇭🇰 香港 | HKG #1'
   server: 47.86.90.31
   port: 443
   udp: true
@@ -25,28 +32,17 @@ proxies:
     path: /ws-vmess
     headers:
       Host: bywxdhirqkjj8xaz.v.3dns.vip
-- type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  name: '🇭🇰 香港 | HKG #1'
-  server: 8.210.92.38
-  port: 443
+- type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-156.245.232.239-0256
+  server: 156.245.232.239
+  port: 35043
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.ebay.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: '🇭🇰 香港 | HKG #2'
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: chrome
+  ws-opts:
+    path: /
 - type: hysteria2
   password: H7mP2xY9kJ4nQ8wR5tF6vB3z
   name: ✅96@oneclickvpnkeys
@@ -55,34 +51,23 @@ proxies:
   udp: true
   sni: vpn-hk-004.fastervpn.world
   skip-cert-verify: true
-- type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  name: '@ConfigV2RayNG 🇭🇰'
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  sni: nas.aizhzo.com
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇭🇰 香港 | HKG #3'
+  - 🇭🇰HK-20.187.85.198-5227
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
+  - 🇭🇰HK-156.245.232.239-0256
   - ✅96@oneclickvpnkeys
-  - '@ConfigV2RayNG 🇭🇰'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇭🇰 香港 | HKG #3'
+  - 🇭🇰HK-20.187.85.198-5227
   - '🇭🇰 香港 | HKG #1'
-  - '🇭🇰 香港 | HKG #2'
+  - 🇭🇰HK-156.245.232.239-0256
   - ✅96@oneclickvpnkeys
-  - '@ConfigV2RayNG 🇭🇰'
 rules:
 - MATCH,SELECT

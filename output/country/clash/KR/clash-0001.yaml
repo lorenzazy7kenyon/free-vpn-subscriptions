@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: 3a2c0c6c-9ee5-c05f-c951-fcd73831983e
-  name: 🇰🇷KR-138.2.115.240-3457
-  server: 138.2.115.240
-  port: 443
-  udp: true
-  sni: 138.2.115.240
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -28,13 +21,6 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  server: 115.161.136.145
-  port: 10099
-  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: qpowi_vip_tunnel_2026_secure
@@ -59,27 +45,33 @@ proxies:
   udp: true
   sni: www.bing.com
   skip-cert-verify: true
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 3.35.133.118
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷KR-138.2.115.240-3457
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - '🇰🇷 韩国 | KOR #3'
+  - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷KR-138.2.115.240-3457
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - '🇰🇷 韩国 | KOR #3'
+  - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT
