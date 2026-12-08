@@ -1,49 +1,29 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision-udp443",
-      "server": "196.196.149.13",
-      "server_port": 25661,
-      "tag": "🇪🇸ES_1|2.5MB/s",
+      "server": "196.196.149.4",
+      "server_port": 443,
+      "tag": "🇫🇷FR_3|1.4MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "drive-spain.peregrine-sub.net",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "196.196.149.13",
-      "server_port": 25661,
-      "tag": "🇱🇾 LY_46",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "6KMo18LYdywJS5XccfIC2cRHxPrJ51MIMOHpqa5MRT4",
-          "short_id": "515609a16c7e755d"
-        },
-        "server_name": "drive-spain.peregrine-sub.net",
+        "server_name": "ec5a2bg.es2.hopnode.icu",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
+      "transport": {
+        "service_name": "fbff9296e4c2",
+        "type": "grpc"
+      },
       "type": "vless",
-      "uuid": "53a44f0c-a480-4042-802c-92e796ed77c9"
+      "uuid": "55bd4521-3f45-4749-9855-6f37d0140984"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇪🇸ES_1|2.5MB/s",
-        "🇱🇾 LY_46"
+        "🇫🇷FR_3|1.4MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -52,8 +32,7 @@
     {
       "outbounds": [
         "auto",
-        "🇪🇸ES_1|2.5MB/s",
-        "🇱🇾 LY_46"
+        "🇫🇷FR_3|1.4MB/s"
       ],
       "tag": "select",
       "type": "selector"

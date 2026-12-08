@@ -10,6 +10,39 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: qpowi_vip_tunnel_2026_secure
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  server: 211.233.33.228
+  port: 8388
+  udp: true
+- type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  name: '🇰🇷 韩国 | KOR #5'
+  server: 193.122.119.241
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: 8t.de5.net
+  ws-opts:
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+    headers:
+      Host: 8t.de5.net
+- type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  name: '🇰🇷 韩国 | KOR #2'
+  server: 152.70.237.30
+  port: 8443
+  udp: true
+  network: ws
+  tls: true
+  servername: 6t.us.ci
+  ws-opts:
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
+    headers:
+      Host: 6t.us.ci
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -21,13 +54,32 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  server: 211.233.33.228
-  port: 8388
+- type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
+  name: '🇰🇷 韩国 | KOR #4'
+  server: 64.176.230.50
+  port: 443
   udp: true
+  network: ws
+  tls: true
+  servername: 8t.de5.net
+  ws-opts:
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+    headers:
+      Host: 8t.de5.net
+- type: vless
+  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 141.164.34.193
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: 6t.us.ci
+  ws-opts:
+    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
+    headers:
+      Host: 6t.us.ci
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -37,41 +89,44 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+- type: vless
+  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
   name: '🇰🇷 韩国 | KOR #3'
-  server: 3.36.78.57
+  server: 140.245.65.122
   port: 443
   udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: '🇰🇷 韩国 | KOR #1'
-  server: 3.35.133.118
-  port: 443
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
+  network: ws
+  tls: true
+  servername: 8t.de5.net
+  ws-opts:
+    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
+    headers:
+      Host: 8t.de5.net
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - '🇰🇷 韩国 | KOR #5'
+  - '🇰🇷 韩国 | KOR #2'
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - '🇰🇷 韩国 | KOR #4'
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - '🇰🇷 韩国 | KOR #3'
-  - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] ss-KR-1624...
+  - '🇰🇷 韩国 | KOR #5'
+  - '🇰🇷 韩国 | KOR #2'
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - '🇰🇷 韩国 | KOR #4'
+  - '🇰🇷 韩国 | KOR #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - '🇰🇷 韩国 | KOR #3'
-  - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT

@@ -12,7 +12,17 @@ dns:
 proxies:
 - type: vless
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  name: '🇪🇪 爱沙尼亚 | EST #2'
+  name: 🇳🇱NL_2|1.4MB/s
+  server: 196.242.10.64
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: 00a70eg.il1.safetunn.shop
+  client-fingerprint: firefox
+- type: vless
+  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
+  name: 🇮🇱[www.v2nodes.com] vless-IL-1...
   server: 196.242.10.64
   port: 443
   udp: true
@@ -35,13 +45,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇪 爱沙尼亚 | EST #2'
+  - 🇳🇱NL_2|1.4MB/s
+  - 🇮🇱[www.v2nodes.com] vless-IL-1...
   - '@VPsave'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇪 爱沙尼亚 | EST #2'
+  - 🇳🇱NL_2|1.4MB/s
+  - 🇮🇱[www.v2nodes.com] vless-IL-1...
   - '@VPsave'
 rules:
 - MATCH,SELECT

@@ -1,48 +1,71 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
-      "server": "191.217.201.227",
+      "server": "45.95.169.35",
       "server_port": 443,
-      "tag": "🇭🇷 HR_40 #1",
+      "tag": "🇭🇷HR_1|3.4MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "191.217.201.227",
+        "server_name": "pages-q2dd.sagereef.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
+      "transport": {
+        "service_name": "mobile.api.Event",
+        "type": "grpc"
+      },
       "type": "vless",
-      "uuid": "2bba3b63-eb4c-470b-aa58-ae9d4a1430c8"
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "server": "191.217.201.227",
+      "server": "45.95.169.44",
       "server_port": 443,
-      "tag": "🇭🇷 HR_40",
+      "tag": "🇭🇷HR_4|1.5MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "m6US_Wo7oYwRvmXWu2_bMRST1FB_rVcPpW3TqZX5_xY"
-        },
-        "server_name": "191.217.201.227",
+        "server_name": "shop-2pbd.sagereef.org",
         "utls": {
           "enabled": true,
           "fingerprint": "firefox"
         }
       },
+      "transport": {
+        "service_name": "mobile.api.Event",
+        "type": "grpc"
+      },
       "type": "vless",
-      "uuid": "2bba3b63-eb4c-470b-aa58-ae9d4a1430c8"
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    },
+    {
+      "server": "45.95.169.31",
+      "server_port": 443,
+      "tag": "🇭🇷HR_3|2.8MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloud-3ijg.sagereef.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "transport": {
+        "service_name": "mobile.api.Event",
+        "type": "grpc"
+      },
+      "type": "vless",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇭🇷 HR_40 #1",
-        "🇭🇷 HR_40"
+        "🇭🇷HR_1|3.4MB/s",
+        "🇭🇷HR_4|1.5MB/s",
+        "🇭🇷HR_3|2.8MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -51,8 +74,9 @@
     {
       "outbounds": [
         "auto",
-        "🇭🇷 HR_40 #1",
-        "🇭🇷 HR_40"
+        "🇭🇷HR_1|3.4MB/s",
+        "🇭🇷HR_4|1.5MB/s",
+        "🇭🇷HR_3|2.8MB/s"
       ],
       "tag": "select",
       "type": "selector"

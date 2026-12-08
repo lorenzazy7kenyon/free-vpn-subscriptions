@@ -11,64 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  name: '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
-  server: 196.198.111.173
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: usr-6b09ce88-api-v3.alcors.net
-  client-fingerprint: firefox
-- type: vless
-  uuid: f121ffc8-f6dc-4728-a871-a05e3f9cf8c5
-  name: 🇫🇮[www.v2nodes.com] vless-FI-1...
-  server: 196.198.111.166
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: usr-6b09ce88-api-v3.alcors.net
-- type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知40
-  server: 38.107.234.57
-  port: 80
-  udp: true
-  ws-opts:
-    path: /vmess/
-- type: vless
-  uuid: 81c91c05-179f-4b87-95ca-3306677fb310
-  name: 🇱🇻[www.v2nodes.com] vless-LV-1...
-  server: 46.247.41.18
+  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
+  name: 🇰🇿 哈萨克斯坦 | KAZ
+  server: 194.87.138.206
   port: 443
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: g-it-3.newdomainreska.beer
+  servername: kz4.nfnpx.online
   client-fingerprint: firefox
+  reality-opts:
+    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
+    short-id: c47eebaddf019503
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
-  - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 未知40
-  - 🇱🇻[www.v2nodes.com] vless-LV-1...
+  - 🇰🇿 哈萨克斯坦 | KAZ
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇪[www.v2nodes.com] vless-EE-1... #1'
-  - 🇫🇮[www.v2nodes.com] vless-FI-1...
-  - 未知40
-  - 🇱🇻[www.v2nodes.com] vless-LV-1...
+  - 🇰🇿 哈萨克斯坦 | KAZ
 rules:
 - MATCH,SELECT

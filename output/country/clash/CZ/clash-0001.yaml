@@ -10,28 +10,32 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 4d945644-69ab-47e0-98b3-d43a6313135d
-  name: 🇦🇹[www.v2nodes.com] vless-AT
-  server: 91.199.147.41
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知85
+  server: 195.85.23.225
   port: 443
   udp: true
-  network: ws
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
   ws-opts:
-    path: /vl/SaXqikbSPA3ImtmZKAFin?ed=2560fp=chromefp=chromesecurity=tls
+    path: /api/v1/gpu-stream/socket
     headers:
-      Host: mhoX6Xz96zGe3qv5HISuFj9B.paGeS.DEV
+      Host: renderer-stream-2-62.mirra.now
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇹[www.v2nodes.com] vless-AT
+  - 未知85
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇹[www.v2nodes.com] vless-AT
+  - 未知85
 rules:
 - MATCH,SELECT

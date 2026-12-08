@@ -41,21 +41,6 @@ proxies:
     headers:
       Host: lg10.cfcdn1.xyz
 - type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-203.30.191.192-0096
-  server: 203.30.191.192
-  port: 443
-  udp: true
-  tls: true
-  servername: oplg1.zhujicn2.com
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- type: vmess
   uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   alterId: 0
   cipher: auto
@@ -70,21 +55,6 @@ proxies:
     path: /A2DJOPFT
     headers:
       Host: lg10.cfcdn1.xyz
-- type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-203.30.189.189-0088
-  server: 203.30.189.189
-  port: 443
-  udp: true
-  tls: true
-  servername: lg1.trump2023.us
-  ws-opts:
-    path: /ECTCJ0DF
-    headers:
-      Host: lg1.trump2023.us
 - type: vmess
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
@@ -115,6 +85,36 @@ proxies:
     path: /5QNROSRV
     headers:
       Host: oplg1.zhujicn2.com
+- type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.30.191.192-0096
+  server: 203.30.191.192
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
+- type: vmess
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.30.189.189-0088
+  server: 203.30.189.189
+  port: 443
+  udp: true
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -123,21 +123,21 @@ proxy-groups:
   proxies:
   - 🏁RELAY-203.30.190.192-0101
   - 🏁RELAY-203.30.189.191-0098
-  - 🏁RELAY-203.30.191.192-0096
   - 🏁RELAY-203.30.188.190-0094
-  - 🏁RELAY-203.30.189.189-0088
   - 🏁RELAY-203.30.188.189-0086
   - 🏁RELAY-203.30.190.191-0082
+  - 🏁RELAY-203.30.191.192-0096
+  - 🏁RELAY-203.30.189.189-0088
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🏁RELAY-203.30.190.192-0101
   - 🏁RELAY-203.30.189.191-0098
-  - 🏁RELAY-203.30.191.192-0096
   - 🏁RELAY-203.30.188.190-0094
-  - 🏁RELAY-203.30.189.189-0088
   - 🏁RELAY-203.30.188.189-0086
   - 🏁RELAY-203.30.190.191-0082
+  - 🏁RELAY-203.30.191.192-0096
+  - 🏁RELAY-203.30.189.189-0088
 rules:
 - MATCH,SELECT

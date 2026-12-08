@@ -11,27 +11,27 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.244.4-0093
+  server: 190.93.244.4
+  port: 443
+  udp: true
+  tls: true
+  servername: lg10.cfcdn1.xyz
+  ws-opts:
+    path: /A2DJOPFT
+    headers:
+      Host: lg10.cfcdn1.xyz
+- type: vmess
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
   cipher: auto
   network: ws
   name: 🏁RELAY-190.93.244.3-0107
   server: 190.93.244.3
-  port: 443
-  udp: true
-  tls: true
-  servername: oplg1.zhujicn2.com
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.246.3-0100
-  server: 190.93.246.3
   port: 443
   udp: true
   tls: true
@@ -56,21 +56,6 @@ proxies:
     headers:
       Host: lg1.trump2023.us
 - type: vmess
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.244.4-0093
-  server: 190.93.244.4
-  port: 443
-  udp: true
-  tls: true
-  servername: lg10.cfcdn1.xyz
-  ws-opts:
-    path: /A2DJOPFT
-    headers:
-      Host: lg10.cfcdn1.xyz
-- type: vmess
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
   cipher: auto
@@ -85,25 +70,40 @@ proxies:
     path: /5QNROSRV
     headers:
       Host: oplg1.zhujicn2.com
+- type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.246.3-0100
+  server: 190.93.246.3
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-190.93.244.3-0107
-  - 🏁RELAY-190.93.246.3-0100
-  - 🏁RELAY-190.93.244.2-0105
   - 🏁RELAY-190.93.244.4-0093
+  - 🏁RELAY-190.93.244.3-0107
+  - 🏁RELAY-190.93.244.2-0105
   - 🏁RELAY-190.93.245.3-0091
+  - 🏁RELAY-190.93.246.3-0100
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-190.93.244.3-0107
-  - 🏁RELAY-190.93.246.3-0100
-  - 🏁RELAY-190.93.244.2-0105
   - 🏁RELAY-190.93.244.4-0093
+  - 🏁RELAY-190.93.244.3-0107
+  - 🏁RELAY-190.93.244.2-0105
   - 🏁RELAY-190.93.245.3-0091
+  - 🏁RELAY-190.93.246.3-0100
 rules:
 - MATCH,SELECT
