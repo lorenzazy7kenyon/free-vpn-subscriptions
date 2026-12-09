@@ -10,30 +10,39 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: humanity
-  name: 🇳🇱 荷兰 | NLD 13
-  server: 93.86.12.49
+- type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  name: '🇷🇸 塞尔维亚 | SRB #1'
+  server: 150.40.126.40
   port: 443
   udp: true
-  sni: www.cordweave.com
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /assignment
-    headers:
-      Host: www.cordweave.com
+  network: tcp
+  tls: true
+  servername: res-g4wj.sagereef.org
+  client-fingerprint: firefox
+- type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  name: 🇷🇸RS_3|2.5MB/s
+  server: 150.40.126.36
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: static-7wpa.sagereef.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD 13
+  - '🇷🇸 塞尔维亚 | SRB #1'
+  - 🇷🇸RS_3|2.5MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 | NLD 13
+  - '🇷🇸 塞尔维亚 | SRB #1'
+  - 🇷🇸RS_3|2.5MB/s
 rules:
 - MATCH,SELECT

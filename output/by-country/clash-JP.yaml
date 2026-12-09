@@ -10,20 +10,20 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
-  name: 日本2|@ripaojiedian
-  server: 139.162.91.247
+- type: ss
+  cipher: aes-128-gcm
+  password: Bwlqh7GcFB
+  name: 🇯🇵JP-168.138.205.100-0242
+  server: 168.138.205.100
+  port: 53758
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: 3eOFeNssde7PYYMv
+  name: 🇯🇵JP-84.247.155.196-0230
+  server: 84.247.155.196
   port: 443
   udp: true
-  network: ws
-  tls: true
-  servername: itunes.apple.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /wsflow=
-    headers:
-      Host: itunes.apple.com
 - type: vless
   uuid: b4ec7f6b-b41e-4018-9f76-19204e138db9
   name: 日本3|@ripaojiedian
@@ -39,39 +39,6 @@ proxies:
     headers:
       Host: itunes.apple.com
 - type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  name: '🇯🇵 日本 | JPN #1'
-  server: 167.179.119.229
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: 8t.de5.net
-  ws-opts:
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-    headers:
-      Host: 8t.de5.net
-- type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  name: '🇯🇵 日本 | JPN #5'
-  server: 156.231.115.17
-  port: 8443
-  udp: true
-  network: ws
-  tls: true
-  servername: 6t.us.ci
-  ws-opts:
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
-    headers:
-      Host: 6t.us.ci
-- type: ss
-  cipher: aes-128-gcm
-  password: Bwlqh7GcFB
-  name: 🇯🇵JP-168.138.205.100-0229
-  server: 168.138.205.100
-  port: 53758
-  udp: true
-- type: vless
   uuid: 81f4e114-5a60-41b5-9038-8d742380c84f
   name: 日本4|@ripaojiedian
   server: 172.105.197.24
@@ -85,30 +52,17 @@ proxies:
     path: /wsflow=
     headers:
       Host: itunes.apple.com
-- type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  name: '🇯🇵 日本 | JPN #3'
-  server: 43.170.8.95
-  port: 443
-  udp: true
+- type: vmess
+  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
+  alterId: 0
+  cipher: auto
   network: ws
-  tls: true
-  servername: 8t.de5.net
-  ws-opts:
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-    headers:
-      Host: 8t.de5.net
-- type: vless
-  uuid: f0c9d84f-f740-4652-9ebb-d9dcca00c69f
-  name: '🇯🇵 日本 | JPN #2'
-  server: 23.175.24.62
-  port: 443
+  name: 未知90
+  server: 172.111.146.64
+  port: 80
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: safari
+  ws-opts:
+    path: /vmess/
 - type: vless
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
   name: 日本|@ripaojiedian
@@ -125,55 +79,11 @@ proxies:
       Host: senflarelink-node-4ov84o.pages.dev
 - type: ss
   cipher: aes-256-gcm
-  password: 3eOFeNssde7PYYMv
-  name: 🇯🇵JP-84.247.155.196-0236
-  server: 84.247.155.196
-  port: 443
-  udp: true
-- type: vless
-  uuid: 9e6de9ae-8c01-403b-a4eb-0ce846d3734c
-  name: '🇯🇵 日本 | JPN #4'
-  server: 64.176.38.23
-  port: 2083
-  udp: true
-  network: ws
-  tls: true
-  servername: 6t.us.ci
-  ws-opts:
-    path: /9e6de9ae-8c01-403b-a4eb-0ce846d3734c?ed=2048fp=chrome
-    headers:
-      Host: 6t.us.ci
-- type: vmess
-  uuid: 05b8c783-7f59-47f9-9923-06a465679f6a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知90
-  server: 172.111.146.64
-  port: 80
-  udp: true
-  ws-opts:
-    path: /vmess/
-- type: ss
-  cipher: aes-256-gcm
   password: '123456'
-  name: 🇯🇵[www.v2nodes.com] ss-JP-1624...
+  name: '🏳[www.v2nodes.com] ss- #10'
   server: 47.245.40.193
   port: 5555
   udp: true
-- type: vless
-  uuid: 5e90a83d-4082-42c1-abcf-bd5f06dee084
-  name: '🇯🇵 日本 | JPN #7'
-  server: 23.27.169.220
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: 8t.de5.net
-  ws-opts:
-    path: /5e90a83d-4082-42c1-abcf-bd5f06dee084?ed=2048fp=chrome
-    headers:
-      Host: 8t.de5.net
 - type: ss
   cipher: aes-256-gcm
   password: 3eOFeNssde7PYYMv
@@ -181,45 +91,60 @@ proxies:
   server: 84.247.155.196
   port: 80
   udp: true
+- type: vless
+  uuid: 6cc5cdb7-92b1-45cf-9004-a5969f9c3e9d
+  name: 🇯🇵 日本 | JPN
+  server: 64.110.117.244
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: oracle.hdgame.top
+  client-fingerprint: chrome
+- type: vless
+  uuid: 8cfdacf8-e781-42f0-9872-8d1d22469de5
+  name: 日本2|@ripaojiedian
+  server: 139.162.91.247
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: itunes.apple.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /wsflow=
+    headers:
+      Host: itunes.apple.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 日本2|@ripaojiedian
+  - 🇯🇵JP-168.138.205.100-0242
+  - 🇯🇵JP-84.247.155.196-0230
   - 日本3|@ripaojiedian
-  - '🇯🇵 日本 | JPN #1'
-  - '🇯🇵 日本 | JPN #5'
-  - 🇯🇵JP-168.138.205.100-0229
   - 日本4|@ripaojiedian
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #2'
-  - 日本|@ripaojiedian
-  - 🇯🇵JP-84.247.155.196-0236
-  - '🇯🇵 日本 | JPN #4'
   - 未知90
-  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - '🇯🇵 日本 | JPN #7'
+  - 日本|@ripaojiedian
+  - '🏳[www.v2nodes.com] ss- #10'
   - 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - 🇯🇵 日本 | JPN
+  - 日本2|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 日本2|@ripaojiedian
+  - 🇯🇵JP-168.138.205.100-0242
+  - 🇯🇵JP-84.247.155.196-0230
   - 日本3|@ripaojiedian
-  - '🇯🇵 日本 | JPN #1'
-  - '🇯🇵 日本 | JPN #5'
-  - 🇯🇵JP-168.138.205.100-0229
   - 日本4|@ripaojiedian
-  - '🇯🇵 日本 | JPN #3'
-  - '🇯🇵 日本 | JPN #2'
-  - 日本|@ripaojiedian
-  - 🇯🇵JP-84.247.155.196-0236
-  - '🇯🇵 日本 | JPN #4'
   - 未知90
-  - 🇯🇵[www.v2nodes.com] ss-JP-1624...
-  - '🇯🇵 日本 | JPN #7'
+  - 日本|@ripaojiedian
+  - '🏳[www.v2nodes.com] ss- #10'
   - 🇯🇵[www.v2nodes.com] ss-JP-1544...
+  - 🇯🇵 日本 | JPN
+  - 日本2|@ripaojiedian
 rules:
 - MATCH,SELECT

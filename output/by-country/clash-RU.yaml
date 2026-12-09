@@ -11,23 +11,15 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: fedcf544-dc4f-4160-affc-d6aa35fc7e58
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  server: 196.240.125.230
-  port: 8443
+  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
+  name: 🇳🇱 荷兰 | NLD
+  server: 196.240.4.23
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
+  network: xhttp
   tls: true
-  servername: api-v1-6b10251e.vmagnum.win
-  client-fingerprint: firefox
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: VVlAff77CnAU43Aoc5j15Y
-  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  server: 90.156.203.62
-  port: 5112
-  udp: true
+  servername: 96c7d0b7.ferrin.uk
+  client-fingerprint: chrome
 - type: vless
   uuid: 62713f49-9138-410b-b249-7a53c843c5d2
   name: '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
@@ -40,8 +32,18 @@ proxies:
   ws-opts:
     path: /fp=edge
 - type: vless
+  uuid: c7cfb9df-6669-0001-b067-a6cebd156aa9
+  name: 🇷🇺 俄罗斯 | RUS
+  server: 81.177.219.9
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: qospnctxoflmacqsro.fcloudservices.site
+  client-fingerprint: chrome
+- type: vless
   uuid: 9a14a0b0-fe92-4d5e-aeb6-2367c8440207
-  name: 🇷🇺RU_3|1.3MB/s
+  name: 🇷🇺RU_1|1.9MB/s
   server: 48.102.213.255
   port: 443
   udp: true
@@ -49,23 +51,66 @@ proxies:
   tls: true
   servername: ru1.meowcat.me
   client-fingerprint: chrome
+- type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: 🇳🇱NL_8|1.5MB/s
+  server: 201.34.142.108
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: VVlAff77CnAU43Aoc5j15Y
+  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  server: 90.156.203.62
+  port: 5112
+  udp: true
+- type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: '🇵🇱 波兰 | POL #1'
+  server: 45.92.143.22
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 95e489t.pl17.hopnode.icu
+  client-fingerprint: chrome
+- type: hysteria2
+  password: 41edb44c8e
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - 🇳🇱 荷兰 | NLD
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - 🇷🇺RU_3|1.3MB/s
+  - 🇷🇺 俄罗斯 | RUS
+  - 🇷🇺RU_1|1.9MB/s
+  - 🇳🇱NL_8|1.5MB/s
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇵🇱 波兰 | POL #1'
+  - '🇷🇺 俄罗斯 | RUS #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
-  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - 🇳🇱 荷兰 | NLD
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
-  - 🇷🇺RU_3|1.3MB/s
+  - 🇷🇺 俄罗斯 | RUS
+  - 🇷🇺RU_1|1.9MB/s
+  - 🇳🇱NL_8|1.5MB/s
+  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
+  - '🇵🇱 波兰 | POL #1'
+  - '🇷🇺 俄罗斯 | RUS #1'
 rules:
 - MATCH,SELECT

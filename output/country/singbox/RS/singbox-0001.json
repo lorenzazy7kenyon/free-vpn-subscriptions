@@ -1,28 +1,46 @@
 {
   "outbounds": [
     {
-      "password": "humanity",
-      "server": "93.86.12.49",
+      "server": "150.40.126.40",
       "server_port": 443,
-      "tag": "🇳🇱 荷兰 | NLD 13",
+      "tag": "🇷🇸 塞尔维亚 | SRB #1",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "www.cordweave.com"
+        "insecure": false,
+        "server_name": "res-g4wj.sagereef.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337"
+    },
+    {
+      "server": "150.40.126.36",
+      "server_port": 443,
+      "tag": "🇷🇸RS_3|2.5MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "static-7wpa.sagereef.org",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
       },
       "transport": {
-        "headers": {
-          "Host": "www.cordweave.com"
-        },
-        "path": "/assignment",
-        "type": "ws"
+        "service_name": "mobile.api.Event",
+        "type": "grpc"
       },
-      "type": "trojan"
+      "type": "vless",
+      "uuid": "6bdb99f8-ff57-48de-bc83-f81339e95337"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇳🇱 荷兰 | NLD 13"
+        "🇷🇸 塞尔维亚 | SRB #1",
+        "🇷🇸RS_3|2.5MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -31,7 +49,8 @@
     {
       "outbounds": [
         "auto",
-        "🇳🇱 荷兰 | NLD 13"
+        "🇷🇸 塞尔维亚 | SRB #1",
+        "🇷🇸RS_3|2.5MB/s"
       ],
       "tag": "select",
       "type": "selector"

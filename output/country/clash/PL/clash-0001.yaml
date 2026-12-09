@@ -10,6 +10,20 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: 🇫🇷 法国 | FRA
+  server: 199.19.77.70
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -33,12 +47,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇫🇷 法国 | FRA
   - '@OutlineReleasedKey'
   - 🇵🇱7@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇫🇷 法国 | FRA
   - '@OutlineReleasedKey'
   - 🇵🇱7@exclavevpn
 rules:

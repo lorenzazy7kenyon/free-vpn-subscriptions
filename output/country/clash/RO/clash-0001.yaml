@@ -10,37 +10,25 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  name: 🇷🇴[www.v2nodes.com] vless-RO-1...
-  server: 46.28.67.55
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
 - type: hysteria2
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  name: '@VPsave #1'
+  name: '🇷🇴 罗马尼亚 | ROU #1'
   server: 72.5.43.195
   port: 443
   udp: true
   sni: buch-3.turbo-tunnel.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '@VPsave #1'
+  - '🇷🇴 罗马尼亚 | ROU #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '@VPsave #1'
+  - '🇷🇴 罗马尼亚 | ROU #1'
 rules:
 - MATCH,SELECT

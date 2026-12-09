@@ -12,25 +12,15 @@ dns:
 proxies:
 - type: vless
   uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  name: 🇳🇱NL_2|1.4MB/s
+  name: 🇺🇸US_4|1.8MB/s
   server: 196.242.10.64
   port: 443
   udp: true
-  network: grpc
-  tls: true
-  servername: 00a70eg.il1.safetunn.shop
-  client-fingerprint: firefox
-- type: vless
-  uuid: f89f6a45-0ef5-463e-b0ce-10ceb7ba6044
-  name: 🇮🇱[www.v2nodes.com] vless-IL-1...
-  server: 196.242.10.64
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
+  flow: xtls-rprx-vision-udp443
   network: tcp
   tls: true
   servername: 805c0et.il1.safetunn.shop
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 - type: hysteria2
   password: 8b1faf91-b14b-49fb-8b48-5e836d1969ce
   name: '@VPsave'
@@ -45,15 +35,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_2|1.4MB/s
-  - 🇮🇱[www.v2nodes.com] vless-IL-1...
+  - 🇺🇸US_4|1.8MB/s
   - '@VPsave'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_2|1.4MB/s
-  - 🇮🇱[www.v2nodes.com] vless-IL-1...
+  - 🇺🇸US_4|1.8MB/s
   - '@VPsave'
 rules:
 - MATCH,SELECT
