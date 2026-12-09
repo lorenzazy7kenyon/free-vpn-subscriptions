@@ -10,46 +10,21 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  name: 香港|@ripaojiedian
-  server: 216.236.51.62
-  port: 1891
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-ze0qm5.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /flow=
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
 - type: vmess
-  uuid: 234a8041-2b4d-44a3-a8d8-523cbfd58dc4
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇭🇰HK-47.86.90.31-0597
-  server: 47.86.90.31
+  name: HK2
+  server: 47.243.92.155
   port: 443
   udp: true
   tls: true
-  servername: bywxdhirqkjj8xaz.v.3dns.vip
+  servername: mTCKUNDiGePwU3uP.v.3dns.vip
   ws-opts:
     path: /ws-vmess
     headers:
-      Host: bywxdhirqkjj8xaz.v.3dns.vip
-- type: vless
-  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
-  name: '🇭🇰 香港 | HKG #1'
-  server: 8.217.1.203
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: firefox
+      Host: mTCKUNDiGePwU3uP.v.3dns.vip
 - type: vless
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   name: 🇭🇰 香港 | HKG
@@ -69,31 +44,56 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇭🇰HK-156.245.232.239-5771
+  name: 🇭🇰HK-156.245.232.239-0275
   server: 156.245.232.239
   port: 35043
   udp: true
   ws-opts:
     path: /
+- type: vless
+  uuid: 523e6fa2-9900-416b-b158-8dd2f5b13cdc
+  name: 香港1|@ripaojiedian
+  server: 191.223.39.121
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  name: 🇭🇰 香港 | HKG
+  server: 103.252.119.122
+  port: 8443
+  udp: true
+  network: ws
+  tls: true
+  servername: senflarelink-node-nwz76h.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-nwz76h.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 香港|@ripaojiedian
-  - 🇭🇰HK-47.86.90.31-0597
-  - '🇭🇰 香港 | HKG #1'
+  - HK2
   - 🇭🇰 香港 | HKG
-  - 🇭🇰HK-156.245.232.239-5771
+  - 🇭🇰HK-156.245.232.239-0275
+  - 香港1|@ripaojiedian
+  - 🇭🇰 香港 | HKG
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 香港|@ripaojiedian
-  - 🇭🇰HK-47.86.90.31-0597
-  - '🇭🇰 香港 | HKG #1'
+  - HK2
   - 🇭🇰 香港 | HKG
-  - 🇭🇰HK-156.245.232.239-5771
+  - 🇭🇰HK-156.245.232.239-0275
+  - 香港1|@ripaojiedian
+  - 🇭🇰 香港 | HKG
 rules:
 - MATCH,SELECT

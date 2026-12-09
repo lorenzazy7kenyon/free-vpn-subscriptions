@@ -10,27 +10,26 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: e23dc6f2-6042-4e52-ad4d-0ee11fc92dec
-  name: 🇳🇱NL_9|3.0MB/s
-  server: 3.169.84.61
-  port: 443
-  udp: true
+- type: vmess
+  uuid: 106760ec-33f3-47cc-8b50-0e6df48d6784
+  alterId: 0
+  cipher: auto
   network: tcp
-  tls: true
-  servername: d12e8whhdr6uuh.cloudfront.net
-  client-fingerprint: chrome
+  name: 未知87
+  server: 206.1.103.212
+  port: 8080
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_9|3.0MB/s
+  - 未知87
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_9|3.0MB/s
+  - 未知87
 rules:
 - MATCH,SELECT

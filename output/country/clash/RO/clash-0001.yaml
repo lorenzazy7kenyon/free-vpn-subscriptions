@@ -12,23 +12,22 @@ dns:
 proxies:
 - type: hysteria2
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  name: '🇷🇴 罗马尼亚 | ROU #1'
+  name: '@VPsave'
   server: 72.5.43.195
   port: 443
   udp: true
   sni: buch-3.turbo-tunnel.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇷🇴 罗马尼亚 | ROU #1'
+  - '@VPsave'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇷🇴 罗马尼亚 | ROU #1'
+  - '@VPsave'
 rules:
 - MATCH,SELECT

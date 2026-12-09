@@ -11,8 +11,18 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 3d0ae1b0-0baf-49f7-b616-1e22cde6f2ec
+  name: '🇫🇷 法国 | FRA #3'
+  server: 78.17.109.174
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: newmama.baklajann.ru
+  client-fingerprint: chrome
+- type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  name: 🇫🇷 法国 | FRA
+  name: '🇫🇷 法国 | FRA #2'
   server: 199.19.77.70
   port: 443
   udp: true
@@ -21,9 +31,6 @@ proxies:
   tls: true
   servername: da1c91t.es2.hopnode.icu
   client-fingerprint: firefox
-  reality-opts:
-    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
-    short-id: 495b02e4ce9bacd3
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -31,31 +38,21 @@ proxies:
   port: 42848
   udp: true
   sni: ''
-- type: hysteria2
-  password: tg_7011805559_kochkodevocka_ix3
-  name: 🇵🇱7@exclavevpn
-  server: 194.35.226.195
-  port: 443
-  udp: true
-  sni: network-pl.cpay.life
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: JQEfcJzsnKjSTzXkHTCGpO7Uv7byudo0
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 | FRA
+  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #2'
   - '@OutlineReleasedKey'
-  - 🇵🇱7@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 | FRA
+  - '🇫🇷 法国 | FRA #3'
+  - '🇫🇷 法国 | FRA #2'
   - '@OutlineReleasedKey'
-  - 🇵🇱7@exclavevpn
 rules:
 - MATCH,SELECT

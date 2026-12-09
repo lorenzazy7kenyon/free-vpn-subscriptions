@@ -10,32 +10,31 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知121
-  server: 193.180.211.155
+- type: vless
+  uuid: 4001213f-540e-42b3-8b70-b812a6ae981f
+  name: 🇩🇰 丹麦 | DNK
+  server: 9.205.153.93
   port: 443
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
+  servername: www.msftconnecttest.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 2aaXoXf7hqQi_f0vYkhu_1oAcxrwwf4F6h51ljvz-lg
+    short-id: 3e58f1cd0d95a553
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知121
+  - 🇩🇰 丹麦 | DNK
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知121
+  - 🇩🇰 丹麦 | DNK
 rules:
 - MATCH,SELECT

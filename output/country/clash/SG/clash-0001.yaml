@@ -10,25 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  name: '🇭🇰 香港 | HKG #2'
-  server: 149.104.31.208
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-6b9.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-6b9.pages.dev
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  server: 149.88.107.74
+  name: 🇸🇬SG-149.88.106.73-0207
+  server: 149.88.106.73
   port: 19999
+  udp: true
+- type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇸🇬SG-68.183.227.4-0203
+  server: 68.183.227.4
+  port: 8080
   udp: true
 - type: ss
   cipher: aes-256-gcm
@@ -40,42 +34,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-149.88.106.73-0176
-  server: 149.88.106.73
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  server: 149.88.106.74
   port: 19999
   udp: true
 - type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  name: 🇸🇬SG-68.183.227.4-0183
-  server: 68.183.227.4
-  port: 8080
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  server: 149.88.107.74
+  port: 19999
   udp: true
-- type: vmess
-  uuid: 6fea1649-425b-4092-bf53-29792152c925
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇸🇬SG-15.235.147.186-0096
-  server: 15.235.147.186
-  port: 80
-  udp: true
-  ws-opts:
-    path: /sshkit/Ertusg86/635014638c264/
-- type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  name: '🇸🇬 新加坡 | SGP #3'
-  server: 163.128.98.245
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.apple.com
-  client-fingerprint: safari
 - type: vless
   uuid: 67952583-8572-42e1-943d-0602794f885b
-  name: 🇸🇬 新加坡 | SGP
+  name: '🇸🇬 新加坡 | SGP #7'
   server: 103.106.229.177
   port: 21002
   udp: true
@@ -83,9 +55,6 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: IRaSB0ImgMO7fsrIbh9i3Pz-bgo5F1jKeC51Fpfs9AA
-    short-id: d9a6b52e98121db2
 - type: vless
   uuid: 59b203b2-b1bc-4e9c-a9e5-ccb8f691bf72
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
@@ -98,24 +67,6 @@ proxies:
   servername: www.tesla.com
   client-fingerprint: chrome
 - type: vless
-  uuid: 4778eb4d-21e3-4c19-96e5-75c838ca5921
-  name: 新加坡|@ripaojiedian
-  server: 107.149.188.123
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  server: 149.88.106.74
-  port: 19999
-  udp: true
-- type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   server: 5.34.177.164
@@ -126,39 +77,67 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
+- type: vless
+  uuid: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: 🇸🇬 新加坡 | SGP
+  server: 13.212.6.157
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: reportstaging.spanasiacarrier.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: x8aCD8cJtkDvAjcRrcMG05MNiwh11LaKg70KIRvfN0g
+    short-id: 819a87bf1651bf44
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇸🇬 新加坡 | SGP #6'
+  server: 175.41.153.236
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: 🇸🇬 新加坡 | SGP
+  server: 13.212.6.157
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇭🇰 香港 | HKG #2'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬SG-149.88.106.73-0207
+  - 🇸🇬SG-68.183.227.4-0203
   - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - 🇸🇬SG-15.235.147.186-0096
-  - '🇸🇬 新加坡 | SGP #3'
-  - 🇸🇬 新加坡 | SGP
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 新加坡|@ripaojiedian
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '🇸🇬 新加坡 | SGP #7'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇸🇬 新加坡 | SGP
+  - '🇸🇬 新加坡 | SGP #6'
+  - 🇸🇬 新加坡 | SGP
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇭🇰 香港 | HKG #2'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬SG-149.88.106.73-0207
+  - 🇸🇬SG-68.183.227.4-0203
   - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - 🇸🇬SG-149.88.106.73-0176
-  - 🇸🇬SG-68.183.227.4-0183
-  - 🇸🇬SG-15.235.147.186-0096
-  - '🇸🇬 新加坡 | SGP #3'
-  - 🇸🇬 新加坡 | SGP
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
-  - 新加坡|@ripaojiedian
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - '🇸🇬 新加坡 | SGP #7'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇸🇬 新加坡 | SGP
+  - '🇸🇬 新加坡 | SGP #6'
+  - 🇸🇬 新加坡 | SGP
 rules:
 - MATCH,SELECT
