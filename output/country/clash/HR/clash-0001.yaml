@@ -12,17 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: 🇭🇷 HR_54
-  server: 45.95.169.31
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: cloud-3ijg.sagereef.org
-  client-fingerprint: firefox
-- type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
+  name: '🏳[www.v2nodes.com] vless- #4'
   server: 45.95.169.35
   port: 443
   udp: true
@@ -30,19 +20,29 @@ proxies:
   tls: true
   servername: pages-q2dd.sagereef.org
   client-fingerprint: firefox
+- type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  name: 🇭🇷[www.v2nodes.com] vless-HR-1...
+  server: 45.95.169.31
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: cloud-3ijg.sagereef.org
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇷 HR_54
-  - '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
+  - '🏳[www.v2nodes.com] vless- #4'
+  - 🇭🇷[www.v2nodes.com] vless-HR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇭🇷 HR_54
-  - '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
+  - '🏳[www.v2nodes.com] vless- #4'
+  - 🇭🇷[www.v2nodes.com] vless-HR-1...
 rules:
 - MATCH,SELECT

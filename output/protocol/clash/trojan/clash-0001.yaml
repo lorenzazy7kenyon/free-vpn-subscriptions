@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: trojan
   password: '123456'
-  name: 🏳[www.v2nodes.com] trojan-
+  name: 🇸🇬[www.v2nodes.com] trojan-SG
   server: 104.18.35.86
   port: 2096
   udp: true
@@ -25,7 +25,7 @@ proxies:
       Host: 321dfbc6.uir-9i6.pages.dev
 - type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: 🇸🇬[www.v2nodes.com] trojan-SG-...
+  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   server: www.wto.org
   port: 8443
   udp: true
@@ -50,6 +50,16 @@ proxies:
     headers:
       Host: hkk-2-8hhh.ccc3cosmo.top
 - type: trojan
+  password: ce1b698f-7dfb-4bb0-9605-987576a72bfd
+  name: 🇺🇸US_13|2.6MB/s
+  server: us02.node.qixi.best
+  port: 443
+  udp: true
+  sni: us02.node.qixi.best
+  network: ws
+  ws-opts:
+    path: /download
+- type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 🇺🇸[www.v2nodes.com] trojan-US-...
   server: 172.86.126.128
@@ -71,11 +81,35 @@ proxies:
   sni: hk.catxstar.com
 - type: trojan
   password: jdKAsg6qEbypIQ7JZv6QAGXZ
+  name: '🇯🇵 日本 | JPN #1'
+  server: starlink-jp1.1card.cc
+  port: 443
+  udp: true
+  sni: www.cloudflare.com
+  skip-cert-verify: true
+- type: trojan
+  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
+  name: '🇹🇼 🇨🇳 台湾 | TWN #1'
+  server: ddrr2.tube-cat.com
+  port: 25476
+  udp: true
+  sni: r.KR3.cat.bilibili.com
+  skip-cert-verify: true
+- type: trojan
+  password: jdKAsg6qEbypIQ7JZv6QAGXZ
   name: '🇫🇷 法国 | FRA #1'
   server: starlink-fr1.251313.xyz
   port: 443
   udp: true
   sni: www.cloudflare.com
+  skip-cert-verify: true
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 台湾1|@ripaojiedian
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
 - type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
@@ -91,22 +125,6 @@ proxies:
     headers:
       Host: 0o3vr2n5k2.bpuk2026.top
 - type: trojan
-  password: Vv_seVKb5HuKLQn2DJdW7sCee5KJf2sv
-  name: 🇫🇮FI_1|1.1MB/s
-  server: 45.89.196.146
-  port: 443
-  udp: true
-  sni: 45.89.196.146
-  skip-cert-verify: true
-- type: trojan
-  password: jdKAsg6qEbypIQ7JZv6QAGXZ
-  name: '🇯🇵 日本 | JPN #1'
-  server: starlink-jp1.1card.cc
-  port: 443
-  udp: true
-  sni: www.cloudflare.com
-  skip-cert-verify: true
-- type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 🇲🇾[www.v2nodes.com] trojan-MY-...
   server: 85.237.207.141
@@ -120,21 +138,6 @@ proxies:
     headers:
       Host: 44-ml-2.ccc4vortex.top
 - type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 台湾1|@ripaojiedian
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- type: trojan
-  password: 5931134d1cde66bf83a54acdfebe7ab2
-  name: '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
-  server: 47.250.84.25
-  port: 443
-  udp: true
-  sni: 47.250.84.25
-- type: trojan
   password: 9ec9f3de-cb43-418e-9377-22e5e404c784
   name: 香港|@ripaojiedian
   server: hkff.fzvip1.com
@@ -142,41 +145,50 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
+- type: trojan
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  name: 🏳[www.v2nodes.com] trojan-
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  sni: 47.250.84.25
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏳[www.v2nodes.com] trojan-
-  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇸🇬[www.v2nodes.com] trojan-SG
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - 🇺🇸US_13|2.6MB/s
   - 🇺🇸[www.v2nodes.com] trojan-US-...
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
-  - '🇫🇷 法国 | FRA #1'
-  - 🇬🇧[www.v2nodes.com] trojan-GB-...
-  - 🇫🇮FI_1|1.1MB/s
   - '🇯🇵 日本 | JPN #1'
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - '🇹🇼 🇨🇳 台湾 | TWN #1'
+  - '🇫🇷 法国 | FRA #1'
   - 台湾1|@ripaojiedian
-  - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 香港|@ripaojiedian
+  - 🏳[www.v2nodes.com] trojan-
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏳[www.v2nodes.com] trojan-
-  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇸🇬[www.v2nodes.com] trojan-SG
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - 🇺🇸US_13|2.6MB/s
   - 🇺🇸[www.v2nodes.com] trojan-US-...
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
-  - '🇫🇷 法国 | FRA #1'
-  - 🇬🇧[www.v2nodes.com] trojan-GB-...
-  - 🇫🇮FI_1|1.1MB/s
   - '🇯🇵 日本 | JPN #1'
-  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - '🇹🇼 🇨🇳 台湾 | TWN #1'
+  - '🇫🇷 法国 | FRA #1'
   - 台湾1|@ripaojiedian
-  - '🇲🇾[www.v2nodes.com] trojan-MY-... #1'
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 香港|@ripaojiedian
+  - 🏳[www.v2nodes.com] trojan-
 rules:
 - MATCH,SELECT

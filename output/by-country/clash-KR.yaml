@@ -10,26 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: qpowi_vip_tunnel_2026_secure
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  server: 211.233.33.228
-  port: 8388
-  udp: true
-- type: vmess
-  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇰🇷KR-132.145.80.230-1049
-  server: 132.145.80.230
-  port: 80
-  udp: true
-  ws-opts:
-    path: /cctv13.m3u8
-    headers:
-      Host: kr02.a0a.xyz
 - type: vless
   uuid: a816c16c-e49c-4504-b57c-8b984ba79c65
   name: '🇰🇷 韩国 | KOR #1'
@@ -41,32 +21,74 @@ proxies:
   tls: true
   servername: www.apple.com
   client-fingerprint: safari
+- type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知103
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  ws-opts:
+    path: /cctv13.m3u8
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  name: '🏳[www.v2nodes.com] vless- #6'
   server: 152.69.226.63
   port: 25555
   udp: true
   network: ws
   ws-opts:
     path: /
+- type: vless
+  uuid: 46e9a934-6a89-48c2-9832-38cfc70ea8d9
+  name: 韩国|@ripaojiedian
+  server: 107.149.126.46
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #3'
+  server: 54.180.248.86
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 54.180.202.251
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - 🇰🇷KR-132.145.80.230-1049
   - '🇰🇷 韩国 | KOR #1'
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 未知103
+  - '🏳[www.v2nodes.com] vless- #6'
+  - 韩国|@ripaojiedian
+  - '🇰🇷 韩国 | KOR #3'
+  - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷[www.v2nodes.com] ss-KR-1624...
-  - 🇰🇷KR-132.145.80.230-1049
   - '🇰🇷 韩国 | KOR #1'
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 未知103
+  - '🏳[www.v2nodes.com] vless- #6'
+  - 韩国|@ripaojiedian
+  - '🇰🇷 韩国 | KOR #3'
+  - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT

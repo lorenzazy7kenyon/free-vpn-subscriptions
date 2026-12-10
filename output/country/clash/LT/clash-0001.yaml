@@ -11,14 +11,14 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 3f726ef3-1385-4715-9ca8-f3513c687240
-  name: 🇵🇱 波兰 | POL
-  server: 89.40.1.66
+  uuid: 1434e9d6-6407-421e-90c9-49e68e81bcea
+  name: 🇱🇹LT_1|1.2MB/s
+  server: 93.115.24.213
   port: 443
   udp: true
   network: grpc
   tls: true
-  servername: 4f008dg.pl9.nodegate.club
+  servername: webmetrics.cloudnativecontrol.com
   client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
@@ -26,11 +26,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 | POL
+  - 🇱🇹LT_1|1.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 | POL
+  - 🇱🇹LT_1|1.2MB/s
 rules:
 - MATCH,SELECT

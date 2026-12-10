@@ -21,6 +21,26 @@ proxies:
   servername: newmama.baklajann.ru
   client-fingerprint: chrome
 - type: vless
+  uuid: 92be0508-c375-42d1-a2ed-717ac362fd73
+  name: 🇫🇮FI_6|1.1MB/s
+  server: 185.223.57.105
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: b7fc52g.fi16.safetunn.shop
+  client-fingerprint: firefox
+- type: vless
+  uuid: 6b6348fa-990e-4911-ae5d-69e8341ab831
+  name: 🇫🇮FI_1|1.0MB/s
+  server: 185.223.57.105
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: b7fc52g.fi16.safetunn.shop
+  client-fingerprint: firefox
+- type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   name: '🇫🇷 法国 | FRA #2'
   server: 199.19.77.70
@@ -30,6 +50,17 @@ proxies:
   network: tcp
   tls: true
   servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 0c68b325-5c39-4b0d-b528-cdab82fc767e
+  name: '🇪🇪 爱沙尼亚 | EST #1'
+  server: 199.19.77.29
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 6afe6ft.ee1.hopnode.icu
   client-fingerprint: firefox
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
@@ -45,14 +76,20 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇫🇷 法国 | FRA #3'
+  - 🇫🇮FI_6|1.1MB/s
+  - 🇫🇮FI_1|1.0MB/s
   - '🇫🇷 法国 | FRA #2'
+  - '🇪🇪 爱沙尼亚 | EST #1'
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇫🇷 法国 | FRA #3'
+  - 🇫🇮FI_6|1.1MB/s
+  - 🇫🇮FI_1|1.0MB/s
   - '🇫🇷 法国 | FRA #2'
+  - '🇪🇪 爱沙尼亚 | EST #1'
   - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT

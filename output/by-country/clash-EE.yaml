@@ -11,8 +11,28 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+  name: 🇪🇪EE_1|1.4MB/s
+  server: 201.10.76.172
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
+  client-fingerprint: edge
+- type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇩🇪DE_10|1.1MB/s
+  server: 89.150.40.253
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+- type: vless
   uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  name: 🇸🇪 瑞典 | SWE
+  name: '🇸🇪 瑞典 | SWE #1'
   server: 212.2.36.103
   port: 443
   udp: true
@@ -21,49 +41,21 @@ proxies:
   tls: true
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
-  reality-opts:
-    public-key: UAsWDaUPLWQszABVQZP4REXqUilr7ML7cuy0jE1ZvT8
-    short-id: a712c20c9ae9fc24
-- type: vless
-  uuid: ba93203b-4f07-4bd1-a170-6f19d93665bf
-  name: 🇸🇪 瑞典 | SWE
-  server: 212.2.36.103
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: aa4de5t.se-p1.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: bCmM5vFTSM0HqujNeaoxOqOJu3taLdV3pQ94evfSYGU
-    short-id: 227f99523234d6c5
-- type: vless
-  uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  name: 🇸🇪SE_2|2.0MB/s
-  server: 212.2.36.103
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪SE_2|2.0MB/s
+  - 🇪🇪EE_1|1.4MB/s
+  - 🇩🇪DE_10|1.1MB/s
+  - '🇸🇪 瑞典 | SWE #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪SE_2|2.0MB/s
+  - 🇪🇪EE_1|1.4MB/s
+  - 🇩🇪DE_10|1.1MB/s
+  - '🇸🇪 瑞典 | SWE #1'
 rules:
 - MATCH,SELECT

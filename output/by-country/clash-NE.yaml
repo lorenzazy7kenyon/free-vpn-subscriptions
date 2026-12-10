@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  name: '🇸🇪 瑞典 | SWE #1'
   server: 196.196.148.227
   port: 443
   udp: true
@@ -35,7 +35,7 @@ proxies:
     short-id: 5d790b096b251cd7
 - type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
   server: 196.196.148.85
   port: 443
   udp: true
@@ -43,21 +43,33 @@ proxies:
   tls: true
   servername: 5d0319t.nl7.h1clayd.click
   client-fingerprint: chrome
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸US_8|1.7MB/s
+  server: 196.196.148.234
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: a67a39g.us12.safetunn.shop
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
+  - 🇺🇸US_8|1.7MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
+  - 🇺🇸US_8|1.7MB/s
 rules:
 - MATCH,SELECT

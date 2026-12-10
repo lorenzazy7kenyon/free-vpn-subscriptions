@@ -17,6 +17,16 @@ proxies:
   port: 2086
   udp: true
   network: tcp
+- type: vless
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  name: '🇻🇳 越南 | VNM #1'
+  server: 103.162.14.250
+  port: 25272
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +34,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - '🇻🇳 越南 | VNM #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - '🇻🇳 越南 | VNM #1'
 rules:
 - MATCH,SELECT
