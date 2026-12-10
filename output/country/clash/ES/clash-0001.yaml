@@ -10,53 +10,12 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: f77299ea-e13d-417d-8cdc-ce5566dfc94b
-  name: 🇺🇸US_5|2.3MB/s
-  server: 185.18.250.245
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: edu.ruangguru.com.r3xxe.eu.cc
-  ws-opts:
-    path: /nl-twfp=chrome
-    headers:
-      Host: edu.ruangguru.com.r3xxe.eu.cc
-- type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-  name: 🇪🇸ES-5.188.181.201-0245
-  server: 5.188.181.201
-  port: 9042
-  udp: true
 - type: ss
   cipher: aes-256-cfb
   password: XPtzA9sCug3SPR4c
   name: 🇪🇸ES-5.188.181.201-0260
   server: 5.188.181.201
   port: 9025
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: p9z5BVADH2YFs3MN
-  name: 🇪🇸ES-5.188.181.201-5286
-  server: 5.188.181.201
-  port: 9040
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: JdmRK9gMEqFgs8nP
-  name: 🇪🇸ES-5.188.181.201-5158
-  server: 5.188.181.201
-  port: 9003
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: U6qnYRhfyDmn8sgn
-  name: 🇪🇸ES-5.188.181.201-5161
-  server: 5.188.181.201
-  port: 9041
   udp: true
 - type: ss
   cipher: aes-256-cfb
@@ -67,6 +26,20 @@ proxies:
   udp: true
 - type: ss
   cipher: aes-256-cfb
+  password: JdmRK9gMEqFgs8nP
+  name: 🇪🇸ES-5.188.181.201-5158
+  server: 5.188.181.201
+  port: 9003
+  udp: true
+- type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+  name: 🇪🇸ES-5.188.181.201-0245
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+- type: ss
+  cipher: aes-256-cfb
   password: TN2YqghxeFDKZfLU
   name: 🇪🇸ES-5.188.181.201-7340
   server: 5.188.181.201
@@ -74,10 +47,10 @@ proxies:
   udp: true
 - type: ss
   cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-  name: 🇪🇸ES-5.188.181.201-5157
+  password: EXN3S3eQpjE7EJu8
+  name: 🇪🇸ES-5.188.181.201-0253
   server: 5.188.181.201
-  port: 9005
+  port: 9027
   udp: true
 - type: ss
   cipher: aes-256-cfb
@@ -88,22 +61,37 @@ proxies:
   udp: true
 - type: ss
   cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-  name: 🇪🇸ES-5.188.181.201-0253
+  password: ZET59LF6DvCC8KVt
+  name: 🇪🇸ES-5.188.181.201-5157
   server: 5.188.181.201
-  port: 9027
+  port: 9005
   udp: true
-- type: vless
-  uuid: a0f9fb3c-4210-4f0f-93e1-e18d1af5c9c7
-  name: 🇪🇸 西班牙 | ESP
-  server: 213.182.201.91
-  port: 3090
+- type: ss
+  cipher: aes-256-cfb
+  password: U6qnYRhfyDmn8sgn
+  name: 🇪🇸ES-5.188.181.201-5161
+  server: 5.188.181.201
+  port: 9041
   udp: true
-  network: grpc
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知75
+  server: 34.175.202.195
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
-  name: '🏳[www.v2nodes.com] ss- #8'
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
   server: 108.181.121.170
   port: 443
   udp: true
@@ -113,35 +101,31 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸US_5|2.3MB/s
-  - 🇪🇸ES-5.188.181.201-0245
   - 🇪🇸ES-5.188.181.201-0260
-  - 🇪🇸ES-5.188.181.201-5286
-  - 🇪🇸ES-5.188.181.201-5158
-  - 🇪🇸ES-5.188.181.201-5161
   - 🇪🇸ES-5.188.181.201-7342
+  - 🇪🇸ES-5.188.181.201-5158
+  - 🇪🇸ES-5.188.181.201-0245
   - 🇪🇸ES-5.188.181.201-7340
-  - 🇪🇸ES-5.188.181.201-5157
-  - 🇪🇸ES-5.188.181.201-0262
   - 🇪🇸ES-5.188.181.201-0253
-  - 🇪🇸 西班牙 | ESP
-  - '🏳[www.v2nodes.com] ss- #8'
+  - 🇪🇸ES-5.188.181.201-0262
+  - 🇪🇸ES-5.188.181.201-5157
+  - 🇪🇸ES-5.188.181.201-5161
+  - 未知75
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸US_5|2.3MB/s
-  - 🇪🇸ES-5.188.181.201-0245
   - 🇪🇸ES-5.188.181.201-0260
-  - 🇪🇸ES-5.188.181.201-5286
-  - 🇪🇸ES-5.188.181.201-5158
-  - 🇪🇸ES-5.188.181.201-5161
   - 🇪🇸ES-5.188.181.201-7342
+  - 🇪🇸ES-5.188.181.201-5158
+  - 🇪🇸ES-5.188.181.201-0245
   - 🇪🇸ES-5.188.181.201-7340
-  - 🇪🇸ES-5.188.181.201-5157
-  - 🇪🇸ES-5.188.181.201-0262
   - 🇪🇸ES-5.188.181.201-0253
-  - 🇪🇸 西班牙 | ESP
-  - '🏳[www.v2nodes.com] ss- #8'
+  - 🇪🇸ES-5.188.181.201-0262
+  - 🇪🇸ES-5.188.181.201-5157
+  - 🇪🇸ES-5.188.181.201-5161
+  - 未知75
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 rules:
 - MATCH,SELECT

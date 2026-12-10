@@ -21,21 +21,8 @@ proxies:
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: firefox
 - type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  name: 🇸🇪 瑞典 | SWE
-  server: 196.196.148.227
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
-- type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
   server: 196.196.148.85
   port: 443
   udp: true
@@ -45,7 +32,7 @@ proxies:
   client-fingerprint: chrome
 - type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: 🇺🇸US_8|1.7MB/s
+  name: 🇺🇸 美国 | USA
   server: 196.196.148.234
   port: 443
   udp: true
@@ -53,6 +40,9 @@ proxies:
   tls: true
   servername: a67a39g.us12.safetunn.shop
   client-fingerprint: firefox
+  reality-opts:
+    public-key: S7fbBSpzx7IBASkiG15eWBL1yMFD-P40jFsD-VRduxs
+    short-id: 28b99a1914c6d218
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -60,16 +50,14 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪 瑞典 | SWE
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - 🇺🇸US_8|1.7MB/s
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  - 🇺🇸 美国 | USA
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪 瑞典 | SWE
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - 🇺🇸US_8|1.7MB/s
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #4'
+  - 🇺🇸 美国 | USA
 rules:
 - MATCH,SELECT

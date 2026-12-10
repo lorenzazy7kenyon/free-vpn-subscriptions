@@ -11,28 +11,8 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
-  name: 🇪🇪EE_1|1.4MB/s
-  server: 201.10.76.172
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: 7sc8q8kwlv0z9d5h.cdn.cachefleet.com
-  client-fingerprint: edge
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: 🇩🇪DE_10|1.1MB/s
-  server: 89.150.40.253
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
-- type: vless
   uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
-  name: '🇸🇪 瑞典 | SWE #1'
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   server: 212.2.36.103
   port: 443
   udp: true
@@ -47,15 +27,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇪EE_1|1.4MB/s
-  - 🇩🇪DE_10|1.1MB/s
-  - '🇸🇪 瑞典 | SWE #1'
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇪EE_1|1.4MB/s
-  - 🇩🇪DE_10|1.1MB/s
-  - '🇸🇪 瑞典 | SWE #1'
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
 rules:
 - MATCH,SELECT

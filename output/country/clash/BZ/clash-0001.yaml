@@ -11,6 +11,21 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.30.190.191-0070
+  server: 203.30.190.191
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
+- type: vmess
   uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
   cipher: auto
@@ -56,36 +71,6 @@ proxies:
     headers:
       Host: lg1.trump2023.us
 - type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-203.30.191.192-0073
-  server: 203.30.191.192
-  port: 443
-  udp: true
-  tls: true
-  servername: oplg1.zhujicn2.com
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-203.30.190.191-0070
-  server: 203.30.190.191
-  port: 443
-  udp: true
-  tls: true
-  servername: oplg1.zhujicn2.com
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- type: vmess
   uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
   cipher: auto
@@ -100,27 +85,42 @@ proxies:
     path: /ECTCJ0DF
     headers:
       Host: lg1.trump2023.us
+- type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-203.30.191.192-0073
+  server: 203.30.191.192
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🏁RELAY-203.30.190.191-0070
   - 🏁RELAY-203.30.191.191-0086
   - 🏁RELAY-203.30.190.190-0083
   - 🏁RELAY-203.30.189.189-0082
-  - 🏁RELAY-203.30.191.192-0073
-  - 🏁RELAY-203.30.190.191-0070
   - 🏁RELAY-203.30.188.188-0081
+  - 🏁RELAY-203.30.191.192-0073
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🏁RELAY-203.30.190.191-0070
   - 🏁RELAY-203.30.191.191-0086
   - 🏁RELAY-203.30.190.190-0083
   - 🏁RELAY-203.30.189.189-0082
-  - 🏁RELAY-203.30.191.192-0073
-  - 🏁RELAY-203.30.190.191-0070
   - 🏁RELAY-203.30.188.188-0081
+  - 🏁RELAY-203.30.191.192-0073
 rules:
 - MATCH,SELECT

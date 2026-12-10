@@ -10,24 +10,25 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: b69cf773-da16-486e-afce-a45b94f998b3
-  name: 🇩🇪DE_12|1.2MB/s
-  server: 162.159.160.34
-  port: 8443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  server: 38.109.228.110
+  port: 19999
   udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-wj1gsa.pages.dev
-  ws-opts:
-    path: /flow=fp=chromefp=chrome
-    headers:
-      Host: senflarelink-node-wj1gsa.pages.dev
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  server: 167.17.64.175
+  server: 172.99.189.142
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  server: 167.17.64.22
   port: 19999
   udp: true
 - type: ss
@@ -40,34 +41,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #9'
-  server: 38.109.228.110
+  name: '🏳[www.v2nodes.com] ss- #1'
+  server: 167.17.64.175
   port: 19999
   udp: true
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  server: 167.17.64.27
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  server: 172.99.189.142
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  server: 167.17.64.22
-  port: 19999
+  cipher: 2022-blake3-chacha20-poly1305
+  password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1591...
+  server: 15.237.186.144
+  port: 443
   udp: true
 - type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  name: 🇫🇷[www.v2nodes.com] vless-FR-1...
   server: 62.210.91.10
   port: 23576
   udp: true
@@ -79,9 +66,16 @@ proxies:
 - type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: +Swuws7mvR4pbA6jXQMD2jNPg0A9xX/Ozu+aHYTMdvg=
-  name: 🇩🇪DE_2|3.1MB/s
-  server: 15.237.186.144
+  name: '🇩🇪 德国 | DEU #7'
+  server: 13.38.64.168
   port: 443
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  server: 167.17.64.27
+  port: 19999
   udp: true
 - type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
@@ -101,48 +95,37 @@ proxies:
   udp: true
   sni: www.microsoft.com
   skip-cert-verify: true
-- type: hysteria2
-  password: k2y7esks2d8om6bf
-  name: AhmadV2ray 🇫🇷
-  server: 130.49.179.132
-  port: 443
-  udp: true
-  sni: 130.49.179.132
-  obfs: salamander
-  obfs-password: dh3z8n838utg9hi7
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪DE_12|1.2MB/s
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '🏳[www.v2nodes.com] ss- #9'
   - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - 🇩🇪DE_2|3.1MB/s
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - '🏳[www.v2nodes.com] ss- #1'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1591...
+  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - '🇩🇪 德国 | DEU #7'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
   - 📟45@oneclickvpnkeys
-  - AhmadV2ray 🇫🇷
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪DE_12|1.2MB/s
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
-  - '🏳[www.v2nodes.com] ss- #9'
   - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  - 🇩🇪DE_2|3.1MB/s
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - '🏳[www.v2nodes.com] ss- #1'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1591...
+  - 🇫🇷[www.v2nodes.com] vless-FR-1...
+  - '🇩🇪 德国 | DEU #7'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
   - 📟45@oneclickvpnkeys
-  - AhmadV2ray 🇫🇷
 rules:
 - MATCH,SELECT

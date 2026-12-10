@@ -11,36 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.245.2-0088
-  server: 190.93.245.2
-  port: 443
-  udp: true
-  tls: true
-  servername: lg1.trump2023.us
-  ws-opts:
-    path: /ECTCJ0DF
-    headers:
-      Host: lg1.trump2023.us
-- type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.244.2-0089
-  server: 190.93.244.2
-  port: 443
-  udp: true
-  tls: true
-  servername: lg1.trump2023.us
-  ws-opts:
-    path: /ECTCJ0DF
-    headers:
-      Host: lg1.trump2023.us
-- type: vmess
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
   cipher: auto
@@ -71,20 +41,35 @@ proxies:
     headers:
       Host: oplg1.zhujicn2.com
 - type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-190.93.246.3-0074
-  server: 190.93.246.3
+  name: 🏁RELAY-190.93.244.2-0089
+  server: 190.93.244.2
   port: 443
   udp: true
   tls: true
-  servername: oplg1.zhujicn2.com
+  servername: lg1.trump2023.us
   ws-opts:
-    path: /5QNROSRV
+    path: /ECTCJ0DF
     headers:
-      Host: oplg1.zhujicn2.com
+      Host: lg1.trump2023.us
+- type: vmess
+  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.245.2-0088
+  server: 190.93.245.2
+  port: 443
+  udp: true
+  tls: true
+  servername: lg1.trump2023.us
+  ws-opts:
+    path: /ECTCJ0DF
+    headers:
+      Host: lg1.trump2023.us
 - type: vmess
   uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
   alterId: 0
@@ -100,27 +85,42 @@ proxies:
     path: /ECTCJ0DF
     headers:
       Host: lg1.trump2023.us
+- type: vmess
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-190.93.246.3-0074
+  server: 190.93.246.3
+  port: 443
+  udp: true
+  tls: true
+  servername: oplg1.zhujicn2.com
+  ws-opts:
+    path: /5QNROSRV
+    headers:
+      Host: oplg1.zhujicn2.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-190.93.245.2-0088
-  - 🏁RELAY-190.93.244.2-0089
   - 🏁RELAY-190.93.244.3-0076
   - 🏁RELAY-190.93.245.3-0075
-  - 🏁RELAY-190.93.246.3-0074
+  - 🏁RELAY-190.93.244.2-0089
+  - 🏁RELAY-190.93.245.2-0088
   - 🏁RELAY-190.93.246.2-0087
+  - 🏁RELAY-190.93.246.3-0074
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-190.93.245.2-0088
-  - 🏁RELAY-190.93.244.2-0089
   - 🏁RELAY-190.93.244.3-0076
   - 🏁RELAY-190.93.245.3-0075
-  - 🏁RELAY-190.93.246.3-0074
+  - 🏁RELAY-190.93.244.2-0089
+  - 🏁RELAY-190.93.245.2-0088
   - 🏁RELAY-190.93.246.2-0087
+  - 🏁RELAY-190.93.246.3-0074
 rules:
 - MATCH,SELECT
