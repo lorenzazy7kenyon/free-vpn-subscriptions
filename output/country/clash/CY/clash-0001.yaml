@@ -11,31 +11,44 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-203.24.108.8-0080
-  server: 203.24.108.8
+  name: 🏁RELAY-203.24.108.9-0096
+  server: 203.24.108.9
   port: 443
   udp: true
   tls: true
-  servername: lg1.trump2023.us
+  servername: oplg1.zhujicn2.com
   ws-opts:
-    path: /ECTCJ0DF
+    path: /5QNROSRV
     headers:
-      Host: lg1.trump2023.us
+      Host: oplg1.zhujicn2.com
+- type: vless
+  uuid: a1de0630-5786-48a0-84f6-dc6f2de10d6d
+  name: 🇨🇾[www.v2nodes.com] vless-CY-1...
+  server: 213.111.177.107
+  port: 443
+  udp: true
+  network: ws
+  ws-opts:
+    path: /fp=chromesecurity=tls
+    headers:
+      Host: vlso5.1d.mom
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-203.24.108.8-0080
+  - 🏁RELAY-203.24.108.9-0096
+  - 🇨🇾[www.v2nodes.com] vless-CY-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-203.24.108.8-0080
+  - 🏁RELAY-203.24.108.9-0096
+  - 🇨🇾[www.v2nodes.com] vless-CY-1...
 rules:
 - MATCH,SELECT

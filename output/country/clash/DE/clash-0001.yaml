@@ -11,18 +11,19 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
-  name: '🇩🇪 德国 | DEU #5'
-  server: 216.106.187.170
-  port: 443
+  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
+  name: 🇩🇪[www.v2nodes.com] vless-DE-6...
+  server: 57.129.41.216
+  port: 80
   udp: true
-  network: tcp
-  tls: true
-  servername: kuruish.org
-  client-fingerprint: chrome
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-germany1.09vpn.com
 - type: vless
   uuid: 11fbe374-35e9-45f7-8402-01a7b6842768
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
   server: 185.134.203.106
   port: 443
   udp: true
@@ -31,45 +32,29 @@ proxies:
   tls: true
   servername: 1.3.3.7
   client-fingerprint: firefox
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知84
-  server: 82.139.242.5
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知138
-  server: 111.88.74.167
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
-  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  server: 179.254.166.7
+  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+  server: 159.195.207.238
+  port: 49313
+  udp: true
+  network: tcp
+- type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
+  server: 213.202.208.199
+  port: 7001
+  udp: true
+- type: vless
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
+  server: 216.106.187.170
   port: 443
   udp: true
-  network: grpc
+  network: tcp
   tls: true
-  servername: slotsecondary.cleanfoodshop.org
+  servername: kuruish.org
   client-fingerprint: chrome
 - type: vless
   uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
@@ -84,20 +69,13 @@ proxies:
     path: /fp=chrome
     headers:
       Host: senflarelink-node-pjmtc3.pages.dev
-- type: vless
-  uuid: 855c7aaa-e7d6-463e-971e-d36032744428
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
-  server: 159.195.207.238
-  port: 49313
-  udp: true
-  network: tcp
 - type: vmess
   uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知31
-  server: 89.127.218.61
+  name: 未知79
+  server: 194.87.71.141
   port: 443
   udp: true
   tls: true
@@ -106,33 +84,9 @@ proxies:
     path: /api/v1/gpu-stream/socket
     headers:
       Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: 5f72f180-b21b-4b7a-8484-240759012604
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知140
-  server: 194.164.192.16
-  port: 443
-  udp: true
-  tls: true
-  servername: apjhdggyx.com
-  ws-opts:
-    path: /5f72f180-b21b-4b7a-8484-240759096785
-    headers:
-      Host: apjhdggyx.com
-- type: vmess
-  uuid: 8e9687fc-a3a7-414a-8676-8e2136797cfe
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知40
-  server: 94.156.179.138
-  port: 110
-  udp: true
 - type: vless
   uuid: adbd32cd-5086-413b-bb93-66b01ac33f7c
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
   server: 179.254.166.6
   port: 443
   udp: true
@@ -141,19 +95,18 @@ proxies:
   servername: voucherportal.cleanfoodshop.org
   client-fingerprint: firefox
 - type: vless
-  uuid: 7d90f043-ed7f-40c9-ac2f-352987904958
-  name: 🇩🇪[www.v2nodes.com] vless-DE-6...
-  server: 57.129.41.216
-  port: 80
+  uuid: a5ab68e6-705d-4df6-af68-a6968d11f0bb
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  server: 179.254.166.7
+  port: 443
   udp: true
-  network: ws
-  ws-opts:
-    path: /vless/
-    headers:
-      Host: ov-germany1.09vpn.com
+  network: grpc
+  tls: true
+  servername: slotsecondary.cleanfoodshop.org
+  client-fingerprint: chrome
 - type: vless
   uuid: ae63fc82-33cf-4e57-abf1-431067ee54ff
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   server: 179.254.166.8
   port: 443
   udp: true
@@ -162,61 +115,61 @@ proxies:
   servername: rankbackoff.cleanfoodshop.org
   client-fingerprint: firefox
 - type: vless
-  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  server: 185.125.50.21
-  port: 2053
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
+  name: 🇩🇪 德国 | DEU
+  server: 216.106.187.170
+  port: 443
   udp: true
-  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 185.125.50.21
-  client-fingerprint: firefox
-- type: vmess
-  uuid: 78fb1a62-b276-4a13-ab57-f2b87d0f37a5
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知32
-  server: 178.105.210.96
-  port: 80
+  servername: kuruish.org
+  client-fingerprint: chrome
+- type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  name: 🇩🇪 德国 | DEU 2
+  server: 159.69.25.32
+  port: 2053
   udp: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
 - type: vmess
-  uuid: 78ed2c82-20d6-48ed-a76d-294065803259
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-  name: 未知27
-  server: 91.107.169.224
-  port: 80
-  udp: true
-- type: vmess
-  uuid: b99e21ea-def6-4645-ae5b-a304f906f32b
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知9
-  server: 178.105.180.142
-  port: 4443
-  udp: true
-- type: vmess
-  uuid: 11edc5c6-bd3f-48f5-ae44-7b61758f323b
+  uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知97
-  server: 128.140.49.30
+  name: 未知136
+  server: 57.129.28.64
   port: 443
   udp: true
   tls: true
-  servername: germanyhetz.onlinernet.ir
+  servername: serkat.org
   ws-opts:
-    path: /
+    path: linkvws
     headers:
-      Host: germanyhetz.onlinernet.ir
+      Host: serkat.org
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知129
+  server: 85.215.41.19
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 - type: vless
   uuid: fbe22815-0718-4eae-816f-e91c67d15b54
-  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  name: 🏳[www.v2nodes.com] vless-
   server: 94.159.98.82
   port: 2053
   udp: true
@@ -235,6 +188,17 @@ proxies:
   tls: true
   servername: db66aft.ch1.h1clayd.click
   client-fingerprint: firefox
+- type: vless
+  uuid: fbe22815-0718-4eae-816f-e91c67d15b54
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  server: 185.125.50.21
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 185.125.50.21
+  client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: NcAXc0UZI6yQJE1p8QmOv8
@@ -242,37 +206,6 @@ proxies:
   server: 57.129.113.16
   port: 8388
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  server: 213.202.208.199
-  port: 7001
-  udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知100
-  server: 84.75.76.16
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: hysteria2
-  password: 71rv8razg7dylovi
-  name: '@EXPRESSVPN_420'
-  server: 128.140.7.223
-  port: 30000
-  udp: true
-  sni: dash.mahdighofran.xyz
-  obfs: salamander
-  obfs-password: ovhugc2itg9w5jyx
 - type: hysteria2
   password: PxIE6CPCwqanLO9RUSz88f9jELFR1H5B
   name: 'Channel : @Daily_Configs'
@@ -282,6 +215,32 @@ proxies:
   sni: n-eu-oidh.amberfieldtech.com
   obfs: salamander
   obfs-password: s5QzprxeXIlUCLrTILWcY/n7XwLUTzYv
+- type: hysteria2
+  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
+  name: 🪔3@oneclickvpnkeys
+  server: 45.139.196.56
+  port: 443
+  udp: true
+  sni: edge1.oneokser.com
+- type: hysteria2
+  password: KevinZakarian
+  name: 🩵+@Azarakhsh_Proxy+🩷
+  server: 179.61.132.96
+  port: 8443
+  udp: true
+  sni: 179.61.132.96
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: KevinZakarian
+- type: hysteria2
+  password: 71rv8razg7dylovi
+  name: '@EXPRESSVPN_420'
+  server: 128.140.7.223
+  port: 30000
+  udp: true
+  sni: dash.mahdighofran.xyz
+  obfs: salamander
+  obfs-password: ovhugc2itg9w5jyx
 - type: hysteria2
   password: PEisy6m-98HcX1TWZt0yXiCS7jRZG4IzKQTXo6k1qb4
   name: '@OutlineReleasedKey #6'
@@ -296,23 +255,6 @@ proxies:
   port: 443
   udp: true
   sni: cache.oneokser.com
-- type: hysteria2
-  password: KevinZakarian
-  name: 🩵+@Azarakhsh_Proxy+🩷
-  server: 179.61.132.96
-  port: 8443
-  udp: true
-  sni: 179.61.132.96
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: KevinZakarian
-- type: hysteria2
-  password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  name: 🪔5@oneclickvpnkeys
-  server: 45.139.196.59
-  port: 443
-  udp: true
-  sni: proxy.oneokser.com
 - type: hysteria2
   password: psTOQC1Rs6ZB2B69qPpZjopKqI_uiy6BA9VLJYHx3bY
   name: برای اتصال دائمی جوین شو🫟 Tele...
@@ -331,84 +273,74 @@ proxies:
   sni: us.oneokser.com
 - type: hysteria2
   password: 409d337a-0b96-44a4-a034-ff0febbbd2a5
-  name: 🪔3@oneclickvpnkeys
-  server: 45.139.196.56
+  name: 🪔5@oneclickvpnkeys
+  server: 45.139.196.59
   port: 443
   udp: true
-  sni: edge1.oneokser.com
+  sni: proxy.oneokser.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪 德国 | DEU #5'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - 未知84
-  - 未知138
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
-  - 未知31
-  - 未知140
-  - 未知40
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   - 🇩🇪[www.v2nodes.com] vless-DE-6...
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  - 未知32
-  - 未知27
-  - 未知9
-  - 未知97
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  - 🇨🇭CH_1|1.3MB/s
-  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  - 未知100
-  - '@EXPRESSVPN_420'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - 未知79
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 2
+  - 未知136
+  - 未知129
+  - 🏳[www.v2nodes.com] vless-
+  - 🇨🇭CH_1|1.3MB/s
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - 'Channel : @Daily_Configs'
+  - 🪔3@oneclickvpnkeys
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - '@EXPRESSVPN_420'
   - '@OutlineReleasedKey #6'
   - 🪔7@oneclickvpnkeys
-  - 🩵+@Azarakhsh_Proxy+🩷
-  - 🪔5@oneclickvpnkeys
   - برای اتصال دائمی جوین شو🫟 Tele...
   - 🪔2@oneclickvpnkeys
-  - 🪔3@oneclickvpnkeys
+  - 🪔5@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪 德国 | DEU #5'
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #6'
-  - 未知84
-  - 未知138
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
-  - 未知31
-  - 未知140
-  - 未知40
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
   - 🇩🇪[www.v2nodes.com] vless-DE-6...
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #5'
   - '🇩🇪[www.v2nodes.com] vless-DE-1... #8'
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
-  - 未知32
-  - 未知27
-  - 未知9
-  - 未知97
-  - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
-  - 🇨🇭CH_1|1.3MB/s
-  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - 🇩🇪[www.v2nodes.com] ss-DE-1247...
-  - 未知100
-  - '@EXPRESSVPN_420'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #10'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - 未知79
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #5'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #4'
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #6'
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU 2
+  - 未知136
+  - 未知129
+  - 🏳[www.v2nodes.com] vless-
+  - 🇨🇭CH_1|1.3MB/s
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #7'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1592...
   - 'Channel : @Daily_Configs'
+  - 🪔3@oneclickvpnkeys
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - '@EXPRESSVPN_420'
   - '@OutlineReleasedKey #6'
   - 🪔7@oneclickvpnkeys
-  - 🩵+@Azarakhsh_Proxy+🩷
-  - 🪔5@oneclickvpnkeys
   - برای اتصال دائمی جوین شو🫟 Tele...
   - 🪔2@oneclickvpnkeys
-  - 🪔3@oneclickvpnkeys
+  - 🪔5@oneclickvpnkeys
 rules:
 - MATCH,SELECT

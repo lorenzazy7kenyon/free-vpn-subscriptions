@@ -24,13 +24,6 @@ proxies:
   server: 54.247.235.173
   port: 443
   udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
-  server: 54.75.87.213
-  port: 443
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,13 +32,11 @@ proxy-groups:
   proxies:
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇩🇪[www.v2nodes.com] ss-DE-1624... #2'
   - 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  - '🇩🇪[www.v2nodes.com] ss-DE-1624... #1'
 rules:
 - MATCH,SELECT

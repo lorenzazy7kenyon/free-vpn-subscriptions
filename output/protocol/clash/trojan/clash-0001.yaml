@@ -11,19 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: trojan
-  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  server: www.wto.org
-  port: 8443
-  udp: true
-  sni: jiangjc.pages.dev
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: jiangjc.pages.dev
-- type: trojan
   password: '123456'
   name: '🇸🇬[www.v2nodes.com] trojan-SG #1'
   server: 104.18.35.86
@@ -37,12 +24,45 @@ proxies:
     headers:
       Host: 321dfbc6.uir-9i6.pages.dev
 - type: trojan
+  password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
+  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  server: www.wto.org
+  port: 8443
+  udp: true
+  sni: jiangjc.pages.dev
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: jiangjc.pages.dev
+- type: trojan
   password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
   name: 🇩🇪[www.v2nodes.com] trojan-DE-...
   server: sclass-c2.catcat321.com
   port: 20003
   udp: true
   sni: hk.catxstar.com
+- type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  name: 🇩🇪 德国 | DEU 2
+  server: 159.69.25.32
+  port: 2053
+  udp: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- type: trojan
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  name: 🇪🇪EE_1|2.2MB/s
+  server: 31.77.138.59
+  port: 443
+  udp: true
+  sni: fl.global-cdn.org
 - type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 台湾1|@ripaojiedian
@@ -51,13 +71,6 @@ proxies:
   udp: true
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
-- type: trojan
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  name: 🇪🇪EE_1|2.2MB/s
-  server: 31.77.138.59
-  port: 443
-  udp: true
-  sni: fl.global-cdn.org
 - type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
   name: 🇲🇾[www.v2nodes.com] trojan-MY-...
@@ -71,21 +84,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG #1'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
-  - 台湾1|@ripaojiedian
+  - 🇩🇪 德国 | DEU 2
   - 🇪🇪EE_1|2.2MB/s
+  - 台湾1|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - '🇸🇬[www.v2nodes.com] trojan-SG #1'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
-  - 台湾1|@ripaojiedian
+  - 🇩🇪 德国 | DEU 2
   - 🇪🇪EE_1|2.2MB/s
+  - 台湾1|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 rules:
 - MATCH,SELECT

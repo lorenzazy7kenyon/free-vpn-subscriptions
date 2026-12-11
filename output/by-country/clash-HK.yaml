@@ -11,9 +11,90 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 9b8257a5-78d3-47af-9aeb-e7c187fead82
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  name: '🇭🇰 香港 | HKG #2'
+  server: 45.149.186.133
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: senflarelink-node-h4pioc.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-h4pioc.pages.dev
+- type: ss
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  name: '🇭🇰 香港 | HKG #5'
+  server: 47.242.116.137
+  port: 10612
+  udp: true
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: '🇭🇰 香港 | HKG #1'
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+- type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  name: '🇭🇰 香港 | HKG #4'
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: firefox
+- type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  name: 🇭🇰 香港 | HKG
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
+    short-id: d78318845237d9a9
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: 🇭🇰 香港 | HKG
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-156.245.232.239-0256
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  ws-opts:
+    path: /
+- type: vless
+  uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
   name: 香港|@ripaojiedian
-  server: 191.223.39.194
+  server: 191.223.39.246
   port: 443
   udp: true
   flow: xtls-rprx-vision
@@ -21,39 +102,46 @@ proxies:
   tls: true
   servername: www.17173.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  server: 47.242.116.137
-  port: 10612
+- type: vless
+  uuid: a21b9103-1693-49c1-8dc9-e8e8098ee969
+  name: '🇭🇰 香港 | HKG #3'
+  server: 122.10.119.252
+  port: 443
   udp: true
-- type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
   network: ws
-  name: 🇭🇰HK-156.245.232.239-0278
-  server: 156.245.232.239
-  port: 35043
-  udp: true
+  tls: true
+  servername: helloapps.cc.cd
   ws-opts:
-    path: /
+    path: /fp=chrome
+    headers:
+      Host: helloapps.cc.cd
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇭🇰 香港 | HKG #2'
+  - '🇭🇰 香港 | HKG #5'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇭🇰 香港 | HKG #4'
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰HK-156.245.232.239-0256
   - 香港|@ripaojiedian
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - 🇭🇰HK-156.245.232.239-0278
+  - '🇭🇰 香港 | HKG #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇭🇰 香港 | HKG #2'
+  - '🇭🇰 香港 | HKG #5'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇭🇰 香港 | HKG #4'
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰HK-156.245.232.239-0256
   - 香港|@ripaojiedian
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - 🇭🇰HK-156.245.232.239-0278
+  - '🇭🇰 香港 | HKG #3'
 rules:
 - MATCH,SELECT

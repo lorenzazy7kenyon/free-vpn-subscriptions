@@ -11,6 +11,32 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
+  name: '🇰🇷 韩国 | KOR #2'
+  server: 141.164.44.60
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: senflarelink-node-2ott2x.pages.dev
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: senflarelink-node-2ott2x.pages.dev
+- type: vmess
+  uuid: 5155860e-d07d-46c3-9128-3afbd84626c7
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇰🇷KR-132.145.80.230-0219
+  server: 132.145.80.230
+  port: 80
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: kr02.a0a.xyz
+- type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   server: 152.69.226.63
@@ -33,12 +59,16 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇰🇷 韩国 | KOR #2'
+  - 🇰🇷KR-132.145.80.230-0219
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 🇰🇷KR-🚀@VPNine1
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇰🇷 韩国 | KOR #2'
+  - 🇰🇷KR-132.145.80.230-0219
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 🇰🇷KR-🚀@VPNine1
 rules:

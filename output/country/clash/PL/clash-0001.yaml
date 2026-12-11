@@ -10,16 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 6b6348fa-990e-4911-ae5d-69e8341ab831
-  name: 🇩🇪 德国 | DEU 3
-  server: 185.223.57.105
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: b7fc52g.fi16.safetunn.shop
-  client-fingerprint: firefox
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -33,13 +23,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 3
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU 3
   - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT

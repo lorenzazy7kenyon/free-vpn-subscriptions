@@ -10,31 +10,30 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 4d8c4a3b-eb7a-47ee-b0a6-18597bca5c11
-  name: 🇰🇿 哈萨克斯坦 | KAZ
-  server: 194.87.138.206
-  port: 443
+- type: vmess
+  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知29
+  server: 38.107.234.57
+  port: 80
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: kz4.nfnpx.online
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: dtNbSE_g8j7maCUvjpFgaqn9X7040zWVorfne-0s418
-    short-id: c47eebaddf019503
+  ws-opts:
+    path: /vmess/
+    headers:
+      Host: google.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 未知29
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇿 哈萨克斯坦 | KAZ
+  - 未知29
 rules:
 - MATCH,SELECT
