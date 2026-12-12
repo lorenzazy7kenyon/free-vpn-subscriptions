@@ -22,12 +22,54 @@
       "uuid": "f23bb427c1f94373876c2f43e9f790f3"
     },
     {
+      "password": "SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ",
+      "server": "219.76.13.181",
+      "server_port": 443,
+      "tag": "🇭🇰HK-219.76.13.181-0112",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "arbettp.freetrade.link"
+      },
+      "type": "trojan"
+    },
+    {
       "method": "aes-256-gcm",
       "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=",
       "server": "47.242.116.137",
       "server_port": 10612,
-      "tag": "🇭🇰 香港 | HKG #1",
+      "tag": "🇭🇰[www.v2nodes.com] ss-HK-1625...",
       "type": "ss"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "8.217.1.203",
+      "server_port": 8443,
+      "tag": "🇭🇰 香港 | HKG #1",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.apple.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "8b17beac-b143-447d-aa68-14cbb121a602"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "156.245.232.239",
+      "server_port": 35043,
+      "tag": "🇭🇰HK-156.245.232.239-0288",
+      "transport": {
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -47,25 +89,14 @@
       "uuid": "16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6"
     },
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "156.245.232.239",
-      "server_port": 35043,
-      "tag": "🇭🇰HK-156.245.232.239-0256",
-      "transport": {
-        "path": "/",
-        "type": "ws"
-      },
-      "type": "vmess",
-      "uuid": "b15e481d-17e4-41a8-84c2-23d4f0514d9a"
-    },
-    {
       "interval": "5m",
       "outbounds": [
         "HK4",
+        "🇭🇰HK-219.76.13.181-0112",
+        "🇭🇰[www.v2nodes.com] ss-HK-1625...",
         "🇭🇰 香港 | HKG #1",
-        "香港|@ripaojiedian",
-        "🇭🇰HK-156.245.232.239-0256"
+        "🇭🇰HK-156.245.232.239-0288",
+        "香港|@ripaojiedian"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -75,9 +106,11 @@
       "outbounds": [
         "auto",
         "HK4",
+        "🇭🇰HK-219.76.13.181-0112",
+        "🇭🇰[www.v2nodes.com] ss-HK-1625...",
         "🇭🇰 香港 | HKG #1",
-        "香港|@ripaojiedian",
-        "🇭🇰HK-156.245.232.239-0256"
+        "🇭🇰HK-156.245.232.239-0288",
+        "香港|@ripaojiedian"
       ],
       "tag": "select",
       "type": "selector"

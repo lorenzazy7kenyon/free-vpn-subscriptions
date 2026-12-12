@@ -11,43 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 196.240.6.120
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 20be5387.ferrin.uk
-  client-fingerprint: firefox
-- type: vless
-  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
-  name: 🇳🇱 荷兰 | NLD
-  server: 196.240.6.120
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 20be5387.ferrin.uk
-  client-fingerprint: firefox
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: VVlAff77CnAU43Aoc5j15Y
-  name: 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  server: 90.156.203.62
-  port: 5112
-  udp: true
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
-- type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   name: '🇳🇱 荷兰 | NLD #3'
   server: 201.34.142.108
@@ -57,29 +20,6 @@ proxies:
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: '🇵🇱 波兰 | POL #1'
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 878a3bx.pl17.hopnode.icu
-  client-fingerprint: chrome
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: 🇵🇱 波兰 | POL
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 878a3bx.pl17.hopnode.icu
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: _NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U
-    short-id: 5f848932f8ec5dcd
 - type: hysteria2
   password: 1028c3c4285a.ba256f2ad3bf32bb
   name: '@B2Hub'
@@ -90,12 +30,43 @@ proxies:
   obfs: salamander
   obfs-password: 03746726cde807abcdd8a9ec7865afab
 - type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  name: 🇩🇪12@exclavevpn
+  server: 188.225.83.219
+  port: 443
+  udp: true
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- type: hysteria2
   password: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
+  name: '🇷🇺 俄罗斯 | RUS #1'
   server: 103.88.243.142
   port: 11592
   udp: true
   sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
+- type: hysteria2
+  password: 95317ccf-0184-0001-a6c9-2157338f3f94
+  name: 🇷🇺12@exclavevpn
+  server: 81.177.219.9
+  port: 443
+  udp: true
+  sni: ''
+- type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #2'
+  server: 188.225.39.176
+  port: 443
+  udp: true
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  name: '🇩🇪 德国 | DEU #1'
+  server: 188.225.38.181
+  port: 443
+  udp: true
+  sni: www.godotengine.org
   skip-cert-verify: true
 proxy-groups:
 - name: AUTO
@@ -103,27 +74,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #1'
-  - 🇳🇱 荷兰 | NLD
-  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 🇳🇱 荷兰 | NLD
   - '🇳🇱 荷兰 | NLD #3'
-  - '🇵🇱 波兰 | POL #1'
-  - 🇵🇱 波兰 | POL
   - '@B2Hub'
-  - 🇷🇺RU_1|3.2MB/s
+  - 🇩🇪12@exclavevpn
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - 🇷🇺12@exclavevpn
+  - '🇩🇪 德国 | DEU #2'
+  - '🇩🇪 德国 | DEU #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #1'
-  - 🇳🇱 荷兰 | NLD
-  - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 🇳🇱 荷兰 | NLD
   - '🇳🇱 荷兰 | NLD #3'
-  - '🇵🇱 波兰 | POL #1'
-  - 🇵🇱 波兰 | POL
   - '@B2Hub'
-  - 🇷🇺RU_1|3.2MB/s
+  - 🇩🇪12@exclavevpn
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - 🇷🇺12@exclavevpn
+  - '🇩🇪 德国 | DEU #2'
+  - '🇩🇪 德国 | DEU #1'
 rules:
 - MATCH,SELECT

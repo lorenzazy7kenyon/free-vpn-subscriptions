@@ -21,6 +21,13 @@ proxies:
   tls: true
   servername: www.bing.com
   client-fingerprint: qq
+- type: hysteria2
+  password: 1e66c28d-0132-43a2-9cd7-713bce32aed7
+  name: 👁68@oneclickvpnkeys
+  server: 185.236.22.181
+  port: 443
+  udp: true
+  sni: media.embrofree.org
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -28,10 +35,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - 👁68@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - 👁68@oneclickvpnkeys
 rules:
 - MATCH,SELECT

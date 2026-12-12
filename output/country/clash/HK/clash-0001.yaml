@@ -25,13 +25,42 @@ proxies:
     path: /ws-vmess
     headers:
       Host: 2b9hwY8oCx7Q74NM.v.3dns.vip
+- type: trojan
+  password: SyOxpKxC8u5jgNa3DCZ34y3D9CRenFcaABpYATEeqI2RSaXD76zS8YF0Owl3lZ
+  name: 🇭🇰HK-219.76.13.181-0112
+  server: 219.76.13.181
+  port: 443
+  udp: true
+  sni: arbettp.freetrade.link
 - type: ss
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  name: '🇭🇰 香港 | HKG #1'
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
   server: 47.242.116.137
   port: 10612
   udp: true
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: '🇭🇰 香港 | HKG #1'
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇭🇰HK-156.245.232.239-0288
+  server: 156.245.232.239
+  port: 35043
+  udp: true
+  ws-opts:
+    path: /
 - type: vless
   uuid: 16e7bbe3-1299-4ddb-a4d8-cb3c027e09c6
   name: 香港|@ripaojiedian
@@ -43,17 +72,6 @@ proxies:
   tls: true
   servername: www.17173.com
   client-fingerprint: chrome
-- type: vmess
-  uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🇭🇰HK-156.245.232.239-0256
-  server: 156.245.232.239
-  port: 35043
-  udp: true
-  ws-opts:
-    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -61,16 +79,20 @@ proxy-groups:
   interval: 300
   proxies:
   - HK4
+  - 🇭🇰HK-219.76.13.181-0112
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰HK-156.245.232.239-0288
   - 香港|@ripaojiedian
-  - 🇭🇰HK-156.245.232.239-0256
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - HK4
+  - 🇭🇰HK-219.76.13.181-0112
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰HK-156.245.232.239-0288
   - 香港|@ripaojiedian
-  - 🇭🇰HK-156.245.232.239-0256
 rules:
 - MATCH,SELECT

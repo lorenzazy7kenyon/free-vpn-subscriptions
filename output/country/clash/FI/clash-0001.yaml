@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  server: 213.176.92.148
+  port: 40647
+  udp: true
 - type: trojan
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   name: 🇪🇪EE_1|2.2MB/s
@@ -17,36 +24,6 @@ proxies:
   port: 443
   udp: true
   sni: fl.global-cdn.org
-- type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 213.176.92.148
-  port: 40647
-  udp: true
-- type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  name: '🇳🇱 荷兰 | NLD #4'
-  server: 164.5.225.125
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  name: 🇳🇱 荷兰 | NLD
-  server: 164.5.225.125
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
-    short-id: e1fe01eaac657173
 - type: hysteria2
   password: KeEPe6sQMHPMhcquOfu2x0nDArSinU2N
   name: '@OutlineReleasedKey #3'
@@ -63,39 +40,23 @@ proxies:
   sni: fiproxy1.lockdwn.com
   obfs: salamander
   obfs-password: uw9b2qq5rx
-- type: hysteria2
-  password: capadm258b1ab7
-  name: 🪔12@oneclickvpnkeys
-  server: 95.216.27.15
-  port: 443
-  udp: true
-  sni: vpn.local
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: RdUhzis2KPCYxV3y
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇪🇪EE_1|2.2MB/s
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇳🇱 荷兰 | NLD #4'
-  - 🇳🇱 荷兰 | NLD
   - '@OutlineReleasedKey #3'
   - Telegram:@v2rayng3
-  - 🪔12@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇪🇪EE_1|2.2MB/s
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇳🇱 荷兰 | NLD #4'
-  - 🇳🇱 荷兰 | NLD
   - '@OutlineReleasedKey #3'
   - Telegram:@v2rayng3
-  - 🪔12@oneclickvpnkeys
 rules:
 - MATCH,SELECT
