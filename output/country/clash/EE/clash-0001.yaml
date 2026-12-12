@@ -22,8 +22,31 @@ proxies:
   servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
 - type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇩🇪 德国 | DEU 3
+  server: 89.150.40.253
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇩🇪 德国 | DEU
+  server: 89.150.40.253
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: c2a3fcg.de27.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
+    short-id: 54a479e84023e8c0
+- type: vless
   uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
-  name: 🇵🇱 波兰 | POL
+  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
   server: 77.83.198.35
   port: 443
   udp: true
@@ -32,9 +55,6 @@ proxies:
   tls: true
   servername: 6a64d6t.pl5.hopnode.icu
   client-fingerprint: firefox
-  reality-opts:
-    public-key: zb7e7wBLOKv3Ow-N1KB15TKVTB886ZPsigbK-25h0TA
-    short-id: ade1cf236f098397
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -42,12 +62,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇵🇱 波兰 | POL
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇵🇱 波兰 | POL
+  - 🇩🇪 德国 | DEU 3
+  - 🇩🇪 德国 | DEU
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 rules:
 - MATCH,SELECT

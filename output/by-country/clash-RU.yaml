@@ -11,50 +11,9 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 4b689f54-8737-40f7-b0b2-f983770e0203
-  name: '🇺🇸 美国 | USA #19'
-  server: 45.128.131.3
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api.ashfieldatlas.top
-  client-fingerprint: firefox
-- type: vless
   uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
-  name: 🇳🇱 荷兰 | NLD
-  server: 196.240.6.121
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 20be5387.ferrin.uk
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4c922a45-0f84-449e-8bc9-99d9e2b7cf06
-  name: 🇳🇱 荷兰 | NLD
-  server: 196.240.4.22
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 4c922a45.ferrin.uk
-  client-fingerprint: firefox
-- type: vless
-  uuid: 13982bad-0fae-4878-aafc-b185c8422abc
   name: '🇳🇱 荷兰 | NLD #1'
-  server: 196.240.6.121
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 13982bad.ferrin.uk
-  client-fingerprint: firefox
-- type: vless
-  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
-  name: '🇳🇱 荷兰 | NLD #3'
-  server: 196.240.6.121
+  server: 196.240.6.120
   port: 443
   udp: true
   network: tcp
@@ -62,15 +21,15 @@ proxies:
   servername: 20be5387.ferrin.uk
   client-fingerprint: firefox
 - type: vless
-  uuid: 0a6d793d-c0a7-4085-ab1e-7a8273c6516e
+  uuid: 20be5387-ac14-45ea-a9d5-9ceb89eb64da
   name: 🇳🇱 荷兰 | NLD
-  server: 196.240.4.23
+  server: 196.240.6.120
   port: 443
   udp: true
   network: xhttp
   tls: true
-  servername: 0a6d793d.ferrin.uk
-  client-fingerprint: chrome
+  servername: 20be5387.ferrin.uk
+  client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: VVlAff77CnAU43Aoc5j15Y
@@ -78,24 +37,19 @@ proxies:
   server: 90.156.203.62
   port: 5112
   udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知84
-  server: 194.226.142.120
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #6'
+  name: 🇳🇱 荷兰 | NLD
+  server: 201.34.142.108
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+- type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: '🇳🇱 荷兰 | NLD #3'
   server: 201.34.142.108
   port: 443
   udp: true
@@ -104,18 +58,40 @@ proxies:
   servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  name: '🇱🇹 立陶宛 | LTU #1'
-  server: 45.15.179.54
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: '🇵🇱 波兰 | POL #1'
+  server: 45.92.143.22
   port: 443
   udp: true
   network: tcp
   tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
+  servername: 878a3bx.pl17.hopnode.icu
   client-fingerprint: chrome
+- type: vless
+  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
+  name: 🇵🇱 波兰 | POL
+  server: 45.92.143.22
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: 878a3bx.pl17.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: _NYsDQ9L1VzkIq24rFHS6jhqZS-0MoWnH1niOwlon1U
+    short-id: 5f848932f8ec5dcd
+- type: hysteria2
+  password: 1028c3c4285a.ba256f2ad3bf32bb
+  name: '@B2Hub'
+  server: 201.24.112.77
+  port: 500
+  udp: true
+  sni: hy2.milyvpn.com
+  obfs: salamander
+  obfs-password: 03746726cde807abcdd8a9ec7865afab
 - type: hysteria2
   password: 41edb44c8e
-  name: '🇷🇺 俄罗斯 | RUS #2'
+  name: 🇷🇺RU_1|3.2MB/s
   server: 103.88.243.142
   port: 11592
   udp: true
@@ -127,31 +103,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇺🇸 美国 | USA #19'
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱 荷兰 | NLD
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇳🇱 荷兰 | NLD #3'
   - 🇳🇱 荷兰 | NLD
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 未知84
-  - '🇳🇱 荷兰 | NLD #6'
-  - '🇱🇹 立陶宛 | LTU #1'
-  - '🇷🇺 俄罗斯 | RUS #2'
+  - 🇳🇱 荷兰 | NLD
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇵🇱 波兰 | POL #1'
+  - 🇵🇱 波兰 | POL
+  - '@B2Hub'
+  - 🇷🇺RU_1|3.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇺🇸 美国 | USA #19'
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱 荷兰 | NLD
   - '🇳🇱 荷兰 | NLD #1'
-  - '🇳🇱 荷兰 | NLD #3'
   - 🇳🇱 荷兰 | NLD
   - 🇷🇺[www.v2nodes.com] ss-RU-1163...
-  - 未知84
-  - '🇳🇱 荷兰 | NLD #6'
-  - '🇱🇹 立陶宛 | LTU #1'
-  - '🇷🇺 俄罗斯 | RUS #2'
+  - 🇳🇱 荷兰 | NLD
+  - '🇳🇱 荷兰 | NLD #3'
+  - '🇵🇱 波兰 | POL #1'
+  - 🇵🇱 波兰 | POL
+  - '@B2Hub'
+  - 🇷🇺RU_1|3.2MB/s
 rules:
 - MATCH,SELECT

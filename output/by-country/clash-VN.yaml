@@ -11,6 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  name: '🇻🇳 越南 | VNM #1'
+  server: 103.162.14.250
+  port: 25272
+  udp: true
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: f592a058-bfb6-447e-b849-fd169b65b301
+  name: 🇻🇳 越南 | VNM
+  server: 103.162.14.250
+  port: 25272
+  udp: true
+  network: http
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: G5fbtso9OktJfpHqg7demmUt8zfjnnEAL_QDRqvOzEU
+    short-id: f3a10622fe
+- type: vless
   uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
   name: 🇻🇳[www.v2nodes.com] vless-VN-1...
   server: 150.95.109.109
@@ -23,11 +46,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇻🇳 越南 | VNM #1'
+  - 🇻🇳 越南 | VNM
   - 🇻🇳[www.v2nodes.com] vless-VN-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇻🇳 越南 | VNM #1'
+  - 🇻🇳 越南 | VNM
   - 🇻🇳[www.v2nodes.com] vless-VN-1...
 rules:
 - MATCH,SELECT

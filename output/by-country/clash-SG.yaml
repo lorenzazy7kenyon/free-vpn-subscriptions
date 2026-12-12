@@ -10,18 +10,22 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  server: 149.88.107.74
-  port: 19999
+- type: vless
+  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  server: 5.34.177.164
+  port: 443
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  server: 149.88.107.47
+  name: 🇸🇬SG-149.88.106.73-0187
+  server: 149.88.106.73
   port: 19999
   udp: true
 - type: ss
@@ -34,8 +38,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-149.88.106.73-0187
-  server: 149.88.106.73
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  server: 149.88.107.74
   port: 19999
   udp: true
 - type: ss
@@ -45,17 +49,13 @@ proxies:
   server: 68.183.227.4
   port: 8080
   udp: true
-- type: vless
-  uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
-  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
-  server: 5.34.177.164
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
+  server: 149.88.107.47
+  port: 19999
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: 🇸🇬SG-🚀@VPNine1
@@ -65,22 +65,6 @@ proxies:
   sni: www.bing.com
   skip-cert-verify: true
 - type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: 🇸🇬 新加坡 | SGP
-  server: 52.221.222.224
-  port: 443
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
-- type: hysteria2
-  password: WYkP20f6ry2XbFsvQV1T4PPR
-  name: '🇸🇬 新加坡 | SGP #2'
-  server: 13.214.136.57
-  port: 50000
-  udp: true
-  sni: sg-transit-2.nebulacloud.win
-  skip-cert-verify: true
-- type: hysteria2
   password: ff7af332-575f-4078-b4cc-0c6945a90fa6
   name: '@OutlineReleasedKey #9'
   server: 66.90.116.144
@@ -88,12 +72,12 @@ proxies:
   udp: true
   sni: app.streamru30.net
 - type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: '🇸🇬 新加坡 | SGP #6'
-  server: 56.10.178.56
-  port: 443
+  password: WYkP20f6ry2XbFsvQV1T4PPR
+  name: 新加坡2|@ripaojiedian
+  server: 13.214.136.57
+  port: 50000
   udp: true
-  sni: www.bing.com
+  sni: sg-transit-2.nebulacloud.win
   skip-cert-verify: true
 proxy-groups:
 - name: AUTO
@@ -101,31 +85,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬SG-149.88.106.73-0187
-  - 🇸🇬SG-68.183.227.4-0191
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇸🇬SG-149.88.106.73-0187
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬SG-68.183.227.4-0191
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   - 🇸🇬SG-🚀@VPNine1
-  - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '@OutlineReleasedKey #9'
-  - '🇸🇬 新加坡 | SGP #6'
+  - 新加坡2|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬SG-149.88.106.73-0187
-  - 🇸🇬SG-68.183.227.4-0191
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
+  - 🇸🇬SG-149.88.106.73-0187
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬SG-68.183.227.4-0191
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   - 🇸🇬SG-🚀@VPNine1
-  - 🇸🇬 新加坡 | SGP
-  - '🇸🇬 新加坡 | SGP #2'
   - '@OutlineReleasedKey #9'
-  - '🇸🇬 新加坡 | SGP #6'
+  - 新加坡2|@ripaojiedian
 rules:
 - MATCH,SELECT

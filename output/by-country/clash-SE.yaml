@@ -21,6 +21,27 @@ proxies:
   tls: true
   servername: samtalsrum.mooo.com
   client-fingerprint: firefox
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
+- type: vless
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 150.241.87.52
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: pl.galacticworld.online
+  client-fingerprint: qq
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -30,7 +51,7 @@ proxies:
   udp: true
 - type: vless
   uuid: c1e03378-a52a-0002-898a-1edd57c26ed5
-  name: '🏳[www.v2nodes.com] vless- #2'
+  name: '🏳[www.v2nodes.com] vless- #6'
   server: 94.185.83.38
   port: 443
   udp: true
@@ -39,16 +60,13 @@ proxies:
   tls: true
   servername: brointelengence.com
   client-fingerprint: chrome
-- type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
-  server: 138.124.86.230
-  port: 48115
+- type: hysteria2
+  password: 7ce0ea0c-34d8-4e4b-b4ed-cac22487e158
+  name: 💠95@oneclickvpnkeys
+  server: 5.175.236.198
+  port: 14443
   udp: true
-  network: grpc
-  tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
+  sni: top8hs.online
 - type: hysteria2
   password: d4ca9415f0eac7897472e1e5b86d2e96
   name: '@vpnbaz'
@@ -63,18 +81,22 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇸🇪SE_1|1.3MB/s
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🏳[www.v2nodes.com] vless- #2'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
+  - '🏳[www.v2nodes.com] vless- #6'
+  - 💠95@oneclickvpnkeys
   - '@vpnbaz'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇸🇪SE_1|1.3MB/s
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #3'
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🏳[www.v2nodes.com] vless- #2'
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #4'
+  - '🏳[www.v2nodes.com] vless- #6'
+  - 💠95@oneclickvpnkeys
   - '@vpnbaz'
 rules:
 - MATCH,SELECT
