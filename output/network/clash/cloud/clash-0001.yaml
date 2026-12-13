@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  server: 198.244.201.129
+  port: 19999
+  udp: true
 - type: vless
   uuid: ec1df061-d747-4624-9bc6-439ddc5fa945
   name: 🇫🇷 法国 | FRA
@@ -20,20 +27,17 @@ proxies:
   tls: true
   servername: tansy-crest.cdn.cachefleet.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  server: 198.244.201.129
-  port: 19999
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知47
+  server: 151.241.19.44
+  port: 1270
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  server: 198.244.202.215
-  port: 19999
-  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -48,13 +52,6 @@ proxies:
   server: 151.241.19.29
   port: 19999
   udp: true
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  server: 102.37.156.224
-  port: 443
-  udp: true
 - type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   name: 🇮🇳[www.v2nodes.com] vless-IN-1...
@@ -66,6 +63,20 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  server: 102.37.156.224
+  port: 443
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  server: 198.244.202.215
+  port: 19999
+  udp: true
 - type: hysteria2
   password: ae0bdd0d-4269-40df-a263-d3bbebb21ab0
   name: 🇯🇵 10@exclavevpn
@@ -80,25 +91,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇷 法国 | FRA
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 🇫🇷 法国 | FRA
+  - 未知47
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇯🇵 10@exclavevpn
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇷 法国 | FRA
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 🇫🇷 法国 | FRA
+  - 未知47
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇯🇵 10@exclavevpn
 rules:
 - MATCH,SELECT

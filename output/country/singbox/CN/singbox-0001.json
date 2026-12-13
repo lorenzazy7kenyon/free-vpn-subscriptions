@@ -3,9 +3,30 @@
     {
       "alter_id": 0,
       "security": "auto",
+      "server": "162.4.136.79",
+      "server_port": 443,
+      "tag": "未知127",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "renderer-stream-2-62.mirra.now"
+      },
+      "transport": {
+        "headers": {
+          "Host": "renderer-stream-2-62.mirra.now"
+        },
+        "path": "/api/v1/gpu-stream/socket",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
       "server": "39.108.113.127",
       "server_port": 10086,
-      "tag": "未知16",
+      "tag": "未知134",
       "transport": {
         "path": "/",
         "type": "ws"
@@ -14,9 +35,24 @@
       "uuid": "256eef44-c312-41fd-b9b4-48c329744fee"
     },
     {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "120.48.133.162",
+      "server_port": 10086,
+      "tag": "未知70",
+      "transport": {
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "2a489513-46b5-488c-9899-9faaf2d83cd9"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "未知16"
+        "未知127",
+        "未知134",
+        "未知70"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -25,7 +61,9 @@
     {
       "outbounds": [
         "auto",
-        "未知16"
+        "未知127",
+        "未知134",
+        "未知70"
       ],
       "tag": "select",
       "type": "selector"

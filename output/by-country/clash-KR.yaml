@@ -10,13 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  server: 115.161.136.145
-  port: 10099
+- type: vless
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+  name: '🏳[www.v2nodes.com] vless- #1'
+  server: 47.80.19.173
+  port: 2053
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -26,6 +30,21 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  server: 115.161.136.145
+  port: 10099
+  udp: true
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 3.34.49.48
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: '🇰🇷 韩国 | KOR #1'
@@ -40,15 +59,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🏳[www.v2nodes.com] vless- #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🇰🇷 韩国 | KOR #1'
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🏳[www.v2nodes.com] vless- #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  - '🇰🇷 韩国 | KOR #1'
   - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT

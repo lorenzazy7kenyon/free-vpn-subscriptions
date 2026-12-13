@@ -20,6 +20,30 @@ proxies:
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
   client-fingerprint: chrome
+- type: vless
+  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
+  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
+  server: 196.196.148.85
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 5d0319t.nl7.h1clayd.click
+  client-fingerprint: firefox
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: 🇩🇪 德国 | DEU
+  server: 196.196.148.187
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -27,10 +51,14 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪 德国 | DEU
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇩🇪 德国 | DEU
 rules:
 - MATCH,SELECT

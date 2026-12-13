@@ -11,72 +11,12 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.246.195-0087
-  server: 190.93.246.195
-  port: 443
-  udp: true
-  tls: true
-  servername: opfr1.v2rayfree1.xyz
-  ws-opts:
-    path: /IYKLD53M
-    headers:
-      Host: opfr1.v2rayfree1.xyz
-- type: vmess
-  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.245.170-0076
-  server: 190.93.245.170
-  port: 443
-  udp: true
-  tls: true
-  servername: opfr1.v2rayfree1.xyz
-  ws-opts:
-    path: /IYKLD53M
-    headers:
-      Host: opfr1.v2rayfree1.xyz
-- type: vmess
-  uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.244.3-0074
-  server: 190.93.244.3
-  port: 443
-  udp: true
-  tls: true
-  servername: oplg1.zhujicn2.com
-  ws-opts:
-    path: /5QNROSRV
-    headers:
-      Host: oplg1.zhujicn2.com
-- type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-190.93.246.2-0071
-  server: 190.93.246.2
-  port: 443
-  udp: true
-  tls: true
-  servername: lg1.trump2023.us
-  ws-opts:
-    path: /ECTCJ0DF
-    headers:
-      Host: lg1.trump2023.us
-- type: vmess
   uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-190.93.246.4-0070
-  server: 190.93.246.4
+  name: 🏁RELAY-190.93.244.4-0109
+  server: 190.93.244.4
   port: 443
   udp: true
   tls: true
@@ -86,41 +26,33 @@ proxies:
     headers:
       Host: lg10.cfcdn1.xyz
 - type: vmess
-  uuid: 40d496a6-ceeb-4096-baeb-4cc52b205621
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-190.93.245.2-0067
-  server: 190.93.245.2
+  name: 🏁RELAY-190.93.245.4-0095
+  server: 190.93.245.4
   port: 443
   udp: true
   tls: true
-  servername: lg1.trump2023.us
+  servername: lg10.cfcdn1.xyz
   ws-opts:
-    path: /ECTCJ0DF
+    path: /A2DJOPFT
     headers:
-      Host: lg1.trump2023.us
+      Host: lg10.cfcdn1.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-190.93.246.195-0087
-  - 🏁RELAY-190.93.245.170-0076
-  - 🏁RELAY-190.93.244.3-0074
-  - 🏁RELAY-190.93.246.2-0071
-  - 🏁RELAY-190.93.246.4-0070
-  - 🏁RELAY-190.93.245.2-0067
+  - 🏁RELAY-190.93.244.4-0109
+  - 🏁RELAY-190.93.245.4-0095
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-190.93.246.195-0087
-  - 🏁RELAY-190.93.245.170-0076
-  - 🏁RELAY-190.93.244.3-0074
-  - 🏁RELAY-190.93.246.2-0071
-  - 🏁RELAY-190.93.246.4-0070
-  - 🏁RELAY-190.93.245.2-0067
+  - 🏁RELAY-190.93.244.4-0109
+  - 🏁RELAY-190.93.245.4-0095
 rules:
 - MATCH,SELECT

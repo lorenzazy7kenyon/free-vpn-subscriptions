@@ -21,19 +21,6 @@ proxies:
   servername: 4d4f0et.ee5.safetunn.shop
   client-fingerprint: firefox
 - type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  name: 🇪🇪 爱沙尼亚 | EST
-  server: 79.182.72.1
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: ZBj8ykmGgOh2RDDt2Lw-EdhPo_H2mfmTRVGJ2mfTMzI
-    short-id: e8295d03424ff37a
-- type: vless
   uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   server: 212.2.36.103
@@ -46,7 +33,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: 🇪🇪 爱沙尼亚 | EST
+  name: 🇩🇪 德国 | DEU 3
   server: 89.150.40.253
   port: 443
   udp: true
@@ -54,9 +41,6 @@ proxies:
   tls: true
   servername: c2a3fcg.de27.hopnode.icu
   client-fingerprint: firefox
-  reality-opts:
-    public-key: l9xUk5kMSafuW-cA6mn1lGqS4cgIL58RP-zv90C3j1s
-    short-id: 54a479e84023e8c0
 - type: vless
   uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
   name: 🇵🇱[www.v2nodes.com] vless-PL-1...
@@ -68,16 +52,6 @@ proxies:
   tls: true
   servername: 6a64d6t.pl5.hopnode.icu
   client-fingerprint: firefox
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: 🇩🇪 德国 | DEU 3
-  server: 89.150.40.253
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -85,20 +59,16 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇪🇪 爱沙尼亚 | EST #1'
-  - 🇪🇪 爱沙尼亚 | EST
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇩🇪 德国 | DEU 3
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇪🇪 爱沙尼亚 | EST #1'
-  - 🇪🇪 爱沙尼亚 | EST
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇪🇪 爱沙尼亚 | EST
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇩🇪 德国 | DEU 3
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 rules:
 - MATCH,SELECT
