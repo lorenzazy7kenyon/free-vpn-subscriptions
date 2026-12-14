@@ -11,6 +11,17 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
+  name: 🏳[www.v2nodes.com] vless-
+  server: 84.235.244.108
+  port: 22573
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: uae.unixzone.us
+- type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   name: 🇦🇪[www.v2nodes.com] vless-AE-1...
   server: 95.174.68.188
@@ -23,7 +34,7 @@ proxies:
       Host: 95.174.68.188
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@OutlineReleasedKey #2'
+  name: '@OutlineReleasedKey'
   server: 128.254.186.163
   port: 13337
   udp: true
@@ -38,29 +49,30 @@ proxies:
   sni: mother-earth.fyi
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: 🇬🇧 英国 | GBR
-  server: 128.254.186.113
+  name: '@meliproxyy'
+  server: 128.254.186.222
   port: 13337
   udp: true
   sni: mother-earth.fyi
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🏳[www.v2nodes.com] vless-
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - 🇦🇪242828 | ⚡️Telegram = t.me/S...
-  - 🇬🇧 英国 | GBR
+  - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🏳[www.v2nodes.com] vless-
   - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - '@OutlineReleasedKey #2'
+  - '@OutlineReleasedKey'
   - 🇦🇪242828 | ⚡️Telegram = t.me/S...
-  - 🇬🇧 英国 | GBR
+  - '@meliproxyy'
 rules:
 - MATCH,SELECT

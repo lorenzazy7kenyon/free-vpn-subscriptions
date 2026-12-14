@@ -10,6 +10,31 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: '🇮🇱 以色列 | ISR #1'
+  server: 109.66.98.63
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: 🇮🇱 以色列 | ISR
+  server: 109.66.98.63
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
+    short-id: 217d9020b82aa769
 - type: hysteria2
   password: f25f19f29ce3fb53a35bf1b35b452a43
   name: 🧊94@oneclickvpnkrys
@@ -24,11 +49,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇮🇱 以色列 | ISR #1'
+  - 🇮🇱 以色列 | ISR
   - 🧊94@oneclickvpnkrys
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇮🇱 以色列 | ISR #1'
+  - 🇮🇱 以色列 | ISR
   - 🧊94@oneclickvpnkrys
 rules:
 - MATCH,SELECT

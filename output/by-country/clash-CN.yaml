@@ -11,37 +11,11 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知127
-  server: 162.4.136.79
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: 256eef44-c312-41fd-b9b4-48c329744fee
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知134
-  server: 39.108.113.127
-  port: 10086
-  udp: true
-  ws-opts:
-    path: /
-- type: vmess
   uuid: 2a489513-46b5-488c-9899-9faaf2d83cd9
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知70
+  name: 未知122
   server: 120.48.133.162
   port: 10086
   udp: true
@@ -53,15 +27,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知127
-  - 未知134
-  - 未知70
+  - 未知122
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知127
-  - 未知134
-  - 未知70
+  - 未知122
 rules:
 - MATCH,SELECT

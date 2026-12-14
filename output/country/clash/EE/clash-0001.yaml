@@ -11,16 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 63752397-93b6-4508-960e-d02af372e220
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  server: 79.182.72.1
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 4d4f0et.ee5.safetunn.shop
-  client-fingerprint: firefox
-- type: vless
   uuid: 6b15d456-3843-411d-9812-da7a57df4e0a
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   server: 212.2.36.103
@@ -30,16 +20,6 @@ proxies:
   network: tcp
   tls: true
   servername: e9cc2et.se-p1.hopnode.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: 🇩🇪 德国 | DEU 3
-  server: 89.150.40.253
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: c2a3fcg.de27.hopnode.icu
   client-fingerprint: firefox
 - type: vless
   uuid: 69c4d58e-b232-4668-97d7-b43d96b739fb
@@ -58,17 +38,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇩🇪 德国 | DEU 3
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇩🇪 德国 | DEU 3
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
 rules:
 - MATCH,SELECT
