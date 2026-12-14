@@ -40,6 +40,21 @@ proxies:
     path: /A2DJOPFT
     headers:
       Host: lg10.cfcdn1.xyz
+- type: vmess
+  uuid: 5f1d6d32-76b3-4562-8982-df2b7c122708
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知3
+  server: 190.93.244.201
+  port: 443
+  udp: true
+  tls: true
+  servername: argo-tunnel.111874.xyz
+  ws-opts:
+    path: /5f1d6d32-76b3-4562-8982-df2b7c122708-vm
+    headers:
+      Host: argo-tunnel.111874.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -48,11 +63,13 @@ proxy-groups:
   proxies:
   - 🏁RELAY-190.93.244.4-0109
   - 🏁RELAY-190.93.245.4-0095
+  - 未知3
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🏁RELAY-190.93.244.4-0109
   - 🏁RELAY-190.93.245.4-0095
+  - 未知3
 rules:
 - MATCH,SELECT

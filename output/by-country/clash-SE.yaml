@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知140
+  name: 未知
   server: 185.146.173.59
   port: 443
   udp: true
@@ -25,6 +25,16 @@ proxies:
     path: /link
     headers:
       Host: hms02.fxiaomi.sbs
+- type: vless
+  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 136.148.214.36
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 6d0d3ct.se5.h1clayd.shop
+  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,16 +42,17 @@ proxies:
   server: 138.199.55.243
   port: 19999
   udp: true
-- type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  server: 138.124.86.230
-  port: 48115
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知19
+  server: 62.93.166.184
+  port: 1270
   udp: true
-  network: grpc
   tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 - type: vless
   uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
   name: 🇸🇪SE_1|1.3MB/s
@@ -54,49 +65,36 @@ proxies:
   servername: samtalsrum.mooo.com
   client-fingerprint: firefox
 - type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  name: '🇸🇪 瑞典 | SWE #1'
-  server: 136.148.214.36
-  port: 443
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  server: 138.124.86.230
+  port: 48115
   udp: true
-  network: tcp
+  network: grpc
   tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
+  servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: vless
-  uuid: 2d0e52a0-2600-46a2-9b98-14ac868ce341
-  name: 🇸🇪 瑞典 | SWE
-  server: 136.148.214.36
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: N9wHuvC1zMMFD704if4BR6IkKfSXDSraM4QvDs6Dk2k
-    short-id: 5d790b096b251cd7
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知140
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - 🇸🇪SE_1|1.3MB/s
+  - 未知
   - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 未知19
+  - 🇸🇪SE_1|1.3MB/s
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知140
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - 🇸🇪SE_1|1.3MB/s
+  - 未知
   - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 未知19
+  - 🇸🇪SE_1|1.3MB/s
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
 rules:
 - MATCH,SELECT

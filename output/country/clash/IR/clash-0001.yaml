@@ -10,30 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知48
-  server: 37.202.229.101
-  port: 8880
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
+  name: 🇳🇱 荷兰 | NLD
+  server: 89.47.201.125
+  port: 6464
   udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.202.229.101
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知48
+  - 🇳🇱 荷兰 | NLD
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知48
+  - 🇳🇱 荷兰 | NLD
 rules:
 - MATCH,SELECT

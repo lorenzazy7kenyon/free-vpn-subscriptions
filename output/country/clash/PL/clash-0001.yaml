@@ -11,6 +11,16 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
+  name: 🇵🇱 波兰 | POL
+  server: 185.138.90.76
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: pl1.efv.me
+  client-fingerprint: firefox
+- type: vless
   uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   server: 82.118.22.161
@@ -28,28 +38,21 @@ proxies:
   port: 80
   udp: true
   sni: pl1.trojanvh.xyz
-- type: hysteria2
-  password: 04920673-035c-410d-94e4-5b1469d3fb6f
-  name: '@OutlineReleasedKey'
-  server: 91.211.27.231
-  port: 42848
-  udp: true
-  sni: 91.211.27.231
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇵🇱 波兰 | POL
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   - 🇵🇱PL-51.83.186.142-4751
-  - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇵🇱 波兰 | POL
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   - 🇵🇱PL-51.83.186.142-4751
-  - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT
