@@ -10,9 +10,32 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: cfd341d9-47d5-4dab-bb60-b588e643c778
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知29
+  server: 46.8.100.213
+  port: 443
+  udp: true
+- type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  name: 🇯🇵 日本 | JPN
+  server: 156.154.245.82
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: senflarelink-node-dzt9i6.pages.dev
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: senflarelink-node-dzt9i6.pages.dev
 - type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  name: 🏳[www.v2nodes.com] vless-
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -21,17 +44,6 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- type: vless
-  uuid: 39947382-3212-41c9-bc3a-589574ac8b23
-  name: 🏳[www.v2nodes.com] vless-
-  server: 84.235.244.108
-  port: 22573
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: uae.unixzone.us
 - type: hysteria2
   password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
   name: '@meliproxyy'
@@ -53,7 +65,8 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 未知29
+  - 🇯🇵 日本 | JPN
   - 🏳[www.v2nodes.com] vless-
   - '@meliproxyy'
   - '@OutlineReleasedKey'
@@ -61,7 +74,8 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 未知29
+  - 🇯🇵 日本 | JPN
   - 🏳[www.v2nodes.com] vless-
   - '@meliproxyy'
   - '@OutlineReleasedKey'

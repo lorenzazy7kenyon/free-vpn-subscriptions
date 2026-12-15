@@ -11,42 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  name: '🇮🇱 以色列 | ISR #1'
-  server: 109.66.98.63
+  uuid: 6f5d3854-6509-4f10-8518-5df553058f2c
+  name: 🇸🇪 瑞典 | SWE
+  server: 109.66.98.59
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 2572194e-39b2-4c45-a0a5-a29d3fb4c722
-  name: 🇵🇱 波兰 | POL
-  server: 109.66.98.170
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: bcfac2g.pl4.hopnode.icu
+  servername: e9cc2et.se-p1.hopnode.icu
   client-fingerprint: firefox
   reality-opts:
-    public-key: dEIda9r6Fo14Rqh8CdPKgB19psrZub6Rs0UB2XmrUjY
-    short-id: ed2826587d6cd9a7
+    public-key: I3ALv4oChZj_wthG7-kTV7kwT8E2pvWen0mDgdRXFhc
+    short-id: 174f04d72624a174
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇱 以色列 | ISR #1'
-  - 🇵🇱 波兰 | POL
+  - 🇸🇪 瑞典 | SWE
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇱 以色列 | ISR #1'
-  - 🇵🇱 波兰 | POL
+  - 🇸🇪 瑞典 | SWE
 rules:
 - MATCH,SELECT

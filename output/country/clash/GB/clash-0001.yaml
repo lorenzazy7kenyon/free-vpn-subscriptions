@@ -10,20 +10,89 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-185.162.228.230-0080
+  server: 185.162.228.230
+  port: 443
+  udp: true
+  tls: true
+  servername: lg10.cfcdn1.xyz
+  ws-opts:
+    path: /A2DJOPFT
+    headers:
+      Host: lg10.cfcdn1.xyz
+- type: vmess
+  uuid: 4612618c-24cd-4379-9924-cfdf3d61fa5a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-185.162.228.229-0066
+  server: 185.162.228.229
+  port: 443
+  udp: true
+  tls: true
+  servername: opfr1.v2rayfree1.xyz
+  ws-opts:
+    path: /IYKLD53M
+    headers:
+      Host: opfr1.v2rayfree1.xyz
 - type: ss
-  cipher: rc4-md5
-  password: 14fFPrbezE3HDZzsMOr6
-  name: 🇬🇧GB-146.70.61.37-0288
-  server: 146.70.61.37
-  port: 8080
+  cipher: chacha20-ietf-poly1305
+  password: n87cM0Lv7Y3T
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  server: 66.163.117.245
+  port: 443
   udp: true
 - type: ss
   cipher: aes-256-gcm
-  password: RexnBgU7EV5ADxG
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1247...
-  server: 94.156.250.148
-  port: 7001
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  server: 38.114.120.221
+  port: 19999
   udp: true
+- type: vless
+  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
+  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  server: 57.129.131.200
+  port: 4443
+  udp: true
+  network: tcp
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #3'
+  server: 198.244.201.129
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇬🇧[www.v2nodes.com] ss-GB-7957...
+  server: 141.98.101.182
+  port: 443
+  udp: true
+- type: ss
+  cipher: aes-128-gcm
+  password: shadowsocks
+  name: 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  server: 141.98.101.181
+  port: 443
+  udp: true
+- type: vless
+  uuid: d65cc14c-f53f-4fe2-b262-97856601319c
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  server: 82.39.171.12
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: yahoo.com
+  client-fingerprint: ios
 - type: ss
   cipher: aes-128-gcm
   password: shadowsocks
@@ -34,77 +103,49 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  server: 198.244.201.129
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  server: 38.114.120.221
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇬🇧[www.v2nodes.com] ss-GB-1615...
   server: 142.202.51.22
   port: 19999
   udp: true
 - type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: 🇬🇧[www.v2nodes.com] ss-GB-9184...
-  server: 141.98.101.181
-  port: 443
-  udp: true
-- type: ss
-  cipher: aes-128-gcm
-  password: shadowsocks
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 141.98.101.179
-  port: 443
-  udp: true
-- type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
   server: 198.244.202.215
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1602...
   server: 185.176.206.9
   port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: RexnBgU7EV5ADxG
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1247...
+  server: 94.156.250.148
+  port: 7001
   udp: true
 - type: vmess
   uuid: ec23abba-e6ae-395a-8986-2bd39a377a78
   alterId: 0
   cipher: auto
   network: ws
-  name: 🇬🇧GB-83.147.19.242-1787
+  name: 🇬🇧GB-83.147.19.242-0222
   server: 83.147.19.242
   port: 8448
   udp: true
   ws-opts:
-    path: /xray/vmess
+    path: /
     headers:
       Host: google.com
 - type: ss
-  cipher: chacha20-ietf-poly1305
-  password: n87cM0Lv7Y3T
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1625...
-  server: 66.163.117.245
-  port: 443
-  udp: true
-- type: ss
   cipher: aes-128-gcm
   password: shadowsocks
-  name: 🇬🇧[www.v2nodes.com] ss-GB-7957...
-  server: 141.98.101.182
+  name: '🇬🇧[www.v2nodes.com] ss-GB-7957... #1'
+  server: 141.98.101.179
   port: 443
   udp: true
 - type: ss
@@ -114,67 +155,49 @@ proxies:
   server: 82.110.60.9
   port: 19999
   udp: true
-- type: vless
-  uuid: d300b913-0df9-47f9-a3eb-fec6bb879872
-  name: 🇬🇧[www.v2nodes.com] vless-GB-1...
-  server: 57.129.131.200
-  port: 4443
-  udp: true
-  network: tcp
-- type: vless
-  uuid: b789f9f2-4c24-49f5-8c8d-d023b8777f3f
-  name: 🇭🇰[www.v2nodes.com] vless-HK
-  server: 185.155.235.58
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-ze0qm5.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-ze0qm5.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇧GB-146.70.61.37-0288
-  - 🇬🇧[www.v2nodes.com] ss-GB-1247...
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  - '🏳[www.v2nodes.com] ss- #1'
-  - 🇬🇧GB-83.147.19.242-1787
+  - 🏁RELAY-185.162.228.230-0080
+  - 🏁RELAY-185.162.228.229-0066
   - 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  - '🏳[www.v2nodes.com] ss- #3'
   - 🇬🇧[www.v2nodes.com] ss-GB-7957...
+  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1615...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1602...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1247...
+  - 🇬🇧GB-83.147.19.242-0222
+  - '🇬🇧[www.v2nodes.com] ss-GB-7957... #1'
   - 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 🇬🇧[www.v2nodes.com] vless-GB-1...
-  - 🇭🇰[www.v2nodes.com] vless-HK
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇬🇧GB-146.70.61.37-0288
-  - 🇬🇧[www.v2nodes.com] ss-GB-1247...
-  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
-  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1615...
-  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  - '🏳[www.v2nodes.com] ss- #1'
-  - 🇬🇧GB-83.147.19.242-1787
+  - 🏁RELAY-185.162.228.230-0080
+  - 🏁RELAY-185.162.228.229-0066
   - 🇬🇧[www.v2nodes.com] ss-GB-1625...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1615... #1'
+  - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  - '🏳[www.v2nodes.com] ss- #3'
   - 🇬🇧[www.v2nodes.com] ss-GB-7957...
+  - 🇬🇧[www.v2nodes.com] ss-GB-9184...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #9'
+  - 🇬🇧[www.v2nodes.com] ss-GB-8004...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1615...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1602...
+  - 🇬🇧[www.v2nodes.com] ss-GB-1247...
+  - 🇬🇧GB-83.147.19.242-0222
+  - '🇬🇧[www.v2nodes.com] ss-GB-7957... #1'
   - 🇦🇹[www.v2nodes.com] ss-AT-1595...
-  - 🇬🇧[www.v2nodes.com] vless-GB-1...
-  - 🇭🇰[www.v2nodes.com] vless-HK
 rules:
 - MATCH,SELECT

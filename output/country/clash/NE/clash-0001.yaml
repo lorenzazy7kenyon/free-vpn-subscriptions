@@ -19,17 +19,6 @@ proxies:
   network: tcp
   tls: true
   servername: 6d0d3ct.se5.h1clayd.shop
-  client-fingerprint: firefox
-- type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: '🇺🇸 美国 | USA #11'
-  server: 196.196.148.234
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 8cc3e3t.us12.safetunn.shop
   client-fingerprint: chrome
 - type: vless
   uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
@@ -40,7 +29,7 @@ proxies:
   network: tcp
   tls: true
   servername: 5d0319t.nl7.h1clayd.click
-  client-fingerprint: firefox
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -48,14 +37,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇺🇸 美国 | USA #11'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇺🇸 美国 | USA #11'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
 rules:
 - MATCH,SELECT

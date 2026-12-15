@@ -15,8 +15,8 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-190.93.244.4-0109
-  server: 190.93.244.4
+  name: 🏁RELAY-190.93.245.4-0078
+  server: 190.93.245.4
   port: 443
   udp: true
   tls: true
@@ -30,8 +30,8 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 🏁RELAY-190.93.245.4-0095
-  server: 190.93.245.4
+  name: 🏁RELAY-190.93.244.4-0085
+  server: 190.93.244.4
   port: 443
   udp: true
   tls: true
@@ -40,36 +40,19 @@ proxies:
     path: /A2DJOPFT
     headers:
       Host: lg10.cfcdn1.xyz
-- type: vmess
-  uuid: 5f1d6d32-76b3-4562-8982-df2b7c122708
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知3
-  server: 190.93.244.201
-  port: 443
-  udp: true
-  tls: true
-  servername: argo-tunnel.111874.xyz
-  ws-opts:
-    path: /5f1d6d32-76b3-4562-8982-df2b7c122708-vm
-    headers:
-      Host: argo-tunnel.111874.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-190.93.244.4-0109
-  - 🏁RELAY-190.93.245.4-0095
-  - 未知3
+  - 🏁RELAY-190.93.245.4-0078
+  - 🏁RELAY-190.93.244.4-0085
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-190.93.244.4-0109
-  - 🏁RELAY-190.93.245.4-0095
-  - 未知3
+  - 🏁RELAY-190.93.245.4-0078
+  - 🏁RELAY-190.93.244.4-0085
 rules:
 - MATCH,SELECT

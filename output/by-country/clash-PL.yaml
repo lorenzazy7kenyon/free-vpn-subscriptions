@@ -12,11 +12,11 @@ dns:
 proxies:
 - type: vless
   uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  name: 🇵🇱 波兰 | POL
+  name: '🇵🇱 波兰 | POL #2'
   server: 185.138.90.76
   port: 443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: pl1.efv.me
   client-fingerprint: firefox
@@ -31,28 +31,63 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: safari
-- type: trojan
-  password: 555034c8-6420-45d0-893c-905c02342150
-  name: 🇵🇱PL-51.83.186.142-4751
-  server: 51.83.186.142
-  port: 80
+- type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  name: 🇳🇱 荷兰 | NLD
+  server: 212.2.39.52
+  port: 443
   udp: true
-  sni: pl1.trojanvh.xyz
+  network: tcp
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
+    short-id: 3c32e1d148f1b29c
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: 🇱🇾[www.v2nodes.com] vless-LY-1...
+  server: 199.19.77.70
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: 🇱🇾 LY_33
+  server: 199.19.77.70
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: da1c91t.es2.hopnode.icu
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: DvIWL_JHH5bv-kBzbR9S6J64hzTmYDg78FsxklNqJlQ
+    short-id: 495b02e4ce9bacd3
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #2'
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱PL-51.83.186.142-4751
+  - 🇳🇱 荷兰 | NLD
+  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - 🇱🇾 LY_33
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #2'
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇵🇱PL-51.83.186.142-4751
+  - 🇳🇱 荷兰 | NLD
+  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - 🇱🇾 LY_33
 rules:
 - MATCH,SELECT

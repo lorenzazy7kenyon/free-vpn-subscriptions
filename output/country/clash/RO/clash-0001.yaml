@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
+  name: 🇷🇴[www.v2nodes.com] vless-RO-1...
+  server: 46.28.67.55
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - type: hysteria2
   password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
   name: '@OutlineReleasedKey #1'
@@ -24,11 +35,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇷🇴[www.v2nodes.com] vless-RO-1...
   - '@OutlineReleasedKey #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇷🇴[www.v2nodes.com] vless-RO-1...
   - '@OutlineReleasedKey #1'
 rules:
 - MATCH,SELECT

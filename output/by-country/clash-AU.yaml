@@ -10,6 +10,16 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  name: '🏳[www.v2nodes.com] vless- #6'
+  server: 196.242.10.27
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 - type: hysteria2
   password: b42d90fa667942aebc734d60
   name: 📶75@oneclickvpnkeys
@@ -25,11 +35,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🏳[www.v2nodes.com] vless- #6'
   - 📶75@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🏳[www.v2nodes.com] vless- #6'
   - 📶75@oneclickvpnkeys
 rules:
 - MATCH,SELECT
