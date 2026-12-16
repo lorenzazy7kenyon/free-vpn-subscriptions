@@ -10,27 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
-  name: 🇧🇪BE_1|1.1MB/s
-  server: 109.69.218.197
-  port: 8443
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇧🇪 比利时 | BEL
+  server: 195.86.42.144
+  port: 1270
   udp: true
-  network: grpc
   tls: true
-  servername: fern-quarry.cdn.cachefleet.com
-  client-fingerprint: edge
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇪BE_1|1.1MB/s
+  - 🇧🇪 比利时 | BEL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇧🇪BE_1|1.1MB/s
+  - 🇧🇪 比利时 | BEL
 rules:
 - MATCH,SELECT

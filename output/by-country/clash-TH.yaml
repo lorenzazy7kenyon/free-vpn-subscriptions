@@ -10,25 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: hysteria2
-  password: 6f7a8009ecf6a12e10d03f9d88493c89
-  name: '@V2rayNPVTConfig'
-  server: 167.179.34.13
-  port: 55443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇹🇭 泰国 | THA #1'
+  server: 158.173.247.130
+  port: 19999
   udp: true
-  sni: gorbachev-th.kvnfreetest.uk
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '@V2rayNPVTConfig'
+  - '🇹🇭 泰国 | THA #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '@V2rayNPVTConfig'
+  - '🇹🇭 泰国 | THA #1'
 rules:
 - MATCH,SELECT

@@ -10,30 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 7a42d986-f0b8-46e7-82cf-9516e168a613
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
-  server: 108.158.198.2
-  port: 443
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇧🇷 巴西 | BRA
+  server: 103.14.27.239
+  port: 1270
   udp: true
-  network: ws
   tls: true
-  servername: dkfsoyk9ju2as.cloudfront.net
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: dkfsoyk9ju2as.cloudfront.net
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - 🇧🇷 巴西 | BRA
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  - 🇧🇷 巴西 | BRA
 rules:
 - MATCH,SELECT

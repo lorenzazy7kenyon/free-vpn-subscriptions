@@ -1,28 +1,40 @@
 {
   "outbounds": [
     {
-      "server": "194.5.98.83",
-      "server_port": 8443,
+      "flow": "xtls-rprx-vision",
+      "server": "82.40.51.16",
+      "server_port": 52014,
       "tag": "🇳🇴 挪威 | NOR #1",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "proxytunnel-3uq.pages.dev"
-      },
-      "transport": {
-        "headers": {
-          "Host": "proxytunnel-3uq.pages.dev"
-        },
-        "path": "/fp=chrome",
-        "type": "ws"
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
       "type": "vless",
-      "uuid": "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "82.40.51.15",
+      "server_port": 11371,
+      "tag": "🇳🇴 挪威 | NOR",
+      "tls": {
+        "enabled": true,
+        "insecure": false
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇳🇴 挪威 | NOR #1"
+        "🇳🇴 挪威 | NOR #1",
+        "🇳🇴 挪威 | NOR"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -31,7 +43,8 @@
     {
       "outbounds": [
         "auto",
-        "🇳🇴 挪威 | NOR #1"
+        "🇳🇴 挪威 | NOR #1",
+        "🇳🇴 挪威 | NOR"
       ],
       "tag": "select",
       "type": "selector"

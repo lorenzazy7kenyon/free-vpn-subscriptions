@@ -10,28 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: ee77291e-68c9-4eb8-8da0-53fe8350077d
-  name: '🇧🇬 保加利亚 | BGR #1'
-  server: 185.120.136.187
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇧🇬 保加利亚 | BGR
+  server: 82.22.99.6
+  port: 11371
+  udp: true
   tls: true
-  servername: bunny.net
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇧🇬 保加利亚 | BGR #1'
+  - 🇧🇬 保加利亚 | BGR
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇧🇬 保加利亚 | BGR #1'
+  - 🇧🇬 保加利亚 | BGR
 rules:
 - MATCH,SELECT

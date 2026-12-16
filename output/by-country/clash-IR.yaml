@@ -10,24 +10,47 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: I2a_NSONeVOie_XwIv6nNs5aZrqFpGgM
-  name: 🇳🇱 荷兰 | NLD
-  server: 89.47.201.125
-  port: 6464
+- type: vmess
+  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知27 500.0KB/s
+  server: 45.131.4.255
+  port: 8443
   udp: true
+  tls: true
+  servername: v2ray1.dozapp.xyz
+  ws-opts:
+    path: /lMnsZUN4/
+    headers:
+      Host: v2ray1.dozapp.xyz
+- type: vmess
+  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知70
+  server: 37.202.229.101
+  port: 8880
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: 37.202.229.101
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD
+  - 未知27 500.0KB/s
+  - 未知70
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 | NLD
+  - 未知27 500.0KB/s
+  - 未知70
 rules:
 - MATCH,SELECT

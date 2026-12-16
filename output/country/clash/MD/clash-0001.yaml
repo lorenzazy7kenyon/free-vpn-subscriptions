@@ -10,30 +10,37 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  name: '🇷🇴 罗马尼亚 | ROU #1'
-  server: 5.181.156.158
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇲🇩 摩尔多瓦 | MDA #1'
+  server: 158.173.196.73
+  port: 19999
   udp: true
-  network: ws
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇲🇩 摩尔多瓦 | MDA
+  server: 158.173.196.72
+  port: 1270
+  udp: true
   tls: true
-  servername: proxytunnel-3uq.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: proxytunnel-3uq.pages.dev
+  servername: 158.173.196.72
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇷🇴 罗马尼亚 | ROU #1'
+  - '🇲🇩 摩尔多瓦 | MDA #1'
+  - 🇲🇩 摩尔多瓦 | MDA
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇷🇴 罗马尼亚 | ROU #1'
+  - '🇲🇩 摩尔多瓦 | MDA #1'
+  - 🇲🇩 摩尔多瓦 | MDA
 rules:
 - MATCH,SELECT

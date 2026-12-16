@@ -10,39 +10,53 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: 🇭🇷[www.v2nodes.com] vless-HR-1...
-  server: 45.95.169.31
-  port: 443
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇭🇷 HR_177
+  server: 82.47.142.6
+  port: 11371
   udp: true
-  network: grpc
   tls: true
-  servername: cloud-3ijg.sagereef.org
-  client-fingerprint: firefox
-- type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
-  server: 45.95.169.35
-  port: 443
+  servername: 82.47.142.6
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇭🇷 HR_20 #1'
+  server: 82.47.142.9
+  port: 19999
   udp: true
-  network: grpc
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇭🇷 HR_85
+  server: 82.47.142.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: pages-q2dd.sagereef.org
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇷[www.v2nodes.com] vless-HR-1...
-  - '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
+  - 🇭🇷 HR_177
+  - '🇭🇷 HR_20 #1'
+  - 🇭🇷 HR_85
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇭🇷[www.v2nodes.com] vless-HR-1...
-  - '🇭🇷[www.v2nodes.com] vless-HR-1... #2'
+  - 🇭🇷 HR_177
+  - '🇭🇷 HR_20 #1'
+  - 🇭🇷 HR_85
 rules:
 - MATCH,SELECT

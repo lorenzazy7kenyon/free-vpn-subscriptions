@@ -1,28 +1,31 @@
 {
   "outbounds": [
     {
-      "server": "5.181.156.158",
-      "server_port": 443,
-      "tag": "🇷🇴 罗马尼亚 | ROU #1",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "158.173.196.73",
+      "server_port": 19999,
+      "tag": "🇲🇩 摩尔多瓦 | MDA #1",
+      "type": "ss"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "158.173.196.72",
+      "server_port": 1270,
+      "tag": "🇲🇩 摩尔多瓦 | MDA",
       "tls": {
         "enabled": true,
-        "insecure": false,
-        "server_name": "proxytunnel-3uq.pages.dev"
+        "insecure": false
       },
-      "transport": {
-        "headers": {
-          "Host": "proxytunnel-3uq.pages.dev"
-        },
-        "path": "/fp=chrome",
-        "type": "ws"
-      },
-      "type": "vless",
-      "uuid": "2ff4039e-7c80-4cbf-97ac-2a1da573199a"
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇷🇴 罗马尼亚 | ROU #1"
+        "🇲🇩 摩尔多瓦 | MDA #1",
+        "🇲🇩 摩尔多瓦 | MDA"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -31,7 +34,8 @@
     {
       "outbounds": [
         "auto",
-        "🇷🇴 罗马尼亚 | ROU #1"
+        "🇲🇩 摩尔多瓦 | MDA #1",
+        "🇲🇩 摩尔多瓦 | MDA"
       ],
       "tag": "select",
       "type": "selector"

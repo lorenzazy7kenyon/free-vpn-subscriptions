@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  name: '🇭🇰 香港 | HKG #2'
+  name: '🇭🇰[www.v2nodes.com] vless-HK #1'
   server: 43.159.4.43
   port: 443
   udp: true
@@ -23,6 +23,42 @@ proxies:
     path: /fp=chrome
     headers:
       Host: senflarelink-node-d0tqfk.pages.dev
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇭🇰 香港3|@ripaojiedian
+  server: 151.247.44.6
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇭🇰 香港1|@ripaojiedian
+  server: 151.247.44.8
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇭🇰 香港 | HKG
+  server: 151.247.44.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
@@ -30,59 +66,6 @@ proxies:
   server: 47.242.116.137
   port: 10612
   udp: true
-- type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  name: 🇺🇸 美国 | USA
-  server: 47.75.104.211
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-7353ek.pages.dev
-  client-fingerprint: chrome
-  ws-opts:
-    path: /
-    headers:
-      Host: senflarelink-node-7353ek.pages.dev
-- type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  name: '🇭🇰 香港 | HKG #1'
-  server: 8.217.123.91
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-zg8qg8.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-zg8qg8.pages.dev
-- type: vless
-  uuid: 57551bb5-f879-46aa-842a-f3601269b195
-  name: 香港|@ripaojiedian
-  server: 191.223.39.187
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-- type: vmess
-  uuid: f23bb427c1f94373876c2f43e9f790f3
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: HK6
-  server: 47.243.194.125
-  port: 443
-  udp: true
-  tls: true
-  servername: nycqg19zkwacpm1b.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: nycqg19zkwacpm1b.v.3dns.vip
 - type: vmess
   uuid: b15e481d-17e4-41a8-84c2-23d4f0514d9a
   alterId: 0
@@ -101,31 +84,42 @@ proxies:
   server: 38.207.142.92
   port: 3443
   udp: true
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: '🇭🇰 香港 | HKG #1'
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇭🇰 香港 | HKG #2'
+  - '🇭🇰[www.v2nodes.com] vless-HK #1'
+  - 🇭🇰 香港3|@ripaojiedian
+  - 🇭🇰 香港1|@ripaojiedian
+  - 🇭🇰 香港 | HKG
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  - 🇺🇸 美国 | USA
-  - '🇭🇰 香港 | HKG #1'
-  - 香港|@ripaojiedian
-  - HK6
   - 🇭🇰HK-156.245.232.239-0282
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - '🇭🇰 香港 | HKG #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇭🇰 香港 | HKG #2'
+  - '🇭🇰[www.v2nodes.com] vless-HK #1'
+  - 🇭🇰 香港3|@ripaojiedian
+  - 🇭🇰 香港1|@ripaojiedian
+  - 🇭🇰 香港 | HKG
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  - 🇺🇸 美国 | USA
-  - '🇭🇰 香港 | HKG #1'
-  - 香港|@ripaojiedian
-  - HK6
   - 🇭🇰HK-156.245.232.239-0282
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - '🇭🇰 香港 | HKG #1'
 rules:
 - MATCH,SELECT

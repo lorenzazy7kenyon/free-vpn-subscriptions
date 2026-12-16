@@ -10,22 +10,42 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 2db97b2a-8ce7-484c-99b2-51d96e563937
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   name: 🇱🇻 拉脱维亚 | LVA
-  server: 95.182.80.144
-  port: 8443
+  server: 87.82.206.17
+  port: 1270
   udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇱🇻 拉脱维亚 | LVA #3'
+  server: 87.82.206.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.speedtest.net
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: yIpL6HUCUCvLQFSqgDwVGKW6V-w5DnRqItA8nwd3VCI
-    short-id: 52c46bf7fdd3b5be
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇱🇻 拉脱维亚 | LVA 2
+  server: 87.82.206.15
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: vless
   uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
-  name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+  name: 🇮🇪[www.v2nodes.com] vless-IE-1...
   server: 94.183.234.245
   port: 443
   udp: true
@@ -41,12 +61,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇻 拉脱维亚 | LVA
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - '🇱🇻 拉脱维亚 | LVA #3'
+  - 🇱🇻 拉脱维亚 | LVA 2
+  - 🇮🇪[www.v2nodes.com] vless-IE-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇻 拉脱维亚 | LVA
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
+  - '🇱🇻 拉脱维亚 | LVA #3'
+  - 🇱🇻 拉脱维亚 | LVA 2
+  - 🇮🇪[www.v2nodes.com] vless-IE-1...
 rules:
 - MATCH,SELECT
