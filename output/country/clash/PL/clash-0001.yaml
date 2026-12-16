@@ -11,6 +11,15 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
+  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
+  server: 144.31.171.12
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 144.31.171.12
+- type: vless
   uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
   server: 82.118.22.161
@@ -21,67 +30,19 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: safari
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇵🇱 波兰 | POL
-  server: 178.95.224.6
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇵🇱 波兰 | POL 2
-  server: 178.95.224.8
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 144.31.171.12
-- type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  name: 🇱🇾[www.v2nodes.com] vless-LY-1...
-  server: 199.19.77.70
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: da1c91t.es2.hopnode.icu
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
-  - 🇵🇱 波兰 | POL
-  - 🇵🇱 波兰 | POL 2
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
-  - 🇵🇱 波兰 | POL
-  - 🇵🇱 波兰 | POL 2
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
 rules:
 - MATCH,SELECT

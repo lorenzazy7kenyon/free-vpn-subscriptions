@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇰🇷 韩国 | KOR #3'
-  server: 141.164.34.105
-  port: 19999
-  udp: true
 - type: vless
   uuid: 21096a6d-88df-49c7-8882-d09e73b4da95
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -28,28 +21,6 @@ proxies:
   tls: true
   servername: w.fugui.us
   client-fingerprint: firefox
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇰🇷 韩国 | KOR 2
-  server: 141.164.34.105
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇰🇷 韩国 | KOR #1'
-  server: 141.164.34.105
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: adfstat.yandex.ru
-  client-fingerprint: random
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
@@ -59,25 +30,29 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #2'
+  server: 43.201.49.181
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇰🇷 韩国 | KOR #3'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷 韩国 | KOR 2
-  - '🇰🇷 韩国 | KOR #1'
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - '🇰🇷 韩国 | KOR #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇰🇷 韩国 | KOR #3'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷 韩国 | KOR 2
-  - '🇰🇷 韩国 | KOR #1'
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - '🇰🇷 韩国 | KOR #2'
 rules:
 - MATCH,SELECT

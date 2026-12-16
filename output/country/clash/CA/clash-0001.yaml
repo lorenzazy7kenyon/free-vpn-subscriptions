@@ -10,21 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 🏁RELAY-23.227.38.40-0084
-  server: 23.227.38.40
+- type: vless
+  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
+  name: '🇸🇬[www.v2nodes.com] vless-SG #1'
+  server: 162.159.197.1
   port: 443
   udp: true
+  network: ws
   tls: true
-  servername: lg10.cfcdn1.xyz
+  servername: senflarelink-node-vg9nl7.pages.dev
   ws-opts:
-    path: /A2DJOPFT
+    path: /fp=chrome
     headers:
-      Host: lg10.cfcdn1.xyz
+      Host: senflarelink-node-vg9nl7.pages.dev
 - type: vmess
   uuid: 56a2188b-2ab7-402c-b9b8-34847fdf0958
   alterId: 0
@@ -70,15 +68,16 @@ proxies:
     path: /ws
     headers:
       Host: vmess.lbw666.dpdns.org
-- type: vmess
-  uuid: c5965d47-45d6-45af-b619-3b2a6bf896a2
-  alterId: 0
-  cipher: auto
-  network: httpupgrade
-  name: 未知75
-  server: 188.114.96.19
-  port: 80
+- type: vless
+  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
+  name: 🇷🇸RS_1|1.3MB/s
+  server: 188.114.98.0
+  port: 443
   udp: true
+  network: tcp
+  tls: true
+  servername: res-g4wj.sagereef.org
+  client-fingerprint: unsafe
 - type: vmess
   uuid: ac251237-576f-40c8-a543-554960c958b1
   alterId: 0
@@ -94,40 +93,41 @@ proxies:
     path: /or3
     headers:
       Host: or3.sfacg.uk
-- type: vless
-  uuid: a4e9d95f-1b2a-4495-aea7-23b35b750643
-  name: '🇸🇬[www.v2nodes.com] vless-SG #1'
-  server: 162.159.197.1
+- type: vmess
+  uuid: c5965d47-45d6-45af-b619-3b2a6bf896a2
+  alterId: 0
+  cipher: auto
+  network: httpupgrade
+  name: 未知75
+  server: 188.114.96.19
+  port: 80
+  udp: true
+- type: vmess
+  uuid: 17b2a313-37a0-4945-a8e4-e63375506b4a
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🏁RELAY-23.227.38.40-0084
+  server: 23.227.38.40
   port: 443
   udp: true
-  network: ws
   tls: true
-  servername: senflarelink-node-vg9nl7.pages.dev
+  servername: lg10.cfcdn1.xyz
   ws-opts:
-    path: /fp=chrome
+    path: /A2DJOPFT
     headers:
-      Host: senflarelink-node-vg9nl7.pages.dev
-- type: vless
-  uuid: 13a35482-25e7-4939-831f-4fb3b70c493a
-  name: '🇸🇬[www.v2nodes.com] vless-SG #5'
-  server: 162.159.158.225
-  port: 2083
-  udp: true
-  network: ws
-  ws-opts:
-    path: /season/game/proxyip=ProxyIP.US.CMLiussss.netfp=chromesecurity=tls
-    headers:
-      Host: jghj-4yv.pages.dev
-- type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: 🇷🇸RS_1|1.3MB/s
-  server: 188.114.98.0
-  port: 443
-  udp: true
+      Host: lg10.cfcdn1.xyz
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇨🇦 加拿大 | CAN
+  server: 178.93.212.141
+  port: 11371
+  udp: true
   tls: true
-  servername: res-g4wj.sagereef.org
-  client-fingerprint: unsafe
+  servername: 178.93.212.141
 - type: vmess
   uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
   alterId: 0
@@ -136,6 +136,13 @@ proxies:
   name: 未知59 30.6MB/s
   server: 134.195.196.211
   port: 18000
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  server: 51.222.141.125
+  port: 445
   udp: true
 - type: ss
   cipher: aes-256-gcm
@@ -168,52 +175,45 @@ proxies:
   server: 137.184.174.93
   port: 8080
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
-  server: 51.222.141.125
-  port: 445
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏁RELAY-23.227.38.40-0084
+  - '🇸🇬[www.v2nodes.com] vless-SG #1'
   - 🏁RELAY-23.227.38.39-0113
   - 🏁RELAY-23.227.38.38-0074
   - 未知26
-  - 未知75
-  - 未知62
-  - '🇸🇬[www.v2nodes.com] vless-SG #1'
-  - '🇸🇬[www.v2nodes.com] vless-SG #5'
   - 🇷🇸RS_1|1.3MB/s
+  - 未知62
+  - 未知75
+  - 🏁RELAY-23.227.38.40-0084
+  - 🇨🇦 加拿大 | CAN
   - 未知59 30.6MB/s
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦CA-137.184.174.93-5709
-  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏁RELAY-23.227.38.40-0084
+  - '🇸🇬[www.v2nodes.com] vless-SG #1'
   - 🏁RELAY-23.227.38.39-0113
   - 🏁RELAY-23.227.38.38-0074
   - 未知26
-  - 未知75
-  - 未知62
-  - '🇸🇬[www.v2nodes.com] vless-SG #1'
-  - '🇸🇬[www.v2nodes.com] vless-SG #5'
   - 🇷🇸RS_1|1.3MB/s
+  - 未知62
+  - 未知75
+  - 🏁RELAY-23.227.38.40-0084
+  - 🇨🇦 加拿大 | CAN
   - 未知59 30.6MB/s
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
   - '🇨🇦[www.v2nodes.com] ss-CA-1559... #1'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦CA-137.184.174.93-5709
-  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
 rules:
 - MATCH,SELECT

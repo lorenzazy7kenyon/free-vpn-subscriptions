@@ -10,39 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 96c7d0b7-8b24-4475-92a7-5bdb8f2c1b50
-  name: '🇳🇱 荷兰 | NLD #2'
-  server: 196.240.5.25
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 96c7d0b7.ferrin.uk
-  client-fingerprint: chrome
-- type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 80.66.79.158
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: Xvy11cxX-uOLKEGpc7l-UMGuyNDPqh7xfknjsurMs24
-    short-id: ec25ece1e3a2ca63
-- type: vless
-  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
-  name: 🇷🇺[www.v2nodes.com] vless-RU-1...
-  server: 80.66.79.158
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 90ac46t.msk1.safetunn.shop
-  client-fingerprint: firefox
 - type: vmess
   uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
   alterId: 0
@@ -59,6 +26,26 @@ proxies:
     headers:
       Host: renderer-stream-2-129.mirra.now
 - type: vless
+  uuid: 70dbe40d-1974-49ab-a293-cf6063298321
+  name: 🇷🇺[www.v2nodes.com] vless-RU-1...
+  server: 80.66.79.158
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 90ac46t.msk1.safetunn.shop
+  client-fingerprint: firefox
+- type: vless
+  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
+  name: 🇱🇹[www.v2nodes.com] vless-LT-1...
+  server: 45.15.179.54
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: bdc5a0t.lt4.h1clayd.click
+  client-fingerprint: chrome
+- type: vless
   uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
   name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   server: 45.92.143.22
@@ -69,9 +56,24 @@ proxies:
   servername: 95e489t.pl17.hopnode.icu
   client-fingerprint: firefox
 - type: hysteria2
+  password: 0xJ5rAQVkpnQxcwec26DWh
+  name: ❇️97@oneclickvpnkeys
+  server: 188.225.39.176
+  port: 443
+  udp: true
+  sni: www.godotengine.org
+  skip-cert-verify: true
+- type: hysteria2
   password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
   name: 📤2@oneclickvpnkeys
   server: 189.74.114.201
+  port: 54183
+  udp: true
+  sni: api.willowferry.top
+- type: hysteria2
+  password: 956be5ef-acf8-4597-8277-f503293df5be
+  name: 📤11@oneclickvpnkeys
+  server: 189.74.114.170
   port: 54183
   udp: true
   sni: api.willowferry.top
@@ -92,50 +94,33 @@ proxies:
   udp: true
   sni: srv-17e124.21freedom.net
   skip-cert-verify: true
-- type: hysteria2
-  password: 956be5ef-acf8-4597-8277-f503293df5be
-  name: 📤11@oneclickvpnkeys
-  server: 189.74.114.170
-  port: 54183
-  udp: true
-  sni: api.willowferry.top
-- type: hysteria2
-  password: 0xJ5rAQVkpnQxcwec26DWh
-  name: ❇️97@oneclickvpnkeys
-  server: 188.225.39.176
-  port: 443
-  udp: true
-  sni: www.godotengine.org
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇷🇺[www.v2nodes.com] vless-RU-1...
   - 未知33
+  - 🇷🇺[www.v2nodes.com] vless-RU-1...
+  - 🇱🇹[www.v2nodes.com] vless-LT-1...
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - ❇️97@oneclickvpnkeys
   - 📤2@oneclickvpnkeys
+  - 📤11@oneclickvpnkeys
   - '@B2Hub'
   - 🇷🇺RU_1|3.2MB/s
-  - 📤11@oneclickvpnkeys
-  - ❇️97@oneclickvpnkeys
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇷🇺 俄罗斯 | RUS
-  - 🇷🇺[www.v2nodes.com] vless-RU-1...
   - 未知33
+  - 🇷🇺[www.v2nodes.com] vless-RU-1...
+  - 🇱🇹[www.v2nodes.com] vless-LT-1...
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
+  - ❇️97@oneclickvpnkeys
   - 📤2@oneclickvpnkeys
+  - 📤11@oneclickvpnkeys
   - '@B2Hub'
   - 🇷🇺RU_1|3.2MB/s
-  - 📤11@oneclickvpnkeys
-  - ❇️97@oneclickvpnkeys
 rules:
 - MATCH,SELECT

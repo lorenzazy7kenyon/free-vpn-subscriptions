@@ -10,30 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 2ff4039e-7c80-4cbf-97ac-2a1da573199a
-  name: '🇳🇿 新西兰 | NZL #1'
-  server: 185.71.230.237
-  port: 443
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇳🇿 新西兰 | NZL
+  server: 62.93.164.113
+  port: 1270
   udp: true
-  network: ws
   tls: true
-  servername: proxytunnel-3uq.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: proxytunnel-3uq.pages.dev
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇿 新西兰 | NZL #1'
+  - 🇳🇿 新西兰 | NZL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇿 新西兰 | NZL #1'
+  - 🇳🇿 新西兰 | NZL
 rules:
 - MATCH,SELECT

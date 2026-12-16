@@ -12,13 +12,6 @@ dns:
 proxies:
 - type: ss
   cipher: aes-256-cfb
-  password: M3t2ZEQcMGRWBjRa
-  name: 🇪🇸ES-5.188.181.201-0253
-  server: 5.188.181.201
-  port: 9011
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
   password: GeregetR8cvQHzYr
   name: 🇪🇸ES-5.188.181.201-0246
   server: 5.188.181.201
@@ -26,10 +19,10 @@ proxies:
   udp: true
 - type: ss
   cipher: aes-256-cfb
-  password: ZET59LF6DvCC8KVt
-  name: 🇪🇸ES-5.188.181.201-0256
+  password: M3t2ZEQcMGRWBjRa
+  name: 🇪🇸ES-5.188.181.201-0253
   server: 5.188.181.201
-  port: 9005
+  port: 9011
   udp: true
 - type: ss
   cipher: aes-256-cfb
@@ -37,27 +30,6 @@ proxies:
   name: 🇪🇸ES-5.188.181.201-0260
   server: 5.188.181.201
   port: 9001
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: GA9KzeEgvfxNrgmM
-  name: 🇪🇸ES-5.188.181.201-0262
-  server: 5.188.181.201
-  port: 9019
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: EXN3S3eQpjE7EJu8
-  name: 🇪🇸ES-5.188.181.201-5647
-  server: 5.188.181.201
-  port: 9027
-  udp: true
-- type: ss
-  cipher: aes-256-cfb
-  password: S7KwUu7yBy58S3Ga
-  name: 🇪🇸ES-5.188.181.201-0259
-  server: 5.188.181.201
-  port: 9042
   udp: true
 - type: ss
   cipher: aes-256-cfb
@@ -74,12 +46,51 @@ proxies:
   port: 9014
   udp: true
 - type: ss
+  cipher: aes-256-cfb
+  password: EXN3S3eQpjE7EJu8
+  name: 🇪🇸ES-5.188.181.201-5647
+  server: 5.188.181.201
+  port: 9027
+  udp: true
+- type: ss
+  cipher: aes-256-cfb
+  password: ZET59LF6DvCC8KVt
+  name: 🇪🇸ES-5.188.181.201-0256
+  server: 5.188.181.201
+  port: 9005
+  udp: true
+- type: ss
+  cipher: aes-256-cfb
+  password: S7KwUu7yBy58S3Ga
+  name: 🇪🇸ES-5.188.181.201-0259
+  server: 5.188.181.201
+  port: 9042
+  udp: true
+- type: ss
+  cipher: aes-256-cfb
+  password: GA9KzeEgvfxNrgmM
+  name: 🇪🇸ES-5.188.181.201-0262
+  server: 5.188.181.201
+  port: 9019
+  udp: true
+- type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
   name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
   server: 108.181.121.170
   port: 443
   udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇪🇸 西班牙 | ESP
+  server: 80.174.120.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
   alterId: 0
@@ -95,31 +106,33 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇪🇸ES-5.188.181.201-0253
   - 🇪🇸ES-5.188.181.201-0246
-  - 🇪🇸ES-5.188.181.201-0256
+  - 🇪🇸ES-5.188.181.201-0253
   - 🇪🇸ES-5.188.181.201-0260
-  - 🇪🇸ES-5.188.181.201-0262
-  - 🇪🇸ES-5.188.181.201-5647
-  - 🇪🇸ES-5.188.181.201-0259
   - 🇪🇸ES-5.188.181.201-0261
   - 🇪🇸ES-5.188.181.201-5649
+  - 🇪🇸ES-5.188.181.201-5647
+  - 🇪🇸ES-5.188.181.201-0256
+  - 🇪🇸ES-5.188.181.201-0259
+  - 🇪🇸ES-5.188.181.201-0262
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 🇪🇸 西班牙 | ESP
   - 未知80
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇪🇸ES-5.188.181.201-0253
   - 🇪🇸ES-5.188.181.201-0246
-  - 🇪🇸ES-5.188.181.201-0256
+  - 🇪🇸ES-5.188.181.201-0253
   - 🇪🇸ES-5.188.181.201-0260
-  - 🇪🇸ES-5.188.181.201-0262
-  - 🇪🇸ES-5.188.181.201-5647
-  - 🇪🇸ES-5.188.181.201-0259
   - 🇪🇸ES-5.188.181.201-0261
   - 🇪🇸ES-5.188.181.201-5649
+  - 🇪🇸ES-5.188.181.201-5647
+  - 🇪🇸ES-5.188.181.201-0256
+  - 🇪🇸ES-5.188.181.201-0259
+  - 🇪🇸ES-5.188.181.201-0262
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 🇪🇸 西班牙 | ESP
   - 未知80
 rules:
 - MATCH,SELECT

@@ -1,22 +1,26 @@
 {
   "outbounds": [
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "82.47.179.24",
-      "server_port": 11371,
-      "tag": "🇬🇷 希腊 | GRC",
+      "flow": "xtls-rprx-vision",
+      "server": "82.47.179.25",
+      "server_port": 52014,
+      "tag": "🇬🇷 希腊 | GRC #1",
       "tls": {
         "enabled": true,
-        "insecure": false
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇬🇷 希腊 | GRC"
+        "🇬🇷 希腊 | GRC #1"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -25,7 +29,7 @@
     {
       "outbounds": [
         "auto",
-        "🇬🇷 希腊 | GRC"
+        "🇬🇷 希腊 | GRC #1"
       ],
       "tag": "select",
       "type": "selector"

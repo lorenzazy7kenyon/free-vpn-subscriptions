@@ -10,28 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇱🇺 卢森堡 | LUX #1'
-  server: 158.173.198.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇱🇺 卢森堡 | LUX
+  server: 158.173.198.6
+  port: 11371
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇱🇺 卢森堡 | LUX #1'
+  - 🇱🇺 卢森堡 | LUX
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇱🇺 卢森堡 | LUX #1'
+  - 🇱🇺 卢森堡 | LUX
 rules:
 - MATCH,SELECT

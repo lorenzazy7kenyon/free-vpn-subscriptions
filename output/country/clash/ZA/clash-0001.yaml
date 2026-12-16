@@ -24,6 +24,17 @@ proxies:
   server: 102.133.165.160
   port: 16233
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇿🇦 南非 | ZAF #1'
+  server: 129.232.175.90
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: adfstat.yandex.ru
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -32,11 +43,13 @@ proxy-groups:
   proxies:
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇿🇦[www.v2nodes.com] ss-ZA-1333...
+  - '🇿🇦 南非 | ZAF #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇿🇦[www.v2nodes.com] ss-ZA-1333...
+  - '🇿🇦 南非 | ZAF #1'
 rules:
 - MATCH,SELECT

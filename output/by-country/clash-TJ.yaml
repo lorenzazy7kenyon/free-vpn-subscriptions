@@ -10,25 +10,14 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 'TJ_97 #1'
-  server: 186.241.190.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: TJ_155
-  server: 186.241.190.8
-  port: 1270
+  name: TJ_144
+  server: 186.241.190.6
+  port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -38,13 +27,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 'TJ_97 #1'
-  - TJ_155
+  - TJ_144
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 'TJ_97 #1'
-  - TJ_155
+  - TJ_144
 rules:
 - MATCH,SELECT
