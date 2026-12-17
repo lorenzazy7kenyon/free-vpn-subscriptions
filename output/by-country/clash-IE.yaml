@@ -11,18 +11,18 @@ dns:
   - 8.8.8.8
 proxies:
 - type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
-  server: 54.194.98.102
-  port: 443
-  udp: true
-- type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇮🇪IE-151.245.149.18-0168
   server: 151.245.149.18
   port: 19999
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
+  server: 54.194.98.102
+  port: 443
   udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -41,15 +41,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - 🇮🇪IE-151.245.149.18-0168
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇮🇪 爱尔兰 | IRL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - 🇮🇪IE-151.245.149.18-0168
+  - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇮🇪 爱尔兰 | IRL #1'
 rules:
 - MATCH,SELECT
