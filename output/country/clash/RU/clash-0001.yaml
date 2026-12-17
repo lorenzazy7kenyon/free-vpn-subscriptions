@@ -40,33 +40,14 @@ proxies:
     path: /api/v1/gpu-stream/socket
     headers:
       Host: renderer-stream-2-62.mirra.now
-- type: vless
-  uuid: e3a5bf36-5607-4fc7-bd56-a11d335e204b
-  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  server: 45.92.143.22
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 95e489t.pl17.hopnode.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  name: 🇱🇹[www.v2nodes.com] vless-LT-1...
-  server: 45.15.179.54
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
 - type: hysteria2
-  password: ce72a1ed-d74d-4e2c-9114-9633760a18a8
-  name: 📤2@oneclickvpnkeys
-  server: 189.74.114.201
-  port: 54183
+  password: 41edb44c8e
+  name: 🇷🇺RU_1|3.2MB/s
+  server: 103.88.243.142
+  port: 11592
   udp: true
-  sni: api.willowferry.top
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 - type: hysteria2
   password: 1028c3c4285a.ba256f2ad3bf32bb
   name: '@B2Hub'
@@ -76,21 +57,6 @@ proxies:
   sni: hy2.milyvpn.com
   obfs: salamander
   obfs-password: 03746726cde807abcdd8a9ec7865afab
-- type: hysteria2
-  password: 956be5ef-acf8-4597-8277-f503293df5be
-  name: 📤11@oneclickvpnkeys
-  server: 189.74.114.170
-  port: 54183
-  udp: true
-  sni: api.willowferry.top
-- type: hysteria2
-  password: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -99,23 +65,15 @@ proxy-groups:
   proxies:
   - 未知7
   - 未知91
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
-  - 📤2@oneclickvpnkeys
-  - '@B2Hub'
-  - 📤11@oneclickvpnkeys
   - 🇷🇺RU_1|3.2MB/s
+  - '@B2Hub'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知7
   - 未知91
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
-  - 🇱🇹[www.v2nodes.com] vless-LT-1...
-  - 📤2@oneclickvpnkeys
-  - '@B2Hub'
-  - 📤11@oneclickvpnkeys
   - 🇷🇺RU_1|3.2MB/s
+  - '@B2Hub'
 rules:
 - MATCH,SELECT

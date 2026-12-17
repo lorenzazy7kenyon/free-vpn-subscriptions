@@ -10,28 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇱🇹 立陶宛 | LTU #1'
-  server: 87.86.208.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇱🇹 立陶宛 | LTU
+  server: 87.86.208.8
+  port: 1270
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: 87.86.208.8
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇱🇹 立陶宛 | LTU #1'
+  - 🇱🇹 立陶宛 | LTU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇱🇹 立陶宛 | LTU #1'
+  - 🇱🇹 立陶宛 | LTU
 rules:
 - MATCH,SELECT

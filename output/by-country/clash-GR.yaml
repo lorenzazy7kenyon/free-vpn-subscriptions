@@ -12,8 +12,8 @@ dns:
 proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇬🇷 希腊 | GRC #1'
-  server: 82.47.179.25
+  name: 🇬🇷 希腊 | GRC
+  server: 82.47.179.16
   port: 52014
   udp: true
   flow: xtls-rprx-vision
@@ -21,17 +21,20 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇬🇷 希腊 | GRC #1'
+  - 🇬🇷 希腊 | GRC
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇬🇷 希腊 | GRC #1'
+  - 🇬🇷 希腊 | GRC
 rules:
 - MATCH,SELECT

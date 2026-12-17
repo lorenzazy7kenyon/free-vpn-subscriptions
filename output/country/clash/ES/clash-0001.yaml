@@ -10,20 +10,48 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇪🇸 西班牙 | ESP
+  server: 93.177.115.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸 西班牙 | ESP #2'
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1625...
   server: 93.177.115.81
   port: 19999
   udp: true
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 93.177.115.9
-  port: 19999
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  name: '🏳[www.v2nodes.com] ss- #3'
+  server: 108.181.121.170
+  port: 443
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇪🇸 西班牙 | ESP
+  server: 93.177.115.43
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: vmess
   uuid: 04621bae-ab36-11ec-b909-0242ac120002
   alterId: 0
@@ -33,56 +61,47 @@ proxies:
   server: 85.90.217.42
   port: 22324
   udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇪🇸 西班牙 | ESP
-  server: 151.247.78.24
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇪🇸 西班牙 | ESP
-  server: 151.247.78.24
-  port: 11371
-  udp: true
-  tls: true
-  servername: 151.247.78.24
 - type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  server: 108.181.121.170
-  port: 443
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  server: 93.177.115.9
+  port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇪🇸 西班牙 | ESP #1'
+  server: 151.247.78.52
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇸 西班牙 | ESP #2'
-  - '🏳[www.v2nodes.com] ss- #2'
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 🇪🇸 西班牙 | ESP
   - 未知34
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  - '🇪🇸 西班牙 | ESP #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇸 西班牙 | ESP #2'
-  - '🏳[www.v2nodes.com] ss- #2'
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - '🏳[www.v2nodes.com] ss- #3'
+  - 🇪🇸 西班牙 | ESP
   - 未知34
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
+  - '🇪🇸 西班牙 | ESP #1'
 rules:
 - MATCH,SELECT
