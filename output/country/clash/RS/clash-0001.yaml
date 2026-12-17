@@ -10,27 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 6bdb99f8-ff57-48de-bc83-f81339e95337
-  name: 🇷🇸[www.v2nodes.com] vless-RS-1...
-  server: 150.40.126.36
-  port: 443
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知25
+  server: 87.86.210.15
+  port: 11371
   udp: true
-  network: grpc
   tls: true
-  servername: static-7wpa.sagereef.org
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇸[www.v2nodes.com] vless-RS-1...
+  - 未知25
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇷🇸[www.v2nodes.com] vless-RS-1...
+  - 未知25
 rules:
 - MATCH,SELECT

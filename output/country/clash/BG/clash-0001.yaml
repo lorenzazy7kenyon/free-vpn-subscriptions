@@ -10,28 +10,24 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇧🇬 保加利亚 | BGR
-  server: 82.22.99.6
-  port: 11371
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇧🇬 保加利亚 | BGR #1'
+  server: 82.22.99.9
+  port: 19999
   udp: true
-  tls: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
 rules:
 - MATCH,SELECT

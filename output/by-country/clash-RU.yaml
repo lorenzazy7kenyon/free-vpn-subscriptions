@@ -10,44 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知7
-  server: 2.27.54.132
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知91
-  server: 194.226.142.120
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: hysteria2
-  password: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
 - type: hysteria2
   password: 1028c3c4285a.ba256f2ad3bf32bb
   name: '@B2Hub'
@@ -57,23 +19,27 @@ proxies:
   sni: hy2.milyvpn.com
   obfs: salamander
   obfs-password: 03746726cde807abcdd8a9ec7865afab
+- type: hysteria2
+  password: 41edb44c8e
+  name: 🇷🇺RU_1|3.2MB/s
+  server: 103.88.243.142
+  port: 11592
+  udp: true
+  sni: srv-17e124.21freedom.net
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知7
-  - 未知91
-  - 🇷🇺RU_1|3.2MB/s
   - '@B2Hub'
+  - 🇷🇺RU_1|3.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知7
-  - 未知91
-  - 🇷🇺RU_1|3.2MB/s
   - '@B2Hub'
+  - 🇷🇺RU_1|3.2MB/s
 rules:
 - MATCH,SELECT
