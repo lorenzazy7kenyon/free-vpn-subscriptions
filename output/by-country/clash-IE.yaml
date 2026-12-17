@@ -21,13 +21,17 @@ proxies:
   udp: true
   tls: true
   servername: 185.204.92.17
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇮🇪IE-151.245.149.18-0556
-  server: 151.245.149.18
-  port: 19999
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇺🇸 美国 | USA 19
+  server: 185.204.92.17
+  port: 1270
   udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -39,6 +43,13 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇪IE-151.245.149.18-0168
+  server: 151.245.149.18
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -46,14 +57,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇺🇸 美国 | USA
-  - 🇮🇪IE-151.245.149.18-0556
+  - 🇺🇸 美国 | USA 19
   - 🇮🇪 爱尔兰 | IRL
+  - 🇮🇪IE-151.245.149.18-0168
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇺🇸 美国 | USA
-  - 🇮🇪IE-151.245.149.18-0556
+  - 🇺🇸 美国 | USA 19
   - 🇮🇪 爱尔兰 | IRL
+  - 🇮🇪IE-151.245.149.18-0168
 rules:
 - MATCH,SELECT
