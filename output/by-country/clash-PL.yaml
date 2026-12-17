@@ -19,17 +19,21 @@ proxies:
   network: tcp
   tls: true
   servername: 144.31.171.12
-- type: vless
-  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
-  name: '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
-  server: 82.118.22.161
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知124
+  server: 145.63.134.175
   port: 443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: safari
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -37,12 +41,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
+  - 未知124
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - '🇵🇱[www.v2nodes.com] vless-PL-1... #2'
+  - 未知124
 rules:
 - MATCH,SELECT

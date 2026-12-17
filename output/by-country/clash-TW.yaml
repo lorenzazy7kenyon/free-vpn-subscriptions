@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇹🇼[www.v2nodes.com] ss-TW-1625...
-  server: 136.176.200.9
-  port: 19999
-  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,17 +21,13 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇹🇼 🇨🇳 台湾 | TWN
-  server: 136.176.200.15
-  port: 11371
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇹🇼TW-136.176.200.9-0524
+  server: 136.176.200.9
+  port: 19999
   udp: true
-  tls: true
-  servername: 136.176.200.15
 - type: vless
   uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
   name: 🇹🇼[www.v2nodes.com] vless-TW-3...
@@ -58,17 +47,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼[www.v2nodes.com] ss-TW-1625...
   - 🇹🇼 台湾4|@ripaojiedian
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼TW-136.176.200.9-0524
   - 🇹🇼[www.v2nodes.com] vless-TW-3...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇹🇼[www.v2nodes.com] ss-TW-1625...
   - 🇹🇼 台湾4|@ripaojiedian
-  - 🇹🇼 🇨🇳 台湾 | TWN
+  - 🇹🇼TW-136.176.200.9-0524
   - 🇹🇼[www.v2nodes.com] vless-TW-3...
 rules:
 - MATCH,SELECT

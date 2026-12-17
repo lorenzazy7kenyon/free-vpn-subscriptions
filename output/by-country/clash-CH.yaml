@@ -10,17 +10,34 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇭 瑞士 | CHE
-  server: 178.94.213.8
-  port: 1270
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  server: 79.127.184.104
+  port: 19999
   udp: true
-  tls: true
-  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭CH-178.94.213.9-0456
+  server: 178.94.213.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇭 瑞士 | CHE #3'
+  server: 23.166.88.147
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇭 瑞士 | CHE #4'
+  server: 23.166.88.63
+  port: 19999
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -32,35 +49,28 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇭[www.v2nodes.com] ss-CH-1625...
-  server: 178.94.213.9
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇨🇭 瑞士 | CHE
-  server: 178.83.209.106
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
   server: 79.127.184.75
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇭[www.v2nodes.com] ss-CH-1615...
-  server: 79.127.184.104
+  name: '🇨🇭 瑞士 | CHE #1'
+  server: 186.190.215.207
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇭 瑞士 | CHE
+  server: 79.127.184.118
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇭 瑞士 | CHE #5'
+  server: 23.166.88.65
   port: 19999
   udp: true
 proxy-groups:
@@ -69,21 +79,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇨🇭 瑞士 | CHE
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  - 🇨🇭CH-178.94.213.9-0456
+  - '🇨🇭 瑞士 | CHE #3'
+  - '🇨🇭 瑞士 | CHE #4'
   - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  - '🇨🇭 瑞士 | CHE #1'
   - 🇨🇭 瑞士 | CHE
-  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
-  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  - '🇨🇭 瑞士 | CHE #5'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇨🇭 瑞士 | CHE
+  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  - 🇨🇭CH-178.94.213.9-0456
+  - '🇨🇭 瑞士 | CHE #3'
+  - '🇨🇭 瑞士 | CHE #4'
   - 🇨🇭[www.v2nodes.com] ss-CH-1616...
   - 🇨🇭[www.v2nodes.com] ss-CH-1625...
+  - '🇨🇭 瑞士 | CHE #1'
   - 🇨🇭 瑞士 | CHE
-  - '🇨🇭[www.v2nodes.com] ss-CH-1625... #1'
-  - 🇨🇭[www.v2nodes.com] ss-CH-1615...
+  - '🇨🇭 瑞士 | CHE #5'
 rules:
 - MATCH,SELECT

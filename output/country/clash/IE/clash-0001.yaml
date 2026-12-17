@@ -10,10 +10,21 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇺🇸 美国 | USA
+  server: 185.204.92.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: 185.204.92.17
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇮🇪 爱尔兰 | IRL #2'
+  name: 🇮🇪IE-151.245.149.18-0556
   server: 151.245.149.18
   port: 19999
   udp: true
@@ -23,8 +34,8 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇮🇪 爱尔兰 | IRL
-  server: 151.245.149.15
-  port: 11371
+  server: 149.34.243.244
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -34,13 +45,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇪 爱尔兰 | IRL #2'
+  - 🇺🇸 美国 | USA
+  - 🇮🇪IE-151.245.149.18-0556
   - 🇮🇪 爱尔兰 | IRL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇪 爱尔兰 | IRL #2'
+  - 🇺🇸 美国 | USA
+  - 🇮🇪IE-151.245.149.18-0556
   - 🇮🇪 爱尔兰 | IRL
 rules:
 - MATCH,SELECT
