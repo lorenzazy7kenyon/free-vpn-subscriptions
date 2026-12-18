@@ -13,22 +13,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
-  server: 149.88.107.74
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
   server: 149.88.106.74
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬SG-149.88.106.73-0242
-  server: 149.88.106.73
   port: 19999
   udp: true
 - type: vless
@@ -41,17 +27,35 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 新加坡|@ripaojiedian
+  server: 178.83.114.88
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇬SG-158.173.142.9-1416
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
   server: 149.88.107.47
   port: 19999
   udp: true
-- type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  name: '@OutlineReleasedKey #7'
-  server: 66.90.116.144
-  port: 443
-  udp: true
-  sni: app.streamru30.net
 - type: hysteria2
   password: lcukeQcjj91y5esgo4RzHjczY4Dv4UJy
   name: 🇸🇬 16@exclavevpn
@@ -62,29 +66,38 @@ proxies:
   skip-cert-verify: true
   obfs: salamander
   obfs-password: DjFbPdJgVUbY3WtH3TgAn6T5Mkxqw6OY
+- type: hysteria2
+  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
+  name: '@OutlineReleasedKey #6'
+  server: 66.90.116.144
+  port: 443
+  udp: true
+  sni: app.streamru30.net
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬SG-149.88.106.73-0242
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 新加坡|@ripaojiedian
+  - 🇸🇬SG-158.173.142.9-1416
   - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '@OutlineReleasedKey #7'
   - 🇸🇬 16@exclavevpn
+  - '@OutlineReleasedKey #6'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬SG-149.88.106.73-0242
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 新加坡|@ripaojiedian
+  - 🇸🇬SG-158.173.142.9-1416
   - '🇸🇬[www.v2nodes.com] ss-SG-1615... #2'
-  - '@OutlineReleasedKey #7'
   - 🇸🇬 16@exclavevpn
+  - '@OutlineReleasedKey #6'
 rules:
 - MATCH,SELECT

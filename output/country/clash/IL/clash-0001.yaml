@@ -38,10 +38,21 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇮🇱[www.v2nodes.com] ss-IL-1625...
+  name: '🏳[www.v2nodes.com] ss- #2'
   server: 79.176.255.9
   port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇮🇱 以色列 | ISR #1'
+  server: 79.176.255.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -50,13 +61,15 @@ proxy-groups:
   proxies:
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇮🇱 以色列 | ISR
-  - 🇮🇱[www.v2nodes.com] ss-IL-1625...
+  - '🏳[www.v2nodes.com] ss- #2'
+  - '🇮🇱 以色列 | ISR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇮🇱 以色列 | ISR
-  - 🇮🇱[www.v2nodes.com] ss-IL-1625...
+  - '🏳[www.v2nodes.com] ss- #2'
+  - '🇮🇱 以色列 | ISR #1'
 rules:
 - MATCH,SELECT
