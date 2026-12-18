@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
-  name: 🇦🇪[www.v2nodes.com] vless-AE-1...
+  name: 🏳[www.v2nodes.com] vless-
   server: 95.174.68.188
   port: 14430
   udp: true
@@ -21,27 +21,17 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- type: hysteria2
-  password: 900c8c92-1979-4c7c-8f2f-63e87d53d8fe
-  name: '@OutlineReleasedKey'
-  server: 128.254.186.163
-  port: 13337
-  udp: true
-  sni: mother-earth.fyi
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - '@OutlineReleasedKey'
+  - 🏳[www.v2nodes.com] vless-
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
-  - '@OutlineReleasedKey'
+  - 🏳[www.v2nodes.com] vless-
 rules:
 - MATCH,SELECT

@@ -11,8 +11,21 @@ dns:
   - 8.8.8.8
 proxies:
 - type: trojan
+  password: 42611d09-569f-4d3b-ab8b-6114e41e2aa1
+  name: 🇺🇸 美国 | USA 3
+  server: us01.node.qixi.best
+  port: 443
+  udp: true
+  sni: us01.node.qixi.best
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /download
+    headers:
+      Host: us01.node.qixi.best
+- type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   server: www.wto.org
   port: 8443
   udp: true
@@ -38,6 +51,13 @@ proxies:
   udp: true
   sni: logical-kodiak.otter826.click
 - type: trojan
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  name: 🇪🇪EE_1|2.2MB/s
+  server: 31.77.138.59
+  port: 443
+  udp: true
+  sni: fl.global-cdn.org
+- type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 台湾1|@ripaojiedian
   server: zhilegelian444.bpca2026.top
@@ -46,8 +66,16 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
 - type: trojan
+  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
+  name: 🇭🇰[www.v2nodes.com] trojan-HK-...
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   server: 159.69.25.32
   port: 2053
   udp: true
@@ -58,21 +86,6 @@ proxies:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-- type: trojan
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  name: 🇪🇪EE_1|2.2MB/s
-  server: 31.77.138.59
-  port: 443
-  udp: true
-  sni: fl.global-cdn.org
-- type: trojan
-  password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
-  name: 🇭🇰[www.v2nodes.com] trojan-HK-...
-  server: f01.fzvip1.com
-  port: 27120
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - type: trojan
   password: 90872b72-de10-4bd8-8a24-d7e69ed4c073
   name: 🇰🇷[www.v2nodes.com] trojan-KR-...
@@ -94,26 +107,28 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - 🇺🇸 美国 | USA 3
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
   - 🇯🇵JP-94.177.131.173-0253
-  - 台湾1|@ripaojiedian
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇪🇪EE_1|2.2MB/s
+  - 台湾1|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - 🇺🇸 美国 | USA 3
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
   - 🇩🇪[www.v2nodes.com] trojan-DE-...
   - 🇯🇵JP-94.177.131.173-0253
-  - 台湾1|@ripaojiedian
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇪🇪EE_1|2.2MB/s
+  - 台湾1|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] trojan-HK-...
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇰🇷[www.v2nodes.com] trojan-KR-...
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 rules:

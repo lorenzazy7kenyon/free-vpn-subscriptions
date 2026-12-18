@@ -16,8 +16,19 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇳🇿 新西兰 | NZL
-  server: 62.93.164.113
-  port: 1270
+  server: 151.241.36.15
+  port: 11371
+  udp: true
+  tls: true
+  servername: 151.241.36.15
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇳🇿 新西兰 | NZL
+  server: 151.241.36.15
+  port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇳🇿 新西兰 | NZL
+  - 🇳🇿 新西兰 | NZL
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇳🇿 新西兰 | NZL
   - 🇳🇿 新西兰 | NZL
 rules:
 - MATCH,SELECT

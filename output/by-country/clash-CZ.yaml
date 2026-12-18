@@ -10,6 +10,21 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知112
+  server: 195.85.23.225
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,17 +32,45 @@ proxies:
   server: 152.233.16.130
   port: 19999
   udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇨🇿 捷克 | CZE
+  server: 91.146.124.8
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇨🇿 捷克 | CZE
+  server: 91.146.124.8
+  port: 1270
+  udp: true
+  tls: true
+  servername: 91.146.124.8
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知112
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
+  - 🇨🇿 捷克 | CZE
+  - 🇨🇿 捷克 | CZE
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知112
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
+  - 🇨🇿 捷克 | CZE
+  - 🇨🇿 捷克 | CZE
 rules:
 - MATCH,SELECT

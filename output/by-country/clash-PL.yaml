@@ -17,6 +17,45 @@ proxies:
   server: 178.95.224.9
   port: 19999
   udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇵🇱 波兰 | POL
+  server: 178.95.224.15
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇵🇱 波兰 | POL
+  server: 178.95.224.15
+  port: 11371
+  udp: true
+  tls: true
+  servername: 178.95.224.15
+- type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  server: 212.2.39.52
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
+- type: hysteria2
+  password: 04920673-035c-410d-94e4-5b1469d3fb6f
+  name: '@OutlineReleasedKey'
+  server: 91.211.27.231
+  port: 42848
+  udp: true
+  sni: 91.211.27.231
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +63,18 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱 波兰 | POL
+  - 🇵🇱 波兰 | POL
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT
