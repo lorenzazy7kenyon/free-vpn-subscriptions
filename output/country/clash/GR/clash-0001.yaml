@@ -11,30 +11,27 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇬🇷 希腊 | GRC
-  server: 82.47.179.16
-  port: 52014
+  uuid: 8f704ed6-9a1a-4d04-94dd-1bff501716de
+  name: 🇬🇷[www.v2nodes.com] vless-GR-1...
+  server: 85.90.197.220
+  port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇬🇷 希腊 | GRC
+  - 🇬🇷[www.v2nodes.com] vless-GR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇬🇷 希腊 | GRC
+  - 🇬🇷[www.v2nodes.com] vless-GR-1...
 rules:
 - MATCH,SELECT
