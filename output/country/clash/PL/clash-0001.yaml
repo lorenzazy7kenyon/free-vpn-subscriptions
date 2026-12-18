@@ -17,15 +17,6 @@ proxies:
   server: 178.95.224.9
   port: 19999
   udp: true
-- type: vless
-  uuid: 9c26c094-b48e-4be7-9c91-f960daace09a
-  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
-  server: 144.31.171.12
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 144.31.171.12
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -33,12 +24,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
-  - 🇵🇱[www.v2nodes.com] vless-PL-1...
 rules:
 - MATCH,SELECT

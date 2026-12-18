@@ -10,28 +10,31 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知25
-  server: 87.86.210.15
-  port: 11371
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇷🇸 塞尔维亚 | SRB
+  server: 87.86.210.7
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知25
+  - 🇷🇸 塞尔维亚 | SRB
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知25
+  - 🇷🇸 塞尔维亚 | SRB
 rules:
 - MATCH,SELECT

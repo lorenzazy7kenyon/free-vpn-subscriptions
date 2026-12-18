@@ -17,6 +17,20 @@ proxies:
   server: 158.173.196.73
   port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇲🇩 摩尔多瓦 | MDA
+  server: 158.173.196.80
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +38,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  - 🇲🇩 摩尔多瓦 | MDA
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇲🇩[www.v2nodes.com] ss-MD-1625...
+  - 🇲🇩 摩尔多瓦 | MDA
 rules:
 - MATCH,SELECT

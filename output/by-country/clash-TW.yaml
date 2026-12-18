@@ -28,19 +28,6 @@ proxies:
   server: 136.176.200.9
   port: 19999
   udp: true
-- type: vless
-  uuid: 43da38b6-16fa-47ee-a872-c225f6d7121c
-  name: 🇹🇼[www.v2nodes.com] vless-TW-3...
-  server: 140.115.53.51
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: senflarelink-node-p46avr.pages.dev
-  ws-opts:
-    path: /fp=chrome
-    headers:
-      Host: senflarelink-node-p46avr.pages.dev
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,13 +36,11 @@ proxy-groups:
   proxies:
   - 🇹🇼 台湾4|@ripaojiedian
   - 🇹🇼TW-136.176.200.9-0131
-  - 🇹🇼[www.v2nodes.com] vless-TW-3...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇹🇼 台湾4|@ripaojiedian
   - 🇹🇼TW-136.176.200.9-0131
-  - 🇹🇼[www.v2nodes.com] vless-TW-3...
 rules:
 - MATCH,SELECT

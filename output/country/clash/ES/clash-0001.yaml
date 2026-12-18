@@ -10,34 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇪🇸 西班牙 | ESP
-  server: 93.177.115.43
-  port: 52014
+  server: 93.177.115.18
+  port: 19999
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇪🇸 西班牙 | ESP
-  server: 93.177.115.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -58,22 +37,40 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇪🇸 西班牙 | ESP
+  server: 93.177.115.78
+  port: 11371
+  udp: true
+  tls: true
+  servername: 93.177.115.78
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸 西班牙 | ESP
+  server: 93.177.115.45
+  port: 19999
+  udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇪🇸 西班牙 | ESP
   server: 151.247.78.15
   port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇪🇸 西班牙 | ESP #1'
-  server: 151.247.78.52
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇪🇸 西班牙 | ESP
+  server: 151.247.78.24
+  port: 11371
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: 151.247.78.24
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: qItG8SueYQcP
@@ -88,22 +85,24 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇪🇸 西班牙 | ESP
-  - 🇪🇸 西班牙 | ESP
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   - 🇪🇸 西班牙 | ESP
-  - '🇪🇸 西班牙 | ESP #1'
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸 西班牙 | ESP
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇪🇸 西班牙 | ESP
-  - 🇪🇸 西班牙 | ESP
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   - 🇪🇸 西班牙 | ESP
-  - '🇪🇸 西班牙 | ESP #1'
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸 西班牙 | ESP
+  - 🇪🇸 西班牙 | ESP
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 rules:
 - MATCH,SELECT

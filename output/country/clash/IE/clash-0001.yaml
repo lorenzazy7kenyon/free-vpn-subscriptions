@@ -11,13 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇮🇪IE-151.245.149.18-0168
-  server: 151.245.149.18
-  port: 19999
-  udp: true
-- type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: 0F8GhH/jD27Oi+faV0xw4cNcv7VVSaXr5ZWdUxEePhE=
   name: 🇩🇪[www.v2nodes.com] ss-DE-1624...
@@ -35,21 +28,28 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇪IE-151.245.149.18-0168
+  server: 151.245.149.18
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇪IE-151.245.149.18-0168
   - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇮🇪 爱尔兰 | IRL #1'
+  - 🇮🇪IE-151.245.149.18-0168
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇮🇪IE-151.245.149.18-0168
   - 🇩🇪[www.v2nodes.com] ss-DE-1624...
   - '🇮🇪 爱尔兰 | IRL #1'
+  - 🇮🇪IE-151.245.149.18-0168
 rules:
 - MATCH,SELECT
