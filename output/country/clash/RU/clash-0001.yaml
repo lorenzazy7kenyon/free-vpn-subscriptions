@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
+  name: '🇳🇱 荷兰 | NLD #1'
+  server: 94.141.162.76
+  port: 4443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: api-maps.yandex.ru
+  client-fingerprint: qq
 - type: hysteria2
   password: 41edb44c8e
   name: 🇷🇺RU_1|3.2MB/s
@@ -24,11 +35,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇳🇱 荷兰 | NLD #1'
   - 🇷🇺RU_1|3.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇳🇱 荷兰 | NLD #1'
   - 🇷🇺RU_1|3.2MB/s
 rules:
 - MATCH,SELECT

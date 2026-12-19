@@ -13,21 +13,34 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇲🇽 墨西哥 | MEX #1'
+  name: 🇲🇽[www.v2nodes.com] ss-MX-1626...
   server: 151.242.20.36
   port: 19999
   udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇲🇽 墨西哥 | MEX
+  server: 151.242.20.15
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇲🇽 墨西哥 | MEX #1'
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇲🇽 墨西哥 | MEX
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇲🇽 墨西哥 | MEX #1'
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇲🇽 墨西哥 | MEX
 rules:
 - MATCH,SELECT

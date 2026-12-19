@@ -36,31 +36,23 @@ proxies:
   tls: true
   servername: samtalsrum.mooo.com
   client-fingerprint: firefox
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: '🏳[www.v2nodes.com] vless- #3'
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇪 瑞典 | SWE #1'
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
   server: 151.247.88.27
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.69
-  port: 11371
-  udp: true
-  tls: true
-  servername: 151.247.88.69
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -74,7 +66,7 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.69
+  server: 151.247.88.60
   port: 11371
   udp: true
   tls: true
@@ -85,21 +77,54 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇸🇪 瑞典 | SWE 2
-  server: 151.247.88.33
-  port: 11371
+  server: 151.247.88.62
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇪 瑞典 | SWE 3
+  server: 151.247.88.53
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
 - type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  server: 138.124.86.230
-  port: 48115
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.70
+  port: 52014
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.26
+  port: 1270
+  udp: true
+  tls: true
+  servername: 151.247.88.26
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  server: 45.159.13.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
@@ -128,13 +153,15 @@ proxy-groups:
   proxies:
   - 未知71
   - 🇸🇪SE_1|1.3MB/s
-  - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪 瑞典 | SWE
+  - '🏳[www.v2nodes.com] vless- #3'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪 瑞典 | SWE
   - 🇸🇪 瑞典 | SWE 2
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  - 🇸🇪 瑞典 | SWE 3
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 - name: SELECT
@@ -143,13 +170,15 @@ proxy-groups:
   - AUTO
   - 未知71
   - 🇸🇪SE_1|1.3MB/s
-  - '🇸🇪 瑞典 | SWE #1'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪 瑞典 | SWE
+  - '🏳[www.v2nodes.com] vless- #3'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪 瑞典 | SWE
   - 🇸🇪 瑞典 | SWE 2
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
+  - 🇸🇪 瑞典 | SWE 3
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 rules:

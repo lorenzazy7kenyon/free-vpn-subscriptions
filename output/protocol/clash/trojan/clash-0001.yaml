@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   server: www.wto.org
   port: 8443
   udp: true
@@ -23,6 +23,26 @@ proxies:
     path: /
     headers:
       Host: jiangjc.pages.dev
+- type: trojan
+  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  server: 159.69.25.32
+  port: 2053
+  udp: true
+  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
+    headers:
+      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- type: trojan
+  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
+  name: 🇪🇪EE_1|2.2MB/s
+  server: 31.77.138.59
+  port: 443
+  udp: true
+  sni: fl.global-cdn.org
 - type: trojan
   password: UX82473651
   name: 🇯🇵JP-94.177.131.173-0280
@@ -39,53 +59,33 @@ proxies:
   sni: zhilegelian444.bpca2026.top
   skip-cert-verify: true
 - type: trojan
-  password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
-  server: 159.69.25.32
-  port: 2053
-  udp: true
-  sni: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
-    headers:
-      Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
-- type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
   name: 🇲🇾[www.v2nodes.com] trojan-MY-...
   server: 47.250.84.25
   port: 443
   udp: true
   sni: 47.250.84.25
-- type: trojan
-  password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
-  name: 🇪🇪EE_1|2.2MB/s
-  server: 31.77.138.59
-  port: 443
-  udp: true
-  sni: fl.global-cdn.org
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 🇪🇪EE_1|2.2MB/s
   - 🇯🇵JP-94.177.131.173-0280
   - 台湾1|@ripaojiedian
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇪🇪EE_1|2.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 🇪🇪EE_1|2.2MB/s
   - 🇯🇵JP-94.177.131.173-0280
   - 台湾1|@ripaojiedian
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇪🇪EE_1|2.2MB/s
 rules:
 - MATCH,SELECT

@@ -17,31 +17,6 @@ proxies:
   server: 151.245.149.18
   port: 19999
   udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇮🇪 爱尔兰 | IRL
-  server: 151.245.149.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇮🇪 爱尔兰 | IRL #1'
-  server: 151.245.149.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,14 +24,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇮🇪IE-151.245.149.18-0229
-  - 🇮🇪 爱尔兰 | IRL
-  - '🇮🇪 爱尔兰 | IRL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇮🇪IE-151.245.149.18-0229
-  - 🇮🇪 爱尔兰 | IRL
-  - '🇮🇪 爱尔兰 | IRL #1'
 rules:
 - MATCH,SELECT

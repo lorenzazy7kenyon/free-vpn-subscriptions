@@ -12,44 +12,44 @@ dns:
 proxies:
 - type: ss
   cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  server: 102.37.156.224
-  port: 443
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇿🇦 南非 | ZAF #1'
-  server: 102.209.116.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: ss
-  cipher: chacha20-ietf-poly1305
   password: Xsy8Ox4yOV3xLlpxtjzs3X
   name: 🇿🇦[www.v2nodes.com] ss-ZA-1333...
   server: 102.133.165.160
   port: 16233
   udp: true
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  server: 102.37.156.224
+  port: 443
+  udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇿🇦 南非 | ZAF
+  server: 217.217.207.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - '🇿🇦 南非 | ZAF #1'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1333...
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 🇿🇦 南非 | ZAF
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - '🇿🇦 南非 | ZAF #1'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1333...
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 🇿🇦 南非 | ZAF
 rules:
 - MATCH,SELECT

@@ -16,22 +16,22 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇱🇻 拉脱维亚 | LVA
-  server: 87.82.206.6
-  port: 11371
-  udp: true
-  tls: true
-  servername: 87.82.206.6
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇱🇻 拉脱维亚 | LVA
-  server: 87.82.206.6
-  port: 11371
+  server: 87.82.206.8
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: vless
+  uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
+  name: 🇮🇹[www.v2nodes.com] vless-IT-1...
+  server: 94.183.234.245
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.bing.com
+  client-fingerprint: qq
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,12 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇻 拉脱维亚 | LVA
-  - 🇱🇻 拉脱维亚 | LVA
+  - 🇮🇹[www.v2nodes.com] vless-IT-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇻 拉脱维亚 | LVA
-  - 🇱🇻 拉脱维亚 | LVA
+  - 🇮🇹[www.v2nodes.com] vless-IT-1...
 rules:
 - MATCH,SELECT

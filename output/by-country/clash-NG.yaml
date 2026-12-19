@@ -11,26 +11,27 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  name: 🇱🇾[www.v2nodes.com] vless-LY-1...
-  server: 196.196.149.4
-  port: 443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇳🇬 尼日利亚 | NGA #1'
+  server: 31.57.98.7
+  port: 52014
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: ec5a2bg.es2.hopnode.icu
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - '🇳🇬 尼日利亚 | NGA #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇱🇾[www.v2nodes.com] vless-LY-1...
+  - '🇳🇬 尼日利亚 | NGA #1'
 rules:
 - MATCH,SELECT
