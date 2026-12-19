@@ -11,25 +11,40 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 803cd116-56f6-4680-9ef7-82e2ded5810b
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知27
-  server: 95.182.80.242
-  port: 443
+  name: 🇱🇻 拉脱维亚 | LVA
+  server: 87.82.206.6
+  port: 11371
   udp: true
+  tls: true
+  servername: 87.82.206.6
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇱🇻 拉脱维亚 | LVA
+  server: 87.82.206.6
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知27
+  - 🇱🇻 拉脱维亚 | LVA
+  - 🇱🇻 拉脱维亚 | LVA
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知27
+  - 🇱🇻 拉脱维亚 | LVA
+  - 🇱🇻 拉脱维亚 | LVA
 rules:
 - MATCH,SELECT

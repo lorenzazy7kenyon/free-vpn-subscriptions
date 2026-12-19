@@ -10,21 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 6c168fcc-2231-4f3b-8c1e-f6391692df4a
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知41
-  server: 185.146.173.59
-  port: 443
-  udp: true
-  tls: true
-  servername: hms02.fxiaomi.sbs
-  ws-opts:
-    path: /link
-    headers:
-      Host: hms02.fxiaomi.sbs
 - type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
@@ -46,13 +31,6 @@ proxies:
   tls: true
   servername: samtalsrum.mooo.com
   client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇪 瑞典 | SWE #1'
-  server: 151.247.88.27
-  port: 19999
-  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -64,11 +42,33 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.69
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇪 瑞典 | SWE
+  server: 151.247.88.69
+  port: 11371
+  udp: true
+  tls: true
+  servername: 151.247.88.69
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 151.247.88.27
   port: 19999
   udp: true
 - type: ss
@@ -76,6 +76,13 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
   server: 45.159.13.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
   port: 19999
   udp: true
 - type: vless
@@ -104,26 +111,28 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知41
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   - 🇸🇪SE_1|1.3MB/s
-  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE 2
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪 瑞典 | SWE
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知41
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   - 🇸🇪SE_1|1.3MB/s
-  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE 2
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - 🇸🇪 瑞典 | SWE
+  - 🇸🇪 瑞典 | SWE
+  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 rules:
