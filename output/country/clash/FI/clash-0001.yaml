@@ -10,6 +10,15 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: a159b44a-93bd-4a43-b337-af4098bf461d
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知123
+  server: 45.83.84.66
+  port: 660
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,21 +26,13 @@ proxies:
   server: 107.149.35.18
   port: 19999
   udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知54
-  server: 132.243.22.80
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  server: 213.176.92.148
+  port: 40647
   udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: trojan
   password: N4Z737vvXJ-KqoLKc9pDgRcpSFTy8z4K
   name: 🇪🇪EE_1|2.2MB/s
@@ -67,8 +68,9 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知123
   - 🇫🇮[www.v2nodes.com] ss-FI-1625...
-  - 未知54
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇪🇪EE_1|2.2MB/s
   - 🇩🇪 德国 | DEU
   - Telegram:@v2rayng3
@@ -76,8 +78,9 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - 未知123
   - 🇫🇮[www.v2nodes.com] ss-FI-1625...
-  - 未知54
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
   - 🇪🇪EE_1|2.2MB/s
   - 🇩🇪 德国 | DEU
   - Telegram:@v2rayng3

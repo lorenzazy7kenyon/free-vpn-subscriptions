@@ -13,31 +13,6 @@ proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇧🇪 比利时 | BEL
-  server: 82.152.192.78
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇧🇪 比利时 | BEL
-  server: 82.152.192.249
-  port: 1270
-  udp: true
-  tls: true
-  servername: 82.152.192.249
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇧🇪 比利时 | BEL
   server: 82.152.192.20
   port: 52014
   udp: true
@@ -56,6 +31,42 @@ proxies:
   server: 82.152.192.250
   port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇧🇪 比利时 | BEL
+  server: 82.152.192.78
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇧🇪 比利时 | BEL
+  server: 82.152.192.223
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇧🇪 比利时 | BEL
+  server: 82.152.192.249
+  port: 1270
+  udp: true
+  tls: true
+  servername: 82.152.192.249
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -63,16 +74,18 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL
   - 🇧🇪BE-82.152.192.250-0174
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇪 比利时 | BEL
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL
-  - 🇧🇪 比利时 | BEL
   - 🇧🇪BE-82.152.192.250-0174
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇪 比利时 | BEL
+  - 🇧🇪 比利时 | BEL
 rules:
 - MATCH,SELECT

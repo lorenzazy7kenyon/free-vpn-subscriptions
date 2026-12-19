@@ -11,31 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
+  uuid: 9104b3eb-9bb0-4a52-bb68-58138938bdf7
   alterId: 0
   cipher: auto
-  network: ws
-  name: 未知14
-  server: 45.131.4.255
-  port: 8443
+  network: tcp
+  name: 未知57
+  server: 178.239.145.134
+  port: 5003
   udp: true
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/
-    headers:
-      Host: v2ray1.dozapp.xyz
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知14
+  - 未知57
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知14
+  - 未知57
 rules:
 - MATCH,SELECT

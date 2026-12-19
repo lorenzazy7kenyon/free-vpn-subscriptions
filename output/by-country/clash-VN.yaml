@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  name: '🏳[www.v2nodes.com] vless- #5'
+  server: 150.95.109.109
+  port: 2086
+  udp: true
+  network: tcp
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -17,26 +24,19 @@ proxies:
   server: 123.31.38.177
   port: 19999
   udp: true
-- type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
-  server: 150.95.109.109
-  port: 2086
-  udp: true
-  network: tcp
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🏳[www.v2nodes.com] vless- #5'
   - 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🏳[www.v2nodes.com] vless- #5'
   - 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
 rules:
 - MATCH,SELECT
