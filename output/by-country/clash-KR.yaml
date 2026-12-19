@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+  name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  server: 47.80.19.173
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: '12242'
@@ -32,12 +43,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
 rules:

@@ -11,32 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: ss
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  server: 38.207.142.92
-  port: 3443
-  udp: true
-- type: ss
   cipher: aes-256-gcm
   password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
   name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
   server: 47.242.116.137
   port: 10612
   udp: true
-- type: vmess
-  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: HK5
-  server: 47.243.65.243
+- type: vless
+  uuid: 2d526093-4fbf-41aa-9cdd-34713ac568f1
+  name: 香港3|@ripaojiedian
+  server: 191.223.39.92
   port: 443
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: lcv8v9l7oyamxxfz.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  server: 151.247.44.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 香港2|@ripaojiedian
@@ -49,11 +47,11 @@ proxies:
   servername: cloudflare.com
   client-fingerprint: random
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  server: 151.247.44.9
-  port: 19999
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  server: 38.207.142.92
+  port: 3443
   udp: true
 proxy-groups:
 - name: AUTO
@@ -61,19 +59,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  - HK5
-  - 香港2|@ripaojiedian
+  - 香港3|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 香港2|@ripaojiedian
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  - HK5
-  - 香港2|@ripaojiedian
+  - 香港3|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 香港2|@ripaojiedian
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
 rules:
 - MATCH,SELECT
