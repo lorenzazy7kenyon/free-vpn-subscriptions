@@ -20,6 +20,17 @@ proxies:
   port: 1270
   udp: true
   tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇵🇪 PE_747
+  server: 82.47.13.17
+  port: 1270
+  udp: true
+  tls: true
   servername: 82.47.13.17
 proxy-groups:
 - name: AUTO
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇪 PE_747
+  - 🇵🇪 PE_747
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇵🇪 PE_747
   - 🇵🇪 PE_747
 rules:
 - MATCH,SELECT

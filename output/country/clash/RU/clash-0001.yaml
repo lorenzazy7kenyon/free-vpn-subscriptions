@@ -11,37 +11,39 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 8182a5f5-f32c-47de-ac38-010e8681d7cb
+  uuid: 0762d8b1-f5b3-4637-a816-9355c040d25e
+  name: 🇩🇪DE_29|1.7MB/s
+  server: 89.169.90.10
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: mws-nl.usel.pro
+  client-fingerprint: firefox
+- type: vless
+  uuid: 31d645f1-1bda-455e-9d2d-28ab94ab2972
   name: '🇳🇱 荷兰 | NLD #1'
-  server: 94.141.162.76
-  port: 4443
+  server: 138.16.177.10
+  port: 3746
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: api-maps.yandex.ru
-  client-fingerprint: qq
-- type: hysteria2
-  password: 41edb44c8e
-  name: 🇷🇺RU_1|3.2MB/s
-  server: 103.88.243.142
-  port: 11592
-  udp: true
-  sni: srv-17e124.21freedom.net
-  skip-cert-verify: true
+  servername: e3.vertexcdn.top
+  client-fingerprint: edge
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇩🇪DE_29|1.7MB/s
   - '🇳🇱 荷兰 | NLD #1'
-  - 🇷🇺RU_1|3.2MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇩🇪DE_29|1.7MB/s
   - '🇳🇱 荷兰 | NLD #1'
-  - 🇷🇺RU_1|3.2MB/s
 rules:
 - MATCH,SELECT
