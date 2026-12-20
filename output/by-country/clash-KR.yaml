@@ -30,13 +30,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  server: 115.161.136.145
-  port: 10099
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -45,13 +38,11 @@ proxy-groups:
   proxies:
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
 rules:
 - MATCH,SELECT

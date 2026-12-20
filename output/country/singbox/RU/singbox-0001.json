@@ -1,9 +1,24 @@
 {
   "outbounds": [
     {
+      "server": "201.34.142.108",
+      "server_port": 443,
+      "tag": "🇳🇱 荷兰 | NLD",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "4777d90d-265b-4927-a0d1-63f36ed1421c"
+    },
+    {
       "server": "89.169.90.10",
       "server_port": 443,
-      "tag": "🇩🇪DE_29|1.7MB/s",
+      "tag": "🇩🇪DE_23|1.8MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -17,27 +32,26 @@
       "uuid": "0762d8b1-f5b3-4637-a816-9355c040d25e"
     },
     {
-      "flow": "xtls-rprx-vision",
-      "server": "138.16.177.10",
-      "server_port": 3746,
-      "tag": "🇳🇱 荷兰 | NLD #1",
+      "server": "201.34.142.108",
+      "server_port": 443,
+      "tag": "🇳🇱 荷兰 | NLD #2",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "e3.vertexcdn.top",
         "utls": {
           "enabled": true,
-          "fingerprint": "edge"
+          "fingerprint": "chrome"
         }
       },
       "type": "vless",
-      "uuid": "31d645f1-1bda-455e-9d2d-28ab94ab2972"
+      "uuid": "4777d90d-265b-4927-a0d1-63f36ed1421c"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇩🇪DE_29|1.7MB/s",
-        "🇳🇱 荷兰 | NLD #1"
+        "🇳🇱 荷兰 | NLD",
+        "🇩🇪DE_23|1.8MB/s",
+        "🇳🇱 荷兰 | NLD #2"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -46,8 +60,9 @@
     {
       "outbounds": [
         "auto",
-        "🇩🇪DE_29|1.7MB/s",
-        "🇳🇱 荷兰 | NLD #1"
+        "🇳🇱 荷兰 | NLD",
+        "🇩🇪DE_23|1.8MB/s",
+        "🇳🇱 荷兰 | NLD #2"
       ],
       "tag": "select",
       "type": "selector"

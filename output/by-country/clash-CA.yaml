@@ -10,16 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: trojan
-  password: e7TTceggMwUMg+aFN:F4
-  name: 🇳🇱NL_8|1.1MB/s
-  server: 188.114.97.0
-  port: 443
-  udp: true
-  sni: Apkd964o1oghltGhhT0L0oF.PAGEs.DeV
+- type: vmess
+  uuid: b79a6959-6feb-43ba-b3c7-f1afae9ea32c
+  alterId: 0
+  cipher: auto
   network: ws
+  name: 未知120
+  server: 188.114.97.3
+  port: 80
+  udp: true
   ws-opts:
-    path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
+    path: /
+    headers:
+      Host: Uk2.vmess.site.
 - type: vmess
   uuid: ac251237-576f-40c8-a543-554960c958b1
   alterId: 0
@@ -36,55 +39,69 @@ proxies:
     headers:
       Host: or3.sfacg.uk
 - type: vmess
-  uuid: b79a6959-6feb-43ba-b3c7-f1afae9ea32c
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  name: 未知120
-  server: 188.114.97.3
-  port: 80
+  network: raw
+  name: '🇨🇦 加拿大 | CAN #1'
+  server: 178.93.212.152
+  port: 1270
   udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: Uk2.vmess.site.
-- type: vless
-  uuid: 44098455-565c-4c45-9f9a-7aaeb350990c
-  name: 🇳🇱NL_1|2.2MB/s
-  server: 188.114.97.6
-  port: 80
-  udp: true
-  network: ws
-  ws-opts:
-    path: /in-do
-    headers:
-      Host: zaintest.vuclip.com.r3xxe.eu.cc
-- type: vless
-  uuid: c148c68d-aba0-44b8-8f93-ded816246e2c
-  name: 🇳🇱NL_2|1.3MB/s
-  server: 188.114.97.6
-  port: 443
-  udp: true
-  network: ws
   tls: true
-  servername: zaintest.vuclip.com.r3xxe.eu.cc
-  ws-opts:
-    path: /us-gllcfp=chrome
-    headers:
-      Host: zaintest.vuclip.com.r3xxe.eu.cc
-- type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  name: 🏳[www.v2nodes.com] ss-
-  server: 51.79.85.185
-  port: 8118
+  servername: 178.93.212.152
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: raw
+  name: 🇨🇦 加拿大 | CAN
+  server: 178.93.212.152
+  port: 1270
   udp: true
+  tls: true
+  servername: 178.93.212.152
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇨🇦 加拿大 | CAN
+  server: 178.93.212.213
+  port: 11371
+  udp: true
+  tls: true
+  servername: 178.93.212.213
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: raw
+  name: 🇨🇦 加拿大 | CAN
+  server: 178.93.212.107
+  port: 1270
+  udp: true
+  tls: true
+  servername: 178.93.212.107
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇨🇦 加拿大 | CAN
+  server: 178.93.212.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  server: 51.222.12.127
-  port: 445
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.189-0249
+  server: 178.93.212.189
+  port: 19999
   udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
@@ -115,13 +132,27 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  server: 178.93.212.162
+  server: 178.93.212.99
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦 加拿大 | CAN #1'
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  server: 178.93.212.72
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   server: 178.93.212.171
   port: 19999
   udp: true
@@ -130,241 +161,16 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.188
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_1|1.3MB/s
-  server: 178.93.212.51
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
   name: 🇨🇦 加拿大 | CAN
-  server: 178.93.212.116
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦 加拿大 | CAN #2'
-  server: 178.93.212.72
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇨🇦 加拿大 | CAN #3'
-  server: 178.93.212.232
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 4
-  server: 178.93.212.62
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 5
-  server: 178.93.212.231
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 7
-  server: 178.93.212.134
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦 加拿大 | CAN #8'
-  server: 178.93.212.99
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_6|4.1MB/s
-  server: 178.93.212.177
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_8|1014KB/s
-  server: 178.93.212.69
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦 加拿大 | CAN #1'
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN
-  server: 178.93.212.188
-  port: 1270
-  udp: true
-  tls: true
-  servername: 178.93.212.188
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.225-1433
-  server: 178.93.212.225
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  server: 178.93.212.189
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_1|1.2MB/s
-  server: 178.93.212.24
+  server: 178.93.212.213
   port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇨🇦CA_5|1.9MB/s
-  server: 178.93.212.187
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 6
-  server: 178.93.212.6
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 9
-  server: 178.93.212.132
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: raw
-  name: 🇨🇦CA_3|1.5MB/s
-  server: 178.93.212.123
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_4|3.4MB/s
-  server: 178.93.212.195
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA_5|1.9MB/s
-  server: 178.93.212.234
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA_7|2.1MB/s
-  server: 178.93.212.27
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦 加拿大 | CAN 2
-  server: 178.93.212.159
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇨🇦 加拿大 | CAN #3'
-  server: 178.93.212.79
+  name: '🇨🇦 加拿大 | CAN #4'
+  server: 178.93.212.7
   port: 52014
   udp: true
   flow: xtls-rprx-vision
@@ -372,6 +178,13 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.225-1433
+  server: 178.93.212.225
+  port: 19999
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -390,115 +203,95 @@ proxies:
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: tcp
-  name: 🇨🇦CA_3|1.5MB/s
-  server: 178.93.212.143
+  network: raw
+  name: '🇨🇦 加拿大 | CAN #3'
+  server: 178.93.212.107
   port: 1270
   udp: true
   tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇨🇦CA_4|2.0MB/s
-  server: 178.93.212.233
-  port: 1270
+  servername: 178.93.212.107
+- type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  server: 51.222.12.127
+  port: 445
   udp: true
+- type: vless
+  uuid: ca52e2b6-fb9f-4dac-b6dc-49da9923f251
+  name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
+  server: 209.200.246.148
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1559...
+  server: 51.79.85.185
+  port: 8118
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_8|1.1MB/s
-  - 未知33
   - 未知120
-  - 🇳🇱NL_1|2.2MB/s
-  - 🇳🇱NL_2|1.3MB/s
-  - 🏳[www.v2nodes.com] ss-
-  - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 未知33
+  - '🇨🇦 加拿大 | CAN #1'
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦CA-178.93.212.189-0249
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇨🇦CA_1|1.3MB/s
-  - 🇨🇦 加拿大 | CAN
-  - '🇨🇦 加拿大 | CAN #2'
-  - '🇨🇦 加拿大 | CAN #3'
-  - 🇨🇦 加拿大 | CAN 4
-  - 🇨🇦 加拿大 | CAN 5
-  - 🇨🇦 加拿大 | CAN 7
-  - '🇨🇦 加拿大 | CAN #8'
-  - 🇨🇦CA_6|4.1MB/s
-  - 🇨🇦CA_8|1014KB/s
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦 加拿大 | CAN
-  - 🇨🇦CA-178.93.212.225-1433
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 🇨🇦CA_1|1.2MB/s
-  - 🇨🇦CA_5|1.9MB/s
-  - 🇨🇦 加拿大 | CAN 6
-  - 🇨🇦 加拿大 | CAN 9
-  - 🇨🇦CA_3|1.5MB/s
-  - 🇨🇦CA_4|3.4MB/s
-  - 🇨🇦CA_5|1.9MB/s
-  - 🇨🇦CA_7|2.1MB/s
-  - 🇨🇦 加拿大 | CAN 2
-  - '🇨🇦 加拿大 | CAN #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦 加拿大 | CAN
+  - '🇨🇦 加拿大 | CAN #4'
+  - 🇨🇦CA-178.93.212.225-1433
   - 🇨🇦CA-178.93.212.144-0160
   - 🇨🇦CA-178.93.212.45-0157
-  - 🇨🇦CA_3|1.5MB/s
-  - 🇨🇦CA_4|2.0MB/s
+  - '🇨🇦 加拿大 | CAN #3'
+  - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_8|1.1MB/s
-  - 未知33
   - 未知120
-  - 🇳🇱NL_1|2.2MB/s
-  - 🇳🇱NL_2|1.3MB/s
-  - 🏳[www.v2nodes.com] ss-
-  - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 未知33
+  - '🇨🇦 加拿大 | CAN #1'
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦 加拿大 | CAN
+  - 🇨🇦CA-178.93.212.189-0249
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦 加拿大 | CAN 2
-  - 🇨🇦CA_1|1.3MB/s
-  - 🇨🇦 加拿大 | CAN
-  - '🇨🇦 加拿大 | CAN #2'
-  - '🇨🇦 加拿大 | CAN #3'
-  - 🇨🇦 加拿大 | CAN 4
-  - 🇨🇦 加拿大 | CAN 5
-  - 🇨🇦 加拿大 | CAN 7
-  - '🇨🇦 加拿大 | CAN #8'
-  - 🇨🇦CA_6|4.1MB/s
-  - 🇨🇦CA_8|1014KB/s
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦 加拿大 | CAN
-  - 🇨🇦CA-178.93.212.225-1433
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - 🇨🇦CA_1|1.2MB/s
-  - 🇨🇦CA_5|1.9MB/s
-  - 🇨🇦 加拿大 | CAN 6
-  - 🇨🇦 加拿大 | CAN 9
-  - 🇨🇦CA_3|1.5MB/s
-  - 🇨🇦CA_4|3.4MB/s
-  - 🇨🇦CA_5|1.9MB/s
-  - 🇨🇦CA_7|2.1MB/s
-  - 🇨🇦 加拿大 | CAN 2
-  - '🇨🇦 加拿大 | CAN #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦 加拿大 | CAN
+  - '🇨🇦 加拿大 | CAN #4'
+  - 🇨🇦CA-178.93.212.225-1433
   - 🇨🇦CA-178.93.212.144-0160
   - 🇨🇦CA-178.93.212.45-0157
-  - 🇨🇦CA_3|1.5MB/s
-  - 🇨🇦CA_4|2.0MB/s
+  - '🇨🇦 加拿大 | CAN #3'
+  - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
+  - 🇨🇦[www.v2nodes.com] ss-CA-1559...
 rules:
 - MATCH,SELECT

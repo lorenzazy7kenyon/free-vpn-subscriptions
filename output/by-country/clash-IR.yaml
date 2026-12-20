@@ -23,15 +23,6 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
-- type: vmess
-  uuid: 3929a20c-2bd9-4feb-a8c1-ec3e0d486d60
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知137
-  server: 94.182.145.114
-  port: 5390
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -39,12 +30,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 未知98
-  - 未知137
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知98
-  - 未知137
 rules:
 - MATCH,SELECT
