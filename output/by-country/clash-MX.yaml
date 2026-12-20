@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇲🇽 墨西哥 | MEX #2'
+  server: 151.242.20.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -21,17 +32,6 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇲🇽 墨西哥 | MEX #1'
-  server: 151.242.20.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇲🇽 墨西哥 | MEX
@@ -49,7 +49,14 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽MX-151.242.20.36-0196
+  name: '🇲🇽 墨西哥 | MEX #1'
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.36-0166
   server: 151.242.20.36
   port: 19999
   udp: true
@@ -59,17 +66,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇲🇽 墨西哥 | MEX #2'
   - 🇲🇽MX_1|1.4MB/s
-  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽 墨西哥 | MEX
-  - 🇲🇽MX-151.242.20.36-0196
+  - '🇲🇽 墨西哥 | MEX #1'
+  - 🇲🇽MX-151.242.20.36-0166
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇲🇽 墨西哥 | MEX #2'
   - 🇲🇽MX_1|1.4MB/s
-  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽 墨西哥 | MEX
-  - 🇲🇽MX-151.242.20.36-0196
+  - '🇲🇽 墨西哥 | MEX #1'
+  - 🇲🇽MX-151.242.20.36-0166
 rules:
 - MATCH,SELECT

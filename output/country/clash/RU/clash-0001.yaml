@@ -12,11 +12,11 @@ dns:
 proxies:
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
+  name: '🇳🇱 荷兰 | NLD #2'
   server: 201.34.142.108
   port: 443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
@@ -32,11 +32,11 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #2'
+  name: 🇳🇱 荷兰 | NLD
   server: 201.34.142.108
   port: 443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
@@ -46,15 +46,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_23|1.8MB/s
   - '🇳🇱 荷兰 | NLD #2'
+  - 🇩🇪DE_23|1.8MB/s
+  - 🇳🇱 荷兰 | NLD
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱 荷兰 | NLD
-  - 🇩🇪DE_23|1.8MB/s
   - '🇳🇱 荷兰 | NLD #2'
+  - 🇩🇪DE_23|1.8MB/s
+  - 🇳🇱 荷兰 | NLD
 rules:
 - MATCH,SELECT

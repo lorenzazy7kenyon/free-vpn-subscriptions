@@ -1,6 +1,23 @@
 {
   "outbounds": [
     {
+      "flow": "xtls-rprx-vision",
+      "server": "151.242.20.7",
+      "server_port": 52014,
+      "tag": "🇲🇽 墨西哥 | MEX #2",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
       "alter_id": 0,
       "security": "auto",
       "server": "151.242.20.15",
@@ -13,23 +30,6 @@
       },
       "type": "vmess",
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "flow": "xtls-rprx-vision",
-      "server": "151.242.20.7",
-      "server_port": 52014,
-      "tag": "🇲🇽 墨西哥 | MEX #1",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "random"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -56,18 +56,27 @@
     {
       "method": "aes-256-gcm",
       "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "151.242.20.18",
+      "server_port": 19999,
+      "tag": "🇲🇽 墨西哥 | MEX #1",
+      "type": "ss"
+    },
+    {
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
       "server": "151.242.20.36",
       "server_port": 19999,
-      "tag": "🇲🇽MX-151.242.20.36-0196",
+      "tag": "🇲🇽MX-151.242.20.36-0166",
       "type": "ss"
     },
     {
       "interval": "5m",
       "outbounds": [
+        "🇲🇽 墨西哥 | MEX #2",
         "🇲🇽MX_1|1.4MB/s",
-        "🇲🇽 墨西哥 | MEX #1",
         "🇲🇽 墨西哥 | MEX",
-        "🇲🇽MX-151.242.20.36-0196"
+        "🇲🇽 墨西哥 | MEX #1",
+        "🇲🇽MX-151.242.20.36-0166"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -76,10 +85,11 @@
     {
       "outbounds": [
         "auto",
+        "🇲🇽 墨西哥 | MEX #2",
         "🇲🇽MX_1|1.4MB/s",
-        "🇲🇽 墨西哥 | MEX #1",
         "🇲🇽 墨西哥 | MEX",
-        "🇲🇽MX-151.242.20.36-0196"
+        "🇲🇽 墨西哥 | MEX #1",
+        "🇲🇽MX-151.242.20.36-0166"
       ],
       "tag": "select",
       "type": "selector"

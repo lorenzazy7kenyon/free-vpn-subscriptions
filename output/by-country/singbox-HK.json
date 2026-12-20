@@ -1,29 +1,29 @@
 {
   "outbounds": [
     {
+      "method": "aes-256-gcm",
+      "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=",
+      "server": "47.242.116.137",
+      "server_port": 10612,
+      "tag": "🇭🇰 香港 | HKG #1",
+      "type": "ss"
+    },
+    {
       "flow": "xtls-rprx-vision",
-      "server": "191.223.39.92",
+      "server": "8.210.92.38",
       "server_port": 443,
-      "tag": "香港3|@ripaojiedian",
+      "tag": "🇭🇰 香港 | HKG #3",
       "tls": {
         "enabled": true,
-        "insecure": true,
-        "server_name": "www.17173.com",
+        "insecure": false,
+        "server_name": "www.ebay.com",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
         }
       },
       "type": "vless",
-      "uuid": "2d526093-4fbf-41aa-9cdd-34713ac568f1"
-    },
-    {
-      "method": "aes-256-gcm",
-      "password": "DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=",
-      "server": "47.242.116.137",
-      "server_port": 10612,
-      "tag": "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
-      "type": "ss"
+      "uuid": "4fc9dc3d-0d57-49e7-9bc0-e323165241bf"
     },
     {
       "flow": "xtls-rprx-vision",
@@ -51,12 +51,39 @@
       "type": "ss"
     },
     {
+      "method": "chacha20-ietf-poly1305",
+      "password": "woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM",
+      "server": "38.207.142.92",
+      "server_port": 3443,
+      "tag": "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
+      "type": "ss"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "191.223.39.92",
+      "server_port": 443,
+      "tag": "香港3|@ripaojiedian",
+      "tls": {
+        "enabled": true,
+        "insecure": true,
+        "server_name": "www.17173.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "2d526093-4fbf-41aa-9cdd-34713ac568f1"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "香港3|@ripaojiedian",
-        "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
+        "🇭🇰 香港 | HKG #1",
+        "🇭🇰 香港 | HKG #3",
         "香港2|@ripaojiedian",
-        "🇭🇰[www.v2nodes.com] ss-HK-1625..."
+        "🇭🇰[www.v2nodes.com] ss-HK-1625...",
+        "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
+        "香港3|@ripaojiedian"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -65,10 +92,12 @@
     {
       "outbounds": [
         "auto",
-        "香港3|@ripaojiedian",
-        "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
+        "🇭🇰 香港 | HKG #1",
+        "🇭🇰 香港 | HKG #3",
         "香港2|@ripaojiedian",
-        "🇭🇰[www.v2nodes.com] ss-HK-1625..."
+        "🇭🇰[www.v2nodes.com] ss-HK-1625...",
+        "🇭🇰[www.v2nodes.com] ss-HK-1625... #1",
+        "香港3|@ripaojiedian"
       ],
       "tag": "select",
       "type": "selector"

@@ -12,17 +12,6 @@ dns:
 proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇵🇱 波兰 | POL #1'
-  server: 147.136.86.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇵🇱 波兰 | POL
   server: 147.136.86.16
   port: 52014
@@ -35,19 +24,30 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇵🇱 波兰 | POL #1'
+  server: 147.136.86.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #1'
 rules:
 - MATCH,SELECT

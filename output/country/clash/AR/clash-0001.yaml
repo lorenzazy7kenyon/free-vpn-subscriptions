@@ -10,10 +10,21 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇦🇷 阿根廷 | ARG
+  server: 89.40.166.6
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇷AR-89.40.166.9-0287
+  name: 🇦🇷AR-89.40.166.9-0273
   server: 89.40.166.9
   port: 19999
   udp: true
@@ -23,11 +34,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇷AR-89.40.166.9-0287
+  - 🇦🇷 阿根廷 | ARG
+  - 🇦🇷AR-89.40.166.9-0273
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇷AR-89.40.166.9-0287
+  - 🇦🇷 阿根廷 | ARG
+  - 🇦🇷AR-89.40.166.9-0273
 rules:
 - MATCH,SELECT
