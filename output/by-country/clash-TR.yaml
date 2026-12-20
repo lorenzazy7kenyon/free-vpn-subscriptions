@@ -10,24 +10,26 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: c34a41b6-598f-46ac-bea3-8b39a906f922
-  name: 🇹🇷TR_1|1.2MB/s
-  server: 87.76.154.28
-  port: 57231
-  udp: true
+- type: vmess
+  uuid: 01c3e638-85d9-4907-a7cc-9c951a98d255
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 未知93
+  server: 206.1.101.206
+  port: 8080
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇷TR_1|1.2MB/s
+  - 未知93
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇹🇷TR_1|1.2MB/s
+  - 未知93
 rules:
 - MATCH,SELECT

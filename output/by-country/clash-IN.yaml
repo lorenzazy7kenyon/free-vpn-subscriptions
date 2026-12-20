@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇬SG_1|1.1MB/s
+  server: 155.117.141.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 印度|@ripaojiedian
@@ -38,12 +49,14 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇸🇬SG_1|1.1MB/s
   - 印度|@ripaojiedian
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇸🇬SG_1|1.1MB/s
   - 印度|@ripaojiedian
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
 rules:

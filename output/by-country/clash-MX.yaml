@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇲🇽 墨西哥 | MEX #1'
+  server: 151.242.20.18
+  port: 19999
+  udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: '🇲🇽 墨西哥 | MEX #2'
@@ -49,13 +56,6 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇲🇽 墨西哥 | MEX #1'
-  server: 151.242.20.18
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇲🇽MX-151.242.20.36-0166
   server: 151.242.20.36
   port: 19999
@@ -66,19 +66,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇲🇽 墨西哥 | MEX #1'
   - '🇲🇽 墨西哥 | MEX #2'
   - 🇲🇽MX_1|1.4MB/s
   - 🇲🇽 墨西哥 | MEX
-  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽MX-151.242.20.36-0166
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇲🇽 墨西哥 | MEX #1'
   - '🇲🇽 墨西哥 | MEX #2'
   - 🇲🇽MX_1|1.4MB/s
   - 🇲🇽 墨西哥 | MEX
-  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽MX-151.242.20.36-0166
 rules:
 - MATCH,SELECT

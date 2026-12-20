@@ -1,25 +1,30 @@
 {
   "outbounds": [
     {
-      "server": "79.182.72.116",
+      "alter_id": 0,
+      "security": "auto",
+      "server": "5.101.122.59",
       "server_port": 443,
-      "tag": "🇮🇱 以色列 | ISR #2",
+      "tag": "未知86",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "4cbbbbt.nl28.hopnode.icu",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        }
+        "server_name": "renderer-stream-2-62.mirra.now"
       },
-      "type": "vless",
-      "uuid": "66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2"
+      "transport": {
+        "headers": {
+          "Host": "renderer-stream-2-62.mirra.now"
+        },
+        "path": "/api/v1/gpu-stream/socket",
+        "type": "ws"
+      },
+      "type": "vmess",
+      "uuid": "db50a20e-7ff5-4e70-948f-17cc9ca7c154"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇮🇱 以色列 | ISR #2"
+        "未知86"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -28,7 +33,7 @@
     {
       "outbounds": [
         "auto",
-        "🇮🇱 以色列 | ISR #2"
+        "未知86"
       ],
       "tag": "select",
       "type": "selector"

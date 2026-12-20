@@ -10,27 +10,32 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 66f5b7f5-061a-4d6d-bef2-49c91a6ce4c2
-  name: '🇮🇱 以色列 | ISR #2'
-  server: 79.182.72.116
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知86
+  server: 5.101.122.59
   port: 443
   udp: true
-  network: tcp
   tls: true
-  servername: 4cbbbbt.nl28.hopnode.icu
-  client-fingerprint: firefox
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇱 以色列 | ISR #2'
+  - 未知86
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇱 以色列 | ISR #2'
+  - 未知86
 rules:
 - MATCH,SELECT
