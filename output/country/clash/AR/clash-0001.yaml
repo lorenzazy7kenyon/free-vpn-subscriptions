@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇷AR-89.40.166.9-0260
-  server: 89.40.166.9
-  port: 19999
-  udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: '🇦🇷 阿根廷 | ARG #1'
@@ -28,19 +21,26 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇷AR-89.40.166.9-0260
+  server: 89.40.166.9
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇷AR-89.40.166.9-0260
   - '🇦🇷 阿根廷 | ARG #1'
+  - 🇦🇷AR-89.40.166.9-0260
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇷AR-89.40.166.9-0260
   - '🇦🇷 阿根廷 | ARG #1'
+  - 🇦🇷AR-89.40.166.9-0260
 rules:
 - MATCH,SELECT

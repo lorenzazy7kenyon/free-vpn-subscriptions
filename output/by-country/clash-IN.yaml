@@ -11,17 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 印度|@ripaojiedian
-  server: 155.117.141.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: vless
   uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
   name: 🇮🇳[www.v2nodes.com] vless-IN-1...
   server: 13.140.56.100
@@ -32,19 +21,30 @@ proxies:
     path: /vless
     headers:
       Host: 13.140.56.100
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 印度|@ripaojiedian
+  server: 155.117.141.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 印度|@ripaojiedian
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
+  - 印度|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 印度|@ripaojiedian
   - 🇮🇳[www.v2nodes.com] vless-IN-1...
+  - 印度|@ripaojiedian
 rules:
 - MATCH,SELECT

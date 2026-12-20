@@ -10,42 +10,50 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  server: 138.124.86.230
-  port: 48115
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇪SE_1|3.7MB/s
+  server: 151.247.88.33
+  port: 11371
   udp: true
-  network: grpc
   tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  server: 151.247.88.45
+  port: 19999
+  udp: true
 - type: vless
-  uuid: d15522ca-4673-47a8-8b05-fdbb00cc2ab1
-  name: 🇸🇪SE_1|1.3MB/s
-  server: 136.148.219.215
-  port: 443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇸🇪SE_1|1.4MB/s
+  server: 151.247.88.61
+  port: 52014
   udp: true
   flow: xtls-rprx-vision-udp443
   network: tcp
   tls: true
-  servername: samtalsrum.mooo.com
-  client-fingerprint: firefox
+  servername: cloudflare.com
+  client-fingerprint: chrome
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
   name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.60
+  server: 151.247.88.42
   port: 11371
   udp: true
   tls: true
-  servername: xmfhlpy.com
+  servername: 151.247.88.42
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.70
+  server: 151.247.88.88
   port: 52014
   udp: true
   flow: xtls-rprx-vision
@@ -56,46 +64,6 @@ proxies:
   reality-opts:
     public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
     short-id: d4b7e8c1a9f2b3e5
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇸🇪SE_1|1.7MB/s
-  server: 151.247.88.53
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇸🇪 瑞典 | SWE 2
-  server: 151.247.88.62
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇪 瑞典 | SWE #1'
-  server: 151.247.88.81
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇸🇪 瑞典 | SWE
-  server: 151.247.88.26
-  port: 1270
-  udp: true
-  tls: true
-  servername: 151.247.88.26
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -103,25 +71,21 @@ proxies:
   server: 138.199.55.243
   port: 19999
   udp: true
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
   server: 151.247.88.27
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  server: 45.159.13.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪SE_2|1.2MB/s
-  server: 151.247.88.45
   port: 19999
   udp: true
 - type: vmess
@@ -135,14 +99,28 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  server: 45.159.13.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 151.247.88.81
+  port: 19999
+  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: 🇸🇪SE_1|3.7MB/s
-  server: 151.247.88.33
-  port: 11371
+  name: 🇸🇪SE_2|2.2MB/s
+  server: 151.247.88.53
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -172,40 +150,36 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - 🇸🇪SE_1|1.3MB/s
+  - 🇸🇪SE_1|3.7MB/s
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇸🇪SE_1|1.4MB/s
   - 🇸🇪 瑞典 | SWE
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪SE_1|1.7MB/s
-  - 🇸🇪 瑞典 | SWE 2
-  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪SE_2|1.2MB/s
   - 🇸🇪 瑞典 | SWE 2
-  - 🇸🇪SE_1|3.7MB/s
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - '🇸🇪 瑞典 | SWE #1'
+  - 🇸🇪SE_2|2.2MB/s
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
-  - 🇸🇪SE_1|1.3MB/s
+  - 🇸🇪SE_1|3.7MB/s
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇸🇪SE_1|1.4MB/s
   - 🇸🇪 瑞典 | SWE
-  - 🇸🇪 瑞典 | SWE
-  - 🇸🇪SE_1|1.7MB/s
-  - 🇸🇪 瑞典 | SWE 2
-  - '🇸🇪 瑞典 | SWE #1'
   - 🇸🇪 瑞典 | SWE
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  - '🇸🇪[www.v2nodes.com] vless-SE-1... #1'
   - 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪SE_2|1.2MB/s
   - 🇸🇪 瑞典 | SWE 2
-  - 🇸🇪SE_1|3.7MB/s
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - '🇸🇪 瑞典 | SWE #1'
+  - 🇸🇪SE_2|2.2MB/s
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
   - '@VPsave #2'
 rules:

@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇷[www.v2nodes.com] ss-BR-1625...
-  server: 103.14.27.77
-  port: 19999
-  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,19 +21,26 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇧🇷[www.v2nodes.com] ss-BR-1625...
+  server: 103.14.27.77
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇷[www.v2nodes.com] ss-BR-1625...
   - 🇧🇷 巴西 | BRA
+  - 🇧🇷[www.v2nodes.com] ss-BR-1625...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇧🇷[www.v2nodes.com] ss-BR-1625...
   - 🇧🇷 巴西 | BRA
+  - 🇧🇷[www.v2nodes.com] ss-BR-1625...
 rules:
 - MATCH,SELECT
