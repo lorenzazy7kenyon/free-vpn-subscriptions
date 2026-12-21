@@ -10,35 +10,52 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: trojan
+  password: 74480619-b6a8-4ab8-94e1-1132fc18b2fa
+  name: 🇺🇸US_10|1.1MB/s
+  server: 185.18.250.252
+  port: 443
+  udp: true
+  sni: unnes.ac.id.r3xxe.eu.cc
+  network: ws
+  ws-opts:
+    path: /au-mt
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇪🇸ES_3|1.6MB/s
+  server: 93.177.115.24
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
-  server: 151.247.78.45
+  name: '🇪🇸 西班牙 | ESP #1'
+  server: 93.177.115.36
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES_3|1.4MB/s
+  name: 🇪🇸ES_1|1.3MB/s
+  server: 93.177.115.72
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1625...
   server: 93.177.115.45
   port: 19999
   udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇪🇸[www.v2nodes.com] vless-ES-1...
-  server: 93.177.115.61
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES_2|1.8MB/s
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   server: 93.177.115.18
   port: 19999
   udp: true
@@ -49,13 +66,39 @@ proxies:
   server: 93.177.115.81
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
-  server: 93.177.115.9
-  port: 19999
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇪🇸ES_3|1.7MB/s
+  server: 93.177.115.70
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇪🇸ES_7|1.5MB/s
+  server: 93.177.115.79
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇪🇸 西班牙 | ESP 2
+  server: 93.177.115.33
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -81,28 +124,31 @@ proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇪🇸[www.v2nodes.com] vless-ES-1...
-  server: 93.177.115.70
+  server: 93.177.115.61
   port: 52014
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
   servername: cloudflare.com
-  client-fingerprint: random
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇪🇸ES_3|1.6MB/s
-  server: 93.177.115.24
-  port: 11371
+  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
+  server: 93.177.115.99
+  port: 19999
   udp: true
-  tls: true
-  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES_2|1.1MB/s
+  server: 93.177.115.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇪🇸ES_4|1.8MB/s
+  name: 🇪🇸ES_5|2.6MB/s
   server: 93.177.115.7
   port: 52014
   udp: true
@@ -114,9 +160,32 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸 西班牙 | ESP #1'
-  server: 93.177.115.36
+  name: 🇪🇸ES-93.177.115.90-1837
+  server: 93.177.115.90
   port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES_6|1.8MB/s
+  server: 93.177.115.63
+  port: 19999
+  udp: true
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  server: 108.181.121.170
+  port: 443
+  udp: true
+- type: vmess
+  uuid: 04621bae-ab36-11ec-b909-0242ac120002
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知32
+  server: 85.90.217.42
+  port: 22324
   udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
@@ -132,34 +201,9 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES-93.177.115.90-0509
-  server: 93.177.115.90
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
+  server: 151.247.78.45
   port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  server: 93.177.115.72
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇪🇸 西班牙 | ESP 2
-  server: 93.177.115.33
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  server: 108.181.121.170
-  port: 443
   udp: true
 proxy-groups:
 - name: AUTO
@@ -167,43 +211,53 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
-  - 🇪🇸ES_3|1.4MB/s
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇪🇸ES_2|1.8MB/s
+  - 🇺🇸US_10|1.1MB/s
+  - 🇪🇸ES_3|1.6MB/s
+  - '🇪🇸 西班牙 | ESP #1'
+  - 🇪🇸ES_1|1.3MB/s
+  - 🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
+  - 🇪🇸ES_3|1.7MB/s
+  - 🇪🇸ES_7|1.5MB/s
+  - 🇪🇸 西班牙 | ESP 2
   - 🇪🇸 西班牙 | ESP
   - 🇪🇸ES_4|1.4MB/s
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇪🇸ES_3|1.6MB/s
-  - 🇪🇸ES_4|1.8MB/s
-  - '🇪🇸 西班牙 | ESP #1'
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸ES-93.177.115.90-0509
-  - 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  - 🇪🇸 西班牙 | ESP 2
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
+  - 🇪🇸ES_2|1.1MB/s
+  - 🇪🇸ES_5|2.6MB/s
+  - 🇪🇸ES-93.177.115.90-1837
+  - 🇪🇸ES_6|1.8MB/s
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 未知32
+  - 🇪🇸 西班牙 | ESP
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
-  - 🇪🇸ES_3|1.4MB/s
-  - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇪🇸ES_2|1.8MB/s
+  - 🇺🇸US_10|1.1MB/s
+  - 🇪🇸ES_3|1.6MB/s
+  - '🇪🇸 西班牙 | ESP #1'
+  - 🇪🇸ES_1|1.3MB/s
+  - 🇪🇸[www.v2nodes.com] ss-ES-1625...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
+  - 🇪🇸ES_3|1.7MB/s
+  - 🇪🇸ES_7|1.5MB/s
+  - 🇪🇸 西班牙 | ESP 2
   - 🇪🇸 西班牙 | ESP
   - 🇪🇸ES_4|1.4MB/s
   - 🇪🇸[www.v2nodes.com] vless-ES-1...
-  - 🇪🇸ES_3|1.6MB/s
-  - 🇪🇸ES_4|1.8MB/s
-  - '🇪🇸 西班牙 | ESP #1'
-  - 🇪🇸 西班牙 | ESP
-  - 🇪🇸ES-93.177.115.90-0509
-  - 🇪🇸[www.v2nodes.com] ss-ES-1626...
-  - 🇪🇸 西班牙 | ESP 2
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
+  - 🇪🇸ES_2|1.1MB/s
+  - 🇪🇸ES_5|2.6MB/s
+  - 🇪🇸ES-93.177.115.90-1837
+  - 🇪🇸ES_6|1.8MB/s
   - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - 未知32
+  - 🇪🇸 西班牙 | ESP
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
 rules:
 - MATCH,SELECT

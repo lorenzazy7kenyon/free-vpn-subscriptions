@@ -11,29 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 9be9e1e4-d1fc-4423-b22d-cd07a4381acb
-  name: '🇺🇸 美国 | USA #2'
+  uuid: 4859c235-2530-4062-9a0b-ea859cbbf861
+  name: 🇺🇸US_20|1.0MB/s
   server: 181.36.229.212
   port: 443
   udp: true
   network: ws
   tls: true
-  servername: cj1-e06.pages.dev
+  servername: 1.proxy2.us.ci.
   ws-opts:
-    path: /fp=random
+    path: /?ed=2560fp=chrome
     headers:
-      Host: cj1-e06.pages.dev
+      Host: 1.proxy2.us.ci.
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇺🇸 美国 | USA #2'
+  - 🇺🇸US_20|1.0MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇺🇸 美国 | USA #2'
+  - 🇺🇸US_20|1.0MB/s
 rules:
 - MATCH,SELECT

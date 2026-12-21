@@ -13,8 +13,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇷AR-89.40.166.9-0273
-  server: 89.40.166.9
+  name: 🇦🇷[www.v2nodes.com] ss-AR-1625...
+  server: 149.22.83.129
   port: 19999
   udp: true
 - type: vmess
@@ -28,28 +28,19 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇷[www.v2nodes.com] ss-AR-1625...
-  server: 149.22.83.129
-  port: 19999
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇷AR-89.40.166.9-0273
-  - 🇦🇷 阿根廷 | ARG
   - 🇦🇷[www.v2nodes.com] ss-AR-1625...
+  - 🇦🇷 阿根廷 | ARG
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇷AR-89.40.166.9-0273
-  - 🇦🇷 阿根廷 | ARG
   - 🇦🇷[www.v2nodes.com] ss-AR-1625...
+  - 🇦🇷 阿根廷 | ARG
 rules:
 - MATCH,SELECT

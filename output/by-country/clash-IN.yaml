@@ -10,28 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 68512eac-cd53-4de3-8d1e-08f6e04af1a9
-  name: 🇮🇳[www.v2nodes.com] vless-IN-1...
-  server: 13.140.56.100
-  port: 14430
-  udp: true
-  network: ws
-  ws-opts:
-    path: /vless
-    headers:
-      Host: 13.140.56.100
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 印度|@ripaojiedian
-  server: 155.117.141.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇮🇳 印度|@ripaojiedian
+  server: 155.117.141.6
+  port: 11371
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  servername: xmfhlpy.com
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -43,34 +32,32 @@ proxies:
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 印度|@ripaojiedian
-  server: 155.117.141.6
-  port: 11371
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇮🇳 印度|@ripaojiedian
+  server: 155.117.141.16
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 印度|@ripaojiedian
+  - 🇮🇳 印度|@ripaojiedian
   - 🇸🇬SG_1|1.1MB/s
-  - 印度|@ripaojiedian
+  - 🇮🇳 印度|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇮🇳[www.v2nodes.com] vless-IN-1...
-  - 印度|@ripaojiedian
+  - 🇮🇳 印度|@ripaojiedian
   - 🇸🇬SG_1|1.1MB/s
-  - 印度|@ripaojiedian
+  - 🇮🇳 印度|@ripaojiedian
 rules:
 - MATCH,SELECT
