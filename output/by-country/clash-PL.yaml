@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 05488656-d4bf-4634-8b2e-e4ff5a56c7e2
+  name: 🇵🇱[www.v2nodes.com] vless-PL-1...
+  server: 82.118.22.161
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: safari
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -40,6 +51,7 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '@OutlineReleasedKey'
@@ -47,6 +59,7 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
+  - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '@OutlineReleasedKey'

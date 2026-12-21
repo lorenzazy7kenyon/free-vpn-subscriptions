@@ -21,14 +21,6 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: chrome
-- type: hysteria2
-  password: 9f1c560b-441f-40a4-a5fd-14b81b53838e
-  name: '@OutlineReleasedKey #1'
-  server: 72.5.43.195
-  port: 443
-  udp: true
-  sni: buch-3.turbo-tunnel.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -36,12 +28,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '@OutlineReleasedKey #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
-  - '@OutlineReleasedKey #1'
 rules:
 - MATCH,SELECT

@@ -10,36 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 0762d8b1-f5b3-4637-a816-9355c040d25e
-  name: 🇩🇪DE_23|1.8MB/s
-  server: 89.169.90.10
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: mws-nl.usel.pro
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #2'
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
 - type: vmess
   uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   alterId: 0
@@ -61,17 +31,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪DE_23|1.8MB/s
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇳🇱 荷兰 | NLD
   - 未知102
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪DE_23|1.8MB/s
-  - '🇳🇱 荷兰 | NLD #2'
-  - 🇳🇱 荷兰 | NLD
   - 未知102
 rules:
 - MATCH,SELECT

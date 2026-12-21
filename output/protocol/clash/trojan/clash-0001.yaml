@@ -24,21 +24,6 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
 - type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  name: 🇩🇪DE_5|1.4MB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  udp: true
-  sni: hk.catxstar.com
-- type: trojan
-  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
-  name: 台湾1|@ripaojiedian
-  server: zhilegelian444.bpca2026.top
-  port: 443
-  udp: true
-  sni: zhilegelian444.bpca2026.top
-  skip-cert-verify: true
-- type: trojan
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
   name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
   server: 159.69.25.32
@@ -51,6 +36,30 @@ proxies:
     path: /tr/xgIpW572ghv1vWk0aW9?ed=2560
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 台湾1|@ripaojiedian
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- type: trojan
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  name: 香港1|@ripaojiedian
+  server: f01.fzvip1.com
+  port: 27120
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
+  name: 韩国|@ripaojiedian
+  server: f01.fzvip1.com
+  port: 27190
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
   name: 🇲🇾[www.v2nodes.com] trojan-MY-...
@@ -65,18 +74,20 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - 🇩🇪DE_5|1.4MB/s
-  - 台湾1|@ripaojiedian
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 台湾1|@ripaojiedian
+  - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
-  - 🇩🇪DE_5|1.4MB/s
-  - 台湾1|@ripaojiedian
   - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - 台湾1|@ripaojiedian
+  - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 rules:
 - MATCH,SELECT

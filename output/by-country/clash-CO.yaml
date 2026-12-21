@@ -16,8 +16,19 @@ proxies:
   cipher: auto
   network: tcp
   name: 🇨🇴 哥伦比亚 | COL
-  server: 78.105.114.15
-  port: 11371
+  server: 78.105.114.8
+  port: 1270
+  udp: true
+  tls: true
+  servername: 78.105.114.8
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇨🇴 哥伦比亚 | COL
+  server: 78.105.114.8
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇴 哥伦比亚 | COL
+  - 🇨🇴 哥伦比亚 | COL
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇨🇴 哥伦比亚 | COL
   - 🇨🇴 哥伦比亚 | COL
 rules:
 - MATCH,SELECT

@@ -28,21 +28,21 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇲🇽MX_1|1.4MB/s
-  server: 151.242.20.15
-  port: 11371
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇲🇽 墨西哥 | MEX #1'
+  server: 151.242.20.34
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇲🇽 墨西哥 | MEX
-  server: 151.242.20.7
+  server: 151.242.20.34
   port: 52014
   udp: true
   flow: xtls-rprx-vision
@@ -68,7 +68,7 @@ proxy-groups:
   proxies:
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇲🇽 墨西哥 | MEX #2'
-  - 🇲🇽MX_1|1.4MB/s
+  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽MX-151.242.20.36-0166
 - name: SELECT
@@ -77,7 +77,7 @@ proxy-groups:
   - AUTO
   - '🇲🇽 墨西哥 | MEX #1'
   - '🇲🇽 墨西哥 | MEX #2'
-  - 🇲🇽MX_1|1.4MB/s
+  - '🇲🇽 墨西哥 | MEX #1'
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽MX-151.242.20.36-0166
 rules:
