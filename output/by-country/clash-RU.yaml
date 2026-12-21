@@ -25,6 +25,51 @@ proxies:
     path: /api/v1/gpu-stream/socket
     headers:
       Host: renderer-stream-2-62.mirra.now
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知111
+  server: 194.226.142.120
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+- type: vless
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  name: 🇩🇪 德国 | DEU
+  server: 79.174.92.101
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: wh.ducksapi.com
+  client-fingerprint: firefox
+- type: vless
+  uuid: 385be406-5896-48fc-ad87-9db8da9a0e71
+  name: '🇩🇪 德国 | DEU #3'
+  server: 79.174.92.101
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: wh.ducksapi.com
+  client-fingerprint: firefox
+- type: vless
+  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 82.147.74.6
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-3.musicboss.eu
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -32,10 +77,18 @@ proxy-groups:
   interval: 300
   proxies:
   - 未知102
+  - 未知111
+  - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #3'
+  - '🇷🇺 俄罗斯 | RUS #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知102
+  - 未知111
+  - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #3'
+  - '🇷🇺 俄罗斯 | RUS #1'
 rules:
 - MATCH,SELECT

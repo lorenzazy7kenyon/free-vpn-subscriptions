@@ -11,25 +11,27 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 01c3e638-85d9-4907-a7cc-9c951a98d255
+  uuid: 2dd46701-dc47-5cad-997e-0a770090b178
   alterId: 0
   cipher: auto
-  network: tcp
-  name: 未知93
-  server: 206.1.101.206
-  port: 8080
+  network: ws
+  name: 未知106
+  server: 153.52.92.43
+  port: 443
   udp: true
+  ws-opts:
+    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知93
+  - 未知106
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知93
+  - 未知106
 rules:
 - MATCH,SELECT

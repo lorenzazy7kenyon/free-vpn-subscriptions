@@ -24,6 +24,31 @@ proxies:
   server: 152.233.3.33
   port: 19999
   udp: true
+- type: vless
+  uuid: 7979c208-d24f-4ec5-ba15-a2ff19501cf4
+  name: 🇲🇾 马来西亚 | MYS
+  server: 104.233.251.173
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: v9ps4FHYtHJtJTYOdiNHhtUvllNkLVLKOnGidDvvlh4
+    short-id: 8bf0455972fa9141
+- type: vless
+  uuid: 7979c208-d24f-4ec5-ba15-a2ff19501cf4
+  name: '🇲🇾 马来西亚 | MYS #1'
+  server: 104.233.251.173
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -32,11 +57,15 @@ proxy-groups:
   proxies:
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - 🇲🇾 马来西亚 | MYS
+  - '🇲🇾 马来西亚 | MYS #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - 🇲🇾 马来西亚 | MYS
+  - '🇲🇾 马来西亚 | MYS #1'
 rules:
 - MATCH,SELECT

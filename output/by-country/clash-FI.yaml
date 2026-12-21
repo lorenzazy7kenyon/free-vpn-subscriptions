@@ -10,13 +10,32 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  server: 213.176.92.148
-  port: 40647
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知123
+  server: 91.217.76.237
+  port: 443
   udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇩🇪 德国 | DEU
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: 107.149.35.17
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -24,10 +43,41 @@ proxies:
   server: 107.149.35.18
   port: 19999
   udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇩🇪 德国 | DEU
+  server: 107.149.35.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  server: 213.176.92.148
+  port: 40647
+  udp: true
 - type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  name: 🇳🇱NL_3|1.4MB/s
-  server: 164.5.225.144
+  name: 🇳🇱 荷兰 | NLD
+  server: 164.5.225.125
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: 9e1s10bsHZ6Vj7yNyMOvwi0M-94A8REhBIOke_zJFRY
+    short-id: e1fe01eaac657173
+- type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  name: '🇳🇱 荷兰 | NLD #4'
+  server: 164.5.225.125
   port: 443
   udp: true
   network: tcp
@@ -49,17 +99,25 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 未知123
+  - 🇩🇪 德国 | DEU
   - 🇫🇮[www.v2nodes.com] ss-FI-1625...
-  - 🇳🇱NL_3|1.4MB/s
+  - 🇩🇪 德国 | DEU
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 🇳🇱 荷兰 | NLD
+  - '🇳🇱 荷兰 | NLD #4'
   - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 未知123
+  - 🇩🇪 德国 | DEU
   - 🇫🇮[www.v2nodes.com] ss-FI-1625...
-  - 🇳🇱NL_3|1.4MB/s
+  - 🇩🇪 德国 | DEU
+  - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - 🇳🇱 荷兰 | NLD
+  - '🇳🇱 荷兰 | NLD #4'
   - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT

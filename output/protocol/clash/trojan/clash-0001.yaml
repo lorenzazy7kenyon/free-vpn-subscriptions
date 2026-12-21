@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  name: '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   server: www.wto.org
   port: 8443
   udp: true
@@ -44,22 +44,8 @@ proxies:
   ws-opts:
     path: /tr/K6yFgCX8e93ySqOO4K?ed=2560
 - type: trojan
-  password: ca71cf46-cebd-42f1-8c1f-42f60dac6246
-  name: 未知80 2.5MB/s
-  server: sclass-c2.catcat321.com
-  port: 20003
-  udp: true
-  sni: hk.catxstar.com
-- type: trojan
-  password: UX82473651
-  name: 🇯🇵JP-94.177.131.173-5802
-  server: logical-kodiak.otter826.click
-  port: 443
-  udp: true
-  sni: logical-kodiak.otter826.click
-- type: trojan
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   server: 159.69.25.32
   port: 2053
   udp: true
@@ -71,6 +57,21 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
 - type: trojan
+  password: UX82473651
+  name: 🇯🇵JP-94.177.131.173-5802
+  server: logical-kodiak.otter826.click
+  port: 443
+  udp: true
+  sni: logical-kodiak.otter826.click
+- type: trojan
+  password: 28e80a5f-3e1d-4943-b6fe-066dfb0849c0
+  name: '🇯🇵 日本 | JPN #1'
+  server: aws-jp02v4.52pokemon66.cc
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
+- type: trojan
   password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
   name: 台湾1|@ripaojiedian
   server: zhilegelian444.bpca2026.top
@@ -80,17 +81,17 @@ proxies:
   skip-cert-verify: true
 - type: trojan
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  name: 韩国|@ripaojiedian
+  name: 香港1|@ripaojiedian
   server: f01.fzvip1.com
-  port: 27190
+  port: 27120
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
 - type: trojan
   password: 5a7a23b9-0699-4bd6-b558-cc57fe3f8ed4
-  name: 香港1|@ripaojiedian
+  name: 韩国|@ripaojiedian
   server: f01.fzvip1.com
-  port: 27120
+  port: 27190
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
@@ -107,29 +108,29 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇺🇸US_10|1.1MB/s
   - 🇳🇱NL_7|1.3MB/s
-  - 未知80 2.5MB/s
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇯🇵JP-94.177.131.173-5802
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - '🇯🇵 日本 | JPN #1'
   - 台湾1|@ripaojiedian
-  - 韩国|@ripaojiedian
   - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇬[www.v2nodes.com] trojan-SG-... #2'
+  - '🇸🇬[www.v2nodes.com] trojan-SG-... #1'
   - 🇺🇸US_10|1.1MB/s
   - 🇳🇱NL_7|1.3MB/s
-  - 未知80 2.5MB/s
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #2'
   - 🇯🇵JP-94.177.131.173-5802
-  - '🇫🇷[www.v2nodes.com] trojan-FR-... #3'
+  - '🇯🇵 日本 | JPN #1'
   - 台湾1|@ripaojiedian
-  - 韩国|@ripaojiedian
   - 香港1|@ripaojiedian
+  - 韩国|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
 rules:
 - MATCH,SELECT

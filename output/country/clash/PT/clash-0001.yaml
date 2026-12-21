@@ -17,6 +17,17 @@ proxies:
   server: 185.231.233.146
   port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇵🇹 葡萄牙 | PRT #1'
+  server: 185.222.203.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +35,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇹[www.v2nodes.com] ss-PT-1625...
+  - '🇵🇹 葡萄牙 | PRT #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇵🇹[www.v2nodes.com] ss-PT-1625...
+  - '🇵🇹 葡萄牙 | PRT #1'
 rules:
 - MATCH,SELECT

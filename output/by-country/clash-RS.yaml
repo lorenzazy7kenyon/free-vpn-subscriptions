@@ -10,20 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇷🇸 塞尔维亚 | SRB
-  server: 87.86.210.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇷🇸 塞尔维亚 | SRB
+  server: 87.86.210.17
+  port: 1270
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: 87.86.210.17
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇷🇸 塞尔维亚 | SRB
+  server: 87.86.210.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -31,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇷🇸 塞尔维亚 | SRB
+  - 🇷🇸 塞尔维亚 | SRB
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇷🇸 塞尔维亚 | SRB
   - 🇷🇸 塞尔维亚 | SRB
 rules:
 - MATCH,SELECT
