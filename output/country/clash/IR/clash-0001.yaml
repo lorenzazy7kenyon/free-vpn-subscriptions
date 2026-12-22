@@ -11,29 +11,41 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知55
-  server: 185.143.234.120
-  port: 80
+  name: 未知116
+  server: 185.143.232.178
+  port: 8080
   udp: true
   ws-opts:
-    path: /graphql
+    path: /s2BSpP6uUOPQ499phpYH87TsXl
     headers:
-      Host: koochehpas.com
+      Host: cdn.tr.one.nemava.com
+- type: vless
+  uuid: a83e7c9c-e72a-4e45-be86-b8f8381689ca
+  name: '🇨🇭 瑞士 | CHE #1'
+  server: 45.159.148.244
+  port: 8080
+  udp: true
+  network: tcp
+  tls: true
+  servername: chsrv.4cdn.de
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知55
+  - 未知116
+  - '🇨🇭 瑞士 | CHE #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知55
+  - 未知116
+  - '🇨🇭 瑞士 | CHE #1'
 rules:
 - MATCH,SELECT

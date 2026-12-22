@@ -32,17 +32,6 @@ proxies:
   client-fingerprint: ios
 - type: vless
   uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  server: 200.165.230.156
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: nordway.superbuba.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
   name: 🇷🇺 俄罗斯 | RUS
   server: 200.165.230.156
   port: 443
@@ -55,6 +44,17 @@ proxies:
   reality-opts:
     public-key: aqhW-AAQ4dYuBAb-gldLxd5s-8inorx4yWc1qVU061Q
     short-id: 4fa44664f6a566d3
+- type: vless
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  name: '🇸🇪 瑞典 | SWE #2'
+  server: 200.165.230.156
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: nordway.superbuba.top
+  client-fingerprint: firefox
 - type: vless
   uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
   name: 🇷🇺RU_1|1.0MB/s
@@ -78,16 +78,6 @@ proxies:
   reality-opts:
     public-key: I-cI3okOx4SiWx96IJOm9T0EZV-MX_7NwZ4DeKS1WDo
     short-id: 0b7a02ad3ef5b4e3
-- type: vless
-  uuid: 891f0db1-7a8c-40b5-9c47-39f540e12c64
-  name: '🇨🇾 塞浦路斯 | CYP #1'
-  server: 45.15.179.54
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bdc5a0t.lt4.h1clayd.click
-  client-fingerprint: chrome
 - type: hysteria2
   password: '1798449136'
   name: 🇷🇺248987 | ⚡️Telegram = t.me/S...
@@ -105,11 +95,10 @@ proxy-groups:
   proxies:
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - 🇳🇱 荷兰 | NLD 5
-  - '🇷🇺 俄罗斯 | RUS #1'
   - 🇷🇺 俄罗斯 | RUS
+  - '🇸🇪 瑞典 | SWE #2'
   - 🇷🇺RU_1|1.0MB/s
   - 🇨🇾 塞浦路斯 | CYP
-  - '🇨🇾 塞浦路斯 | CYP #1'
   - 🇷🇺248987 | ⚡️Telegram = t.me/S...
 - name: SELECT
   type: select
@@ -117,11 +106,10 @@ proxy-groups:
   - AUTO
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - 🇳🇱 荷兰 | NLD 5
-  - '🇷🇺 俄罗斯 | RUS #1'
   - 🇷🇺 俄罗斯 | RUS
+  - '🇸🇪 瑞典 | SWE #2'
   - 🇷🇺RU_1|1.0MB/s
   - 🇨🇾 塞浦路斯 | CYP
-  - '🇨🇾 塞浦路斯 | CYP #1'
   - 🇷🇺248987 | ⚡️Telegram = t.me/S...
 rules:
 - MATCH,SELECT

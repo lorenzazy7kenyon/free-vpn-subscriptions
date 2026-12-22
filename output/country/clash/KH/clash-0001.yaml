@@ -10,28 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 6db6b948-655f-4f68-a9e7-865050e05b31
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 93.152.215.172
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇰🇭 柬埔寨 | KHM
+  server: 164.37.216.17
+  port: 1270
+  udp: true
   tls: true
-  servername: 93.152.215.172
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱 荷兰 | NLD #1'
+  - 🇰🇭 柬埔寨 | KHM
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱 荷兰 | NLD #1'
+  - 🇰🇭 柬埔寨 | KHM
 rules:
 - MATCH,SELECT

@@ -22,7 +22,18 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 🇭🇷 HR_119
+  name: 🇭🇷 HR_81
+  server: 82.47.142.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇭🇷 HR_82
   server: 82.47.142.8
   port: 1270
   udp: true
@@ -46,14 +57,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇭🇷[www.v2nodes.com] ss-HR-1625...
-  - 🇭🇷 HR_119
+  - 🇭🇷 HR_81
+  - 🇭🇷 HR_82
   - 🇭🇷 HR_119
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇭🇷[www.v2nodes.com] ss-HR-1625...
-  - 🇭🇷 HR_119
+  - 🇭🇷 HR_81
+  - 🇭🇷 HR_82
   - 🇭🇷 HR_119
 rules:
 - MATCH,SELECT

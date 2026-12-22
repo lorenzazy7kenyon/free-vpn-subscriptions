@@ -10,20 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  server: 158.173.142.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 新加坡3|@ripaojiedian
-  server: 158.173.142.209
-  port: 19999
-  udp: true
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 新加坡4|@ripaojiedian
@@ -38,8 +24,15 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #20'
-  server: 149.88.106.74
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  server: 149.88.107.74
   port: 19999
   udp: true
 - type: ss
@@ -52,8 +45,22 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  server: 149.88.107.74
+  name: 新加坡3|@ripaojiedian
+  server: 158.173.142.209
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
+  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
+  server: 163.128.98.245
+  port: 443
+  udp: true
+  network: tcp
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #20'
+  server: 149.88.106.74
   port: 19999
   udp: true
 - type: vmess
@@ -68,6 +75,13 @@ proxies:
   tls: true
   servername: xmfhlpy.com
 - type: vless
+  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
+  name: '🏳[www.v2nodes.com] vless- #3'
+  server: 163.128.99.186
+  port: 443
+  udp: true
+  network: tcp
+- type: vless
   uuid: 6b9aec02-7ea9-4760-bbfa-738341571e01
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   server: 66.90.116.135
@@ -78,20 +92,6 @@ proxies:
   tls: true
   servername: www.apple.com
   client-fingerprint: safari
-- type: vless
-  uuid: 999ccd5a-7f5d-4cd2-8686-176bb0dc507b
-  name: 🇸🇬[www.v2nodes.com] vless-SG-1...
-  server: 163.128.98.245
-  port: 443
-  udp: true
-  network: tcp
-- type: vless
-  uuid: 08e8f802-15b1-4874-8ed5-724a869a359e
-  name: '🏳[www.v2nodes.com] vless- #3'
-  server: 163.128.99.186
-  port: 443
-  udp: true
-  network: tcp
 - type: vless
   uuid: ca678d26-5435-4d13-b378-06c4c3b070ff
   name: '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
@@ -112,32 +112,32 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  - 新加坡3|@ripaojiedian
   - 新加坡4|@ripaojiedian
-  - '🏳[www.v2nodes.com] ss- #20'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬 新加坡|@ripaojiedian
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 新加坡3|@ripaojiedian
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🏳[www.v2nodes.com] ss- #20'
+  - 🇸🇬 新加坡|@ripaojiedian
   - '🏳[www.v2nodes.com] vless- #3'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   - '@OutlineReleasedKey #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
-  - 新加坡3|@ripaojiedian
   - 新加坡4|@ripaojiedian
-  - '🏳[www.v2nodes.com] ss- #20'
-  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
   - 🇸🇬[www.v2nodes.com] ss-SG-1615...
-  - 🇸🇬 新加坡|@ripaojiedian
-  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 新加坡3|@ripaojiedian
   - 🇸🇬[www.v2nodes.com] vless-SG-1...
+  - '🏳[www.v2nodes.com] ss- #20'
+  - 🇸🇬 新加坡|@ripaojiedian
   - '🏳[www.v2nodes.com] vless- #3'
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - '🇸🇬[www.v2nodes.com] vless-SG-1... #2'
   - '@OutlineReleasedKey #2'
 rules:
