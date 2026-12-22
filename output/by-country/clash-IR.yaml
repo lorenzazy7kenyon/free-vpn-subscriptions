@@ -11,29 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  uuid: 323680fe-e1f0-4724-9d27-2edbab4f1720
   alterId: 0
   cipher: auto
-  network: ws
-  name: 未知72
-  server: 185.143.234.120
-  port: 80
+  network: tcp
+  name: 🇩🇪 德国 | DEU
+  server: 185.83.181.133
+  port: 46180
   udp: true
-  ws-opts:
-    path: /graphql
-    headers:
-      Host: koochehpas.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知72
+  - 🇩🇪 德国 | DEU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知72
+  - 🇩🇪 德国 | DEU
 rules:
 - MATCH,SELECT

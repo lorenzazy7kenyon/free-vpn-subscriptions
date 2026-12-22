@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
-  server: 178.95.224.9
-  port: 19999
-  udp: true
 - type: vmess
   uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
   alterId: 0
@@ -43,16 +36,13 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: safari
-- type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
-  server: 212.2.39.52
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  server: 178.95.224.9
+  port: 19999
   udp: true
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -66,19 +56,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 未知5
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 未知5
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
-  - 🇳🇱[www.v2nodes.com] vless-NL-1...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT
