@@ -10,17 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇷🇴 罗马尼亚 | ROU
-  server: 172.111.130.15
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: vless
   uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
   name: 🇷🇴[www.v2nodes.com] vless-RO-1...
@@ -38,13 +27,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇴 罗马尼亚 | ROU
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇷🇴 罗马尼亚 | ROU
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
 rules:
 - MATCH,SELECT

@@ -11,27 +11,27 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 2dd46701-dc47-5cad-997e-0a770090b178
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
-  network: ws
-  name: 未知106
-  server: 153.52.92.43
-  port: 443
+  network: tcp
+  name: 未知69
+  server: 168.222.66.15
+  port: 11371
   udp: true
-  ws-opts:
-    path: /
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知106
+  - 未知69
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知106
+  - 未知69
 rules:
 - MATCH,SELECT

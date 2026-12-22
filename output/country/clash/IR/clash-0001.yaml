@@ -11,62 +11,29 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 323680fe-e1f0-4724-9d27-2edbab4f1720
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇩🇪 德国 | DEU
-  server: 185.83.181.133
-  port: 46180
-  udp: true
-- type: vmess
-  uuid: 323680fe-e1f0-4724-9d27-2edbab4f1720
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇩🇪 德国 | DEU 7
-  server: 185.83.181.133
-  port: 46180
-  udp: true
-- type: vmess
-  uuid: 8f76fe01-95fa-4903-84e5-a9fdf5dcb435
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知28
-  server: 94.183.154.233
-  port: 1070
-  udp: true
-- type: vmess
-  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知99
-  server: 37.202.229.101
-  port: 8880
+  name: 未知55
+  server: 185.143.234.120
+  port: 80
   udp: true
   ws-opts:
-    path: /
+    path: /graphql
     headers:
-      Host: 37.202.229.101
+      Host: koochehpas.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU
-  - 🇩🇪 德国 | DEU 7
-  - 未知28
-  - 未知99
+  - 未知55
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU
-  - 🇩🇪 德国 | DEU 7
-  - 未知28
-  - 未知99
+  - 未知55
 rules:
 - MATCH,SELECT
