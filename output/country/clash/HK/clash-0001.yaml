@@ -12,27 +12,45 @@ dns:
 proxies:
 - type: vless
   uuid: adac6223-170c-4f1c-8f52-88e5b4020673
-  name: 🇭🇰 香港 | HKG
+  name: '🇭🇰 香港 | HKG #2'
   server: 156.245.236.104
   port: 59317
   udp: true
   network: ws
   ws-opts:
     path: /adac6223
-- type: vless
-  uuid: 4bd3a280-1bc2-4999-909a-cac3ea556f32
-  name: 🇭🇰 香港 | HKG
-  server: 191.223.39.194
-  port: 443
+- type: trojan
+  password: 3d450416-477c-4bbe-b161-8c21da04b9e4
+  name: '🇧🇷 巴西 | BRA #1'
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: e9f9014a-5c7e-4110-92bf-3823df3d1398
+  name: '🇺🇦 乌克兰 | UKR #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
+  name: '🇳🇬 尼日利亚 | NGA #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+  name: '🇹🇷 土耳其 | TUR #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - type: vless
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   name: 🇭🇰 香港 | HKG
@@ -47,6 +65,55 @@ proxies:
   reality-opts:
     public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
     short-id: 0bf55f64
+- type: ss
+  cipher: aes-256-gcm
+  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
+  name: '🏳[www.v2nodes.com] ss- #2'
+  server: 47.242.116.137
+  port: 10612
+  udp: true
+- type: trojan
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  name: '🇮🇹 意大利 | ITA #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: vless
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: '🇭🇰 香港 | HKG #5'
+  server: 8.217.1.203
+  port: 8443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.apple.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: f23bb427c1f94373876c2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: HK
+  server: 47.243.80.106
+  port: 443
+  udp: true
+  tls: true
+  servername: wwafj5LHl6bI8aU9.v.3dns.vip
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: wwafj5LHl6bI8aU9.v.3dns.vip
+- type: trojan
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  name: '🇵🇱 波兰 | POL #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - type: vless
   uuid: 160f4020-4f32-4f6f-9d69-f45cd0089d49
   name: 香港2|@ripaojiedian
@@ -58,32 +125,9 @@ proxies:
   tls: true
   servername: www.17173.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: DdJqjGAQ8QZzgSOn4rU/KG3zsNm+SVrDE3wMWxVlHt8=
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  server: 47.242.116.137
-  port: 10612
-  udp: true
-- type: trojan
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  name: 🇹🇷 土耳其 | TUR
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 51e239a4-cd00-4a0a-b4db-d9ba72786f2a
-  name: 🇳🇬 尼日利亚 | NGA
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - type: trojan
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  name: 🇳🇴 挪威 | NOR
+  name: '🇳🇴 挪威 | NOR #1'
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -96,6 +140,41 @@ proxies:
   server: 151.247.44.9
   port: 19999
   udp: true
+- type: vless
+  uuid: 4bd3a280-1bc2-4999-909a-cac3ea556f32
+  name: '🇭🇰 香港 | HKG #1'
+  server: 191.223.39.194
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: trojan
+  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
+  name: '🇮🇳 印度 | IND #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  name: '🇭🇰 香港 | HKG #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  name: '🇫🇷 法国 | FRA #1'
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
@@ -109,29 +188,47 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇭🇰 香港 | HKG #2'
+  - '🇧🇷 巴西 | BRA #1'
+  - '🇺🇦 乌克兰 | UKR #1'
+  - '🇳🇬 尼日利亚 | NGA #1'
+  - '🇹🇷 土耳其 | TUR #1'
   - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
+  - '🏳[www.v2nodes.com] ss- #2'
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇭🇰 香港 | HKG #5'
+  - HK
+  - '🇵🇱 波兰 | POL #1'
   - 香港2|@ripaojiedian
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  - 🇹🇷 土耳其 | TUR
-  - 🇳🇬 尼日利亚 | NGA
-  - 🇳🇴 挪威 | NOR
+  - '🇳🇴 挪威 | NOR #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - '🇭🇰 香港 | HKG #1'
+  - '🇮🇳 印度 | IND #1'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇫🇷 法国 | FRA #1'
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇭🇰 香港 | HKG #2'
+  - '🇧🇷 巴西 | BRA #1'
+  - '🇺🇦 乌克兰 | UKR #1'
+  - '🇳🇬 尼日利亚 | NGA #1'
+  - '🇹🇷 土耳其 | TUR #1'
   - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
-  - 🇭🇰 香港 | HKG
+  - '🏳[www.v2nodes.com] ss- #2'
+  - '🇮🇹 意大利 | ITA #1'
+  - '🇭🇰 香港 | HKG #5'
+  - HK
+  - '🇵🇱 波兰 | POL #1'
   - 香港2|@ripaojiedian
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
-  - 🇹🇷 土耳其 | TUR
-  - 🇳🇬 尼日利亚 | NGA
-  - 🇳🇴 挪威 | NOR
+  - '🇳🇴 挪威 | NOR #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - '🇭🇰 香港 | HKG #1'
+  - '🇮🇳 印度 | IND #1'
+  - '🇭🇰 香港 | HKG #1'
+  - '🇫🇷 法国 | FRA #1'
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
 rules:
 - MATCH,SELECT

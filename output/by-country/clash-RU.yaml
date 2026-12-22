@@ -11,6 +11,37 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
+  name: 🇳🇱 荷兰 | NLD 2
+  server: 189.74.114.126
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: portal.noordeno.space
+  client-fingerprint: ios
+- type: vless
+  uuid: 5dd0841a-7668-4e0a-a46e-1151032f4ae6
+  name: 🇸🇪 瑞典 | SWE 2
+  server: 176.108.240.151
+  port: 9871
+  udp: true
+  network: grpc
+  tls: true
+  servername: lamoda.ru
+  client-fingerprint: qq
+- type: vless
+  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
+  name: '🇸🇪 瑞典 | SWE #2'
+  server: 200.165.230.156
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: nordway.superbuba.top
+  client-fingerprint: firefox
+- type: vless
   uuid: 5dd0841a-7668-4e0a-a46e-1151032f4ae6
   name: 🇸🇪 瑞典 | SWE
   server: 176.108.240.151
@@ -23,39 +54,9 @@ proxies:
   reality-opts:
     public-key: Dfgu8Ey0M8Hz4gXGZAwQ3H9jLt2HByVsjAOTWiuKDB0
     short-id: aa
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知102
-  server: 2.27.54.132
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知111
-  server: 194.226.142.120
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: vless
   uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
-  name: '🇷🇺 俄罗斯 | RUS #1'
+  name: 🇷🇺RU_1|1.0MB/s
   server: 82.147.74.6
   port: 443
   udp: true
@@ -69,17 +70,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇳🇱 荷兰 | NLD 2
+  - 🇸🇪 瑞典 | SWE 2
+  - '🇸🇪 瑞典 | SWE #2'
   - 🇸🇪 瑞典 | SWE
-  - 未知102
-  - 未知111
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - 🇷🇺RU_1|1.0MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇳🇱 荷兰 | NLD 2
+  - 🇸🇪 瑞典 | SWE 2
+  - '🇸🇪 瑞典 | SWE #2'
   - 🇸🇪 瑞典 | SWE
-  - 未知102
-  - 未知111
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - 🇷🇺RU_1|1.0MB/s
 rules:
 - MATCH,SELECT

@@ -21,6 +21,17 @@ proxies:
   udp: true
   tls: true
   servername: 82.47.179.17
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇬🇷 希腊 | GRC
+  server: 82.47.179.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇷 希腊 | GRC
+  - 🇬🇷 希腊 | GRC
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇬🇷 希腊 | GRC
   - 🇬🇷 希腊 | GRC
 rules:
 - MATCH,SELECT

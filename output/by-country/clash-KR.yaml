@@ -30,6 +30,13 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  server: 115.161.136.145
+  port: 10099
+  udp: true
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: '🇰🇷 韩国 | KOR #1'
@@ -46,6 +53,7 @@ proxy-groups:
   proxies:
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
@@ -53,6 +61,7 @@ proxy-groups:
   - AUTO
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT
