@@ -21,17 +21,20 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇧🇪 比利时 | BEL
-  server: 82.152.192.217
-  port: 1270
+  server: 82.152.192.37
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: '🇧🇪 比利时 | BEL #2'
@@ -43,6 +46,20 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇧🇪 比利时 | BEL
+  server: 82.152.192.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -52,6 +69,7 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #3'
   - 🇧🇪 比利时 | BEL
   - '🇧🇪 比利时 | BEL #2'
+  - 🇧🇪 比利时 | BEL
 - name: SELECT
   type: select
   proxies:
@@ -59,5 +77,6 @@ proxy-groups:
   - '🇧🇪 比利时 | BEL #3'
   - 🇧🇪 比利时 | BEL
   - '🇧🇪 比利时 | BEL #2'
+  - 🇧🇪 比利时 | BEL
 rules:
 - MATCH,SELECT

@@ -11,11 +11,24 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: f491cbe4-7548-446c-8d3e-64008e3b1325
+  alterId: 0
+  cipher: none
+  network: ws
+  name: 未知42
+  server: 45.131.208.228
+  port: 80
+  udp: true
+  ws-opts:
+    path: /vmess
+    headers:
+      Host: dl3.127.0.0.1.control.控制.kонтроль.cводкаhовостей.農達懲罰.wonkacapitano.buzz.
+- type: vmess
   uuid: 9ac947aa-de86-41c3-9a60-4c061c7c95f0
   alterId: 0
   cipher: none
   network: ws
-  name: 未知92
+  name: 未知140
   server: 45.131.209.253
   port: 80
   udp: true
@@ -29,11 +42,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知92
+  - 未知42
+  - 未知140
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知92
+  - 未知42
+  - 未知140
 rules:
 - MATCH,SELECT
