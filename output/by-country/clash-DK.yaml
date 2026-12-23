@@ -11,13 +11,28 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知34
+  server: 193.181.212.81
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+- type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知136
-  server: 149.88.109.2
-  port: 1270
+  name: 未知51
+  server: 31.77.118.6
+  port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -27,11 +42,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知136
+  - 未知34
+  - 未知51
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知136
+  - 未知34
+  - 未知51
 rules:
 - MATCH,SELECT

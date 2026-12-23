@@ -14,14 +14,21 @@ proxies:
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  server: 198.244.202.215
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #8'
   server: 198.244.201.129
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  server: 198.244.202.215
+  name: '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
+  server: 151.241.19.29
   port: 19999
   udp: true
 - type: ss
@@ -53,16 +60,9 @@ proxies:
   tls: true
   servername: anytype.io
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  server: 151.241.19.29
-  port: 19999
-  udp: true
 - type: vless
   uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
-  name: 🇩🇪[www.v2nodes.com] vless-DE-1...
+  name: '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
   server: 170.62.194.101
   port: 443
   udp: true
@@ -71,6 +71,17 @@ proxies:
   tls: true
   servername: anytype.io
   client-fingerprint: firefox
+- type: vless
+  uuid: e9a26cdb-9557-4575-971b-49ce16f905ac
+  name: '🇹🇭 泰国 | THA #1'
+  server: 170.62.194.104
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: anytype.io
+  client-fingerprint: chrome
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
@@ -78,6 +89,22 @@ proxies:
   server: 102.37.156.224
   port: 443
   udp: true
+- type: hysteria2
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.e5446957-71ee-478e-b1df-093bdafd745c.1.aL0lzy9ER02Il93lYUK6Jhn-Blqhaqegza3uKNHBOhs
+  name: 🇺🇸 美国 | USA 7
+  server: 38.244.10.105
+  port: 443
+  udp: true
+  sni: 38.244.10.105
+  skip-cert-verify: true
+- type: hysteria2
+  password: ng1.9d4b44e9-25ab-4560-861e-e7941945697c.ceae1b61-8a6d-4d73-b15e-ac15d1915f6b.1.-D2FsdEBmF0RRZJ4rACW3BQacYScJHmfc9Gv3J_RlXs
+  name: 🇯🇵 日本 | JPN
+  server: 199.30.91.45
+  port: 443
+  udp: true
+  sni: 199.30.91.45
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -85,24 +112,30 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '🏳[www.v2nodes.com] ss- #8'
+  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - 🇩🇪DE_5|4.3MB/s
   - 🇩🇪DE_6|2.7MB/s
-  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '🇹🇭 泰国 | THA #1'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 🇺🇸 美国 | USA 7
+  - 🇯🇵 日本 | JPN
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - '🏳[www.v2nodes.com] ss- #8'
+  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
   - 🇳🇱[www.v2nodes.com] ss-NL-1614...
   - 🇩🇪DE_5|4.3MB/s
   - 🇩🇪DE_6|2.7MB/s
-  - '🇳🇱[www.v2nodes.com] ss-NL-1614... #1'
-  - 🇩🇪[www.v2nodes.com] vless-DE-1...
+  - '🇩🇪[www.v2nodes.com] vless-DE-1... #2'
+  - '🇹🇭 泰国 | THA #1'
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 🇺🇸 美国 | USA 7
+  - 🇯🇵 日本 | JPN
 rules:
 - MATCH,SELECT

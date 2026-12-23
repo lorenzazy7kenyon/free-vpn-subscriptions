@@ -10,26 +10,18 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知120
-  server: 34.175.202.195
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇪🇸[www.v2nodes.com] ss-ES-1626...
   server: 93.177.115.72
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
+  server: 93.177.115.63
   port: 19999
   udp: true
 - type: ss
@@ -49,13 +41,6 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
-  server: 93.177.115.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   server: 93.177.115.81
   port: 19999
@@ -63,16 +48,9 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
-  server: 93.177.115.63
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
+  server: 93.177.115.9
   port: 19999
-  udp: true
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  server: 108.181.121.170
-  port: 443
   udp: true
 - type: ss
   cipher: aes-256-gcm
@@ -82,11 +60,11 @@ proxies:
   port: 19999
   udp: true
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇪🇸ES-93.177.115.90-5386
-  server: 93.177.115.90
-  port: 19999
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  server: 108.181.121.170
+  port: 443
   udp: true
 proxy-groups:
 - name: AUTO
@@ -94,29 +72,25 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知120
   - 🇪🇸[www.v2nodes.com] ss-ES-1626...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
-  - 🇪🇸ES-93.177.115.90-5386
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知120
   - 🇪🇸[www.v2nodes.com] ss-ES-1626...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
-  - 🇪🇸ES-93.177.115.90-5386
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 rules:
 - MATCH,SELECT

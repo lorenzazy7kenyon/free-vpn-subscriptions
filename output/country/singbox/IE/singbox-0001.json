@@ -1,23 +1,34 @@
 {
   "outbounds": [
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "151.245.149.17",
-      "server_port": 1270,
-      "tag": "🇮🇪 爱尔兰 | IRL",
+      "server": "99.80.253.204",
+      "server_port": 443,
+      "tag": "🇮🇪 爱尔兰 | IRL #1",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "xmfhlpy.com"
+        "server_name": "aws59-8a46.ir-learn.com"
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "transport": {
+        "path": "/Cpanel/Api/Logs/key=93oaeyj82gnu3lseylb0alyufcqsxq6c3rvq4nqa7d5h5uko9ghqlyxfce24opagfp=chrome",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "8fc5c745-cc94-42f1-b162-9e8c58701ec7"
+    },
+    {
+      "method": "2022-blake3-chacha20-poly1305",
+      "password": "kmq6zlsEyoXAkqLs2SzKL71SljY2ZKNbdAs/th+y3io=",
+      "server": "108.133.99.62",
+      "server_port": 443,
+      "tag": "🇩🇪 德国 | DEU #8",
+      "type": "ss"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇮🇪 爱尔兰 | IRL"
+        "🇮🇪 爱尔兰 | IRL #1",
+        "🇩🇪 德国 | DEU #8"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -26,7 +37,8 @@
     {
       "outbounds": [
         "auto",
-        "🇮🇪 爱尔兰 | IRL"
+        "🇮🇪 爱尔兰 | IRL #1",
+        "🇩🇪 德国 | DEU #8"
       ],
       "tag": "select",
       "type": "selector"

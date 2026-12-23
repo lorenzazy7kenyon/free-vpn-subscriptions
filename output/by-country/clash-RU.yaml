@@ -11,6 +11,17 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇺🇸 美国 | USA #4'
+  server: 45.128.131.24
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: blueridgelink.top
+  client-fingerprint: firefox
+- type: vless
   uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
   name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   server: 189.74.114.126
@@ -22,17 +33,6 @@ proxies:
   client-fingerprint: ios
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇦🇹 奥地利 | AUT #1'
-  server: 189.74.115.10
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api.erlenwiese.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇨🇿 捷克 | CZE
   server: 189.74.118.19
   port: 443
@@ -40,49 +40,6 @@ proxies:
   network: grpc
   tls: true
   servername: api.visteno.site
-  client-fingerprint: chrome
-- type: vless
-  uuid: e15cf973-ea3f-4414-8872-47e886354356
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 48.102.218.208
-  port: 2086
-  udp: true
-  network: xhttp
-  tls: true
-  servername: www.abb.com
-  client-fingerprint: ios
-  reality-opts:
-    public-key: JFs_ZCfxsdAEyOk86u0eGaPwqZYOTnKsejirT5oxA3E
-    short-id: 9a4c71e82b50d36f
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
-- type: vless
-  uuid: e15cf973-ea3f-4414-8872-47e886354356
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  server: 48.102.218.208
-  port: 2086
-  udp: true
-  network: tcp
-  tls: true
-  servername: www.abb.com
-  client-fingerprint: ios
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
@@ -99,24 +56,86 @@ proxies:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
     short-id: a8
 - type: vless
-  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
-  name: 🇷🇺RU_1|1.0MB/s
-  server: 82.147.74.6
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇦🇹 奥地利 | AUT #1'
+  server: 189.74.115.10
   port: 443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: cdn-3.musicboss.eu
+  servername: api.erlenwiese.top
+  client-fingerprint: firefox
+- type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇵🇱 波兰 | POL #4'
+  server: 189.74.116.82
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: vistulacdn.top
+  client-fingerprint: firefox
+- type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: 🇳🇱 荷兰 | NLD
+  server: 201.34.142.108
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
-  name: '🇬🇧 英国 | GBR #2'
-  server: 2.56.178.236
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: '🇷🇺 俄罗斯 | RUS #2'
+  server: 201.34.142.108
   port: 443
   udp: true
   network: tcp
   tls: true
-  servername: coveo.com
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+- type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知119
+  server: 37.220.161.249
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-129.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+- type: vmess
+  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知13
+  server: 194.226.142.120
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-62.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-62.mirra.now
+- type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  name: '🇩🇪 德国 | DEU #2'
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  network: tcp
+  tls: true
+  servername: aws.amazon.com
   client-fingerprint: firefox
 - type: vless
   uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
@@ -131,13 +150,37 @@ proxies:
   reality-opts:
     public-key: mlguasfrierTwG3SeIz6Jnn9FR78FxFEJI_3GGlxQQ4
     short-id: c14c927f
+- type: vless
+  uuid: e15cf973-ea3f-4414-8872-47e886354356
+  name: 🇷🇺 俄罗斯 | RUS
+  server: 48.102.218.208
+  port: 2086
+  udp: true
+  network: xhttp
+  tls: true
+  servername: www.abb.com
+  client-fingerprint: ios
+  reality-opts:
+    public-key: JFs_ZCfxsdAEyOk86u0eGaPwqZYOTnKsejirT5oxA3E
+    short-id: 9a4c71e82b50d36f
+- type: vless
+  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
+  name: 🇷🇺RU_1|1.0MB/s
+  server: 82.147.74.6
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: cdn-3.musicboss.eu
+  client-fingerprint: chrome
 - type: hysteria2
   password: '1798449136'
-  name: '@V2rayNPVTConfig'
+  name: '@meliproxyy'
   server: 84.38.185.57
   port: 443
   udp: true
   sni: us3.lumacache.com
+  skip-cert-verify: true
   obfs: salamander
   obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
 proxy-groups:
@@ -146,33 +189,39 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇺🇸 美国 | USA #4'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🇦🇹 奥地利 | AUT #1'
   - 🇨🇿 捷克 | CZE
-  - 🇷🇺 俄罗斯 | RUS
-  - '🇳🇱 荷兰 | NLD #1'
-  - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇳🇱 荷兰 | NLD
   - 🇦🇹 奥地利 | AUT
-  - 🇷🇺RU_1|1.0MB/s
-  - '🇬🇧 英国 | GBR #2'
+  - '🇦🇹 奥地利 | AUT #1'
+  - '🇵🇱 波兰 | POL #4'
+  - 🇳🇱 荷兰 | NLD
+  - '🇷🇺 俄罗斯 | RUS #2'
+  - 未知119
+  - 未知13
+  - '🇩🇪 德国 | DEU #2'
   - 🇬🇧 英国 | GBR
-  - '@V2rayNPVTConfig'
+  - 🇷🇺 俄罗斯 | RUS
+  - 🇷🇺RU_1|1.0MB/s
+  - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇺🇸 美国 | USA #4'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🇦🇹 奥地利 | AUT #1'
   - 🇨🇿 捷克 | CZE
-  - 🇷🇺 俄罗斯 | RUS
-  - '🇳🇱 荷兰 | NLD #1'
-  - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇳🇱 荷兰 | NLD
   - 🇦🇹 奥地利 | AUT
-  - 🇷🇺RU_1|1.0MB/s
-  - '🇬🇧 英国 | GBR #2'
+  - '🇦🇹 奥地利 | AUT #1'
+  - '🇵🇱 波兰 | POL #4'
+  - 🇳🇱 荷兰 | NLD
+  - '🇷🇺 俄罗斯 | RUS #2'
+  - 未知119
+  - 未知13
+  - '🇩🇪 德国 | DEU #2'
   - 🇬🇧 英国 | GBR
-  - '@V2rayNPVTConfig'
+  - 🇷🇺 俄罗斯 | RUS
+  - 🇷🇺RU_1|1.0MB/s
+  - '@meliproxyy'
 rules:
 - MATCH,SELECT
