@@ -10,37 +10,44 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇬[www.v2nodes.com] ss-BG-1625...
-  server: 82.22.99.9
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇧🇬 保加利亚 | BGR
-  server: 82.22.99.8
-  port: 1270
+  server: 82.22.99.16
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇧🇬 保加利亚 | BGR #1'
+  server: 82.22.99.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇬[www.v2nodes.com] ss-BG-1625...
   - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇧🇬[www.v2nodes.com] ss-BG-1625...
   - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
 rules:
 - MATCH,SELECT

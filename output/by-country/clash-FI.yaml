@@ -18,15 +18,19 @@ proxies:
   port: 40647
   udp: true
 - type: vless
-  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
-  name: 🇳🇱NL_6|1.4MB/s
-  server: 164.5.225.125
-  port: 443
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  name: '🇩🇪 德国 | DEU #12'
+  server: 65.109.210.149
+  port: 8080
   udp: true
   network: tcp
-  tls: true
-  servername: 55661dt.nl9.hopnode.icu
-  client-fingerprint: chrome
+- type: vless
+  uuid: e103ec4c-8ce5-4ba4-b511-cd05008b9249
+  name: 🇩🇪 德国 | DEU
+  server: 65.109.210.149
+  port: 8080
+  udp: true
+  network: http
 - type: vless
   uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
   name: 🇳🇱NL_8|2.1MB/s
@@ -37,14 +41,16 @@ proxies:
   tls: true
   servername: 55661dt.nl9.hopnode.icu
   client-fingerprint: chrome
-- type: hysteria2
-  password: 5ce9b619-d6bb-4681-88cf-7df615bf0c1e
-  name: 🇩🇪 德国 | DEU
-  server: 157.180.7.55
-  port: 25285
+- type: vless
+  uuid: 1921f41b-3860-4a73-93c1-2d89e7b44b0b
+  name: 🇳🇱NL_6|1.4MB/s
+  server: 164.5.225.125
+  port: 443
   udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
+  network: tcp
+  tls: true
+  servername: 55661dt.nl9.hopnode.icu
+  client-fingerprint: chrome
 - type: hysteria2
   password: f6808c61-2b23-4285-aec6-9bb2f74dc6dd
   name: 🇩🇪 德国 | DEU 9
@@ -69,9 +75,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - 🇳🇱NL_6|1.4MB/s
-  - 🇳🇱NL_8|2.1MB/s
+  - '🇩🇪 德国 | DEU #12'
   - 🇩🇪 德国 | DEU
+  - 🇳🇱NL_8|2.1MB/s
+  - 🇳🇱NL_6|1.4MB/s
   - 🇩🇪 德国 | DEU 9
   - Telegram:@v2rayng3
 - name: SELECT
@@ -79,9 +86,10 @@ proxy-groups:
   proxies:
   - AUTO
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - 🇳🇱NL_6|1.4MB/s
-  - 🇳🇱NL_8|2.1MB/s
+  - '🇩🇪 德国 | DEU #12'
   - 🇩🇪 德国 | DEU
+  - 🇳🇱NL_8|2.1MB/s
+  - 🇳🇱NL_6|1.4MB/s
   - 🇩🇪 德国 | DEU 9
   - Telegram:@v2rayng3
 rules:
