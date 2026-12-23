@@ -11,11 +11,24 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
+  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知47
+  server: 185.143.232.178
+  port: 8080
+  udp: true
+  ws-opts:
+    path: /s2BSpP6uUOPQ499phpYH87TsXl
+    headers:
+      Host: cdn.tr.one.nemava.com
+- type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知6
+  name: 未知12
   server: 185.143.234.120
   port: 80
   udp: true
@@ -23,29 +36,31 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
-- type: vless
-  uuid: a83e7c9c-e72a-4e45-be86-b8f8381689ca
-  name: '🇨🇭 瑞士 | CHE #1'
-  server: 45.159.148.244
-  port: 8080
+- type: hysteria2
+  password: cust-2530ca
+  name: '@bored_vpn'
+  server: 193.24.105.201
+  port: 443
   udp: true
-  network: tcp
-  tls: true
-  servername: chsrv.4cdn.de
-  client-fingerprint: firefox
+  sni: dl.google.com
+  skip-cert-verify: true
+  obfs: salamander
+  obfs-password: fe48bbe32a51b1d698dcd26fda33dcb3
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知6
-  - '🇨🇭 瑞士 | CHE #1'
+  - 未知47
+  - 未知12
+  - '@bored_vpn'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知6
-  - '🇨🇭 瑞士 | CHE #1'
+  - 未知47
+  - 未知12
+  - '@bored_vpn'
 rules:
 - MATCH,SELECT

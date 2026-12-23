@@ -12,17 +12,6 @@ dns:
 proxies:
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇺🇸 美国 | USA #4'
-  server: 45.128.131.24
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: blueridgelink.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇺🇸 美国 | USA
   server: 45.128.131.24
   port: 443
@@ -36,8 +25,19 @@ proxies:
     public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
     short-id: a8
 - type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇺🇸 美国 | USA #2'
+  server: 45.128.131.24
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: blueridgelink.top
+  client-fingerprint: firefox
+- type: vless
   uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   server: 189.74.114.126
   port: 443
   udp: true
@@ -45,6 +45,17 @@ proxies:
   tls: true
   servername: portal.noordeno.space
   client-fingerprint: ios
+- type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇫🇷 法国 | FRA #1'
+  server: 189.74.117.42
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: riveloire.top
+  client-fingerprint: firefox
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇨🇿 捷克 | CZE
@@ -55,17 +66,6 @@ proxies:
   tls: true
   servername: api.visteno.site
   client-fingerprint: chrome
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇦🇹 奥地利 | AUT #1'
-  server: 189.74.115.10
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api.erlenwiese.top
-  client-fingerprint: firefox
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇦🇹 奥地利 | AUT
@@ -92,6 +92,17 @@ proxies:
   servername: vistulacdn.top
   client-fingerprint: firefox
 - type: vless
+  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
+  name: '🇦🇹 奥地利 | AUT #1'
+  server: 189.74.115.10
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: api.erlenwiese.top
+  client-fingerprint: firefox
+- type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   name: 🇳🇱 荷兰 | NLD
   server: 201.34.142.108
@@ -102,18 +113,8 @@ proxies:
   servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  name: '🇩🇪 德国 | DEU #2'
-  server: 31.58.191.140
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: firefox
-- type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇷🇺 俄罗斯 | RUS #2'
+  name: '🇷🇺 俄罗斯 | RUS #1'
   server: 201.34.142.108
   port: 443
   udp: true
@@ -121,6 +122,16 @@ proxies:
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
+- type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  name: '🇺🇸 美国 | USA #1'
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  network: tcp
+  tls: true
+  servername: aws.amazon.com
+  client-fingerprint: firefox
 - type: vless
   uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
   name: 🇷🇺RU_1|1.0MB/s
@@ -147,32 +158,34 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇺🇸 美国 | USA #4'
   - 🇺🇸 美国 | USA
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '🇺🇸 美国 | USA #2'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - '🇫🇷 法国 | FRA #1'
   - 🇨🇿 捷克 | CZE
-  - '🇦🇹 奥地利 | AUT #1'
   - 🇦🇹 奥地利 | AUT
   - '🇵🇱 波兰 | POL #4'
+  - '🇦🇹 奥地利 | AUT #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇩🇪 德国 | DEU #2'
-  - '🇷🇺 俄罗斯 | RUS #2'
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇺🇸 美国 | USA #1'
   - 🇷🇺RU_1|1.0MB/s
   - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇺🇸 美国 | USA #4'
   - 🇺🇸 美国 | USA
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  - '🇺🇸 美国 | USA #2'
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - '🇫🇷 法国 | FRA #1'
   - 🇨🇿 捷克 | CZE
-  - '🇦🇹 奥地利 | AUT #1'
   - 🇦🇹 奥地利 | AUT
   - '🇵🇱 波兰 | POL #4'
+  - '🇦🇹 奥地利 | AUT #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇩🇪 德国 | DEU #2'
-  - '🇷🇺 俄罗斯 | RUS #2'
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇺🇸 美国 | USA #1'
   - 🇷🇺RU_1|1.0MB/s
   - '@meliproxyy'
 rules:

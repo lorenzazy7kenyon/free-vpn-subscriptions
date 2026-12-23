@@ -15,8 +15,8 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知34
-  server: 193.181.212.81
+  name: 未知101
+  server: 193.180.211.155
   port: 443
   udp: true
   tls: true
@@ -25,30 +25,17 @@ proxies:
     path: /api/v1/gpu-stream/socket
     headers:
       Host: renderer-stream-2-62.mirra.now
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知51
-  server: 31.77.118.6
-  port: 11371
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知34
-  - 未知51
+  - 未知101
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知34
-  - 未知51
+  - 未知101
 rules:
 - MATCH,SELECT

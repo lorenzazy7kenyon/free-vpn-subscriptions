@@ -13,6 +13,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES-93.177.115.27-5399
+  server: 93.177.115.27
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇪🇸ES-93.177.115.90-0267
+  server: 93.177.115.90
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
   server: 93.177.115.63
   port: 19999
@@ -32,24 +46,10 @@ proxies:
   port: 19999
   udp: true
 - type: ss
-  cipher: chacha20-ietf-poly1305
-  password: qItG8SueYQcP
-  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
-  server: 108.181.121.170
-  port: 443
-  udp: true
-- type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
   server: 93.177.115.18
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
-  server: 93.177.115.81
   port: 19999
   udp: true
 - type: ss
@@ -66,31 +66,58 @@ proxies:
   server: 93.177.115.99
   port: 19999
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
+  server: 93.177.115.81
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.78.45-5483
+  server: 151.247.78.45
+  port: 19999
+  udp: true
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: qItG8SueYQcP
+  name: 🇪🇸[www.v2nodes.com] ss-ES-1443...
+  server: 108.181.121.170
+  port: 443
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇪🇸ES-93.177.115.27-5399
+  - 🇪🇸ES-93.177.115.90-0267
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
   - 🇪🇸[www.v2nodes.com] ss-ES-1626...
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
+  - 🇦🇪AE-151.247.78.45-5483
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇪🇸ES-93.177.115.27-5399
+  - 🇪🇸ES-93.177.115.90-0267
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #2'
   - 🇪🇸[www.v2nodes.com] ss-ES-1626...
   - 🇪🇸[www.v2nodes.com] ss-ES-1625...
-  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #1'
-  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
   - '🇪🇸[www.v2nodes.com] ss-ES-1625... #3'
   - '🇪🇸[www.v2nodes.com] ss-ES-1626... #1'
+  - '🇪🇸[www.v2nodes.com] ss-ES-1625... #2'
+  - 🇦🇪AE-151.247.78.45-5483
+  - 🇪🇸[www.v2nodes.com] ss-ES-1443...
 rules:
 - MATCH,SELECT

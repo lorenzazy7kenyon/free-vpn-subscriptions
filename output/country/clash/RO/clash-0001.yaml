@@ -21,6 +21,17 @@ proxies:
   tls: true
   servername: www.cloudflare.com
   client-fingerprint: chrome
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知126
+  server: 172.111.130.6
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - 未知126
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - 未知126
 rules:
 - MATCH,SELECT
