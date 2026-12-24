@@ -12,20 +12,6 @@ dns:
 proxies:
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: 🇺🇸 美国 | USA
-  server: 45.128.131.24
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: blueridgelink.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: '🇺🇸 美国 | USA #2'
   server: 45.128.131.24
   port: 443
@@ -58,7 +44,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: 🇨🇿 捷克 | CZE
+  name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   server: 189.74.118.19
   port: 443
   udp: true
@@ -66,31 +52,6 @@ proxies:
   tls: true
   servername: api.visteno.site
   client-fingerprint: chrome
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: 🇦🇹 奥地利 | AUT
-  server: 189.74.115.10
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api.erlenwiese.top
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: r5WB5FnSCt4eeBC1FJMfkWHbzsMuabo0Rc6wuAhlZUs
-    short-id: a8
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇵🇱 波兰 | POL #4'
-  server: 189.74.116.82
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: vistulacdn.top
-  client-fingerprint: firefox
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: '🇦🇹 奥地利 | AUT #1'
@@ -104,21 +65,21 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
+  name: '🇳🇱 荷兰 | NLD #1'
   server: 201.34.142.108
   port: 443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇷🇺 俄罗斯 | RUS #1'
+  name: 🇳🇱 荷兰 | NLD
   server: 201.34.142.108
   port: 443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
   servername: 201.34.142.108
   client-fingerprint: chrome
@@ -132,16 +93,6 @@ proxies:
   tls: true
   servername: aws.amazon.com
   client-fingerprint: firefox
-- type: vless
-  uuid: 126e2c5f-20ab-4d85-8255-0dc90a39a08d
-  name: 🇷🇺RU_1|1.0MB/s
-  server: 82.147.74.6
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn-3.musicboss.eu
-  client-fingerprint: chrome
 - type: hysteria2
   password: '1798449136'
   name: '@meliproxyy'
@@ -158,35 +109,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸 美国 | USA
   - '🇺🇸 美国 | USA #2'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   - '🇫🇷 法国 | FRA #1'
-  - 🇨🇿 捷克 | CZE
-  - 🇦🇹 奥地利 | AUT
-  - '🇵🇱 波兰 | POL #4'
+  - 🇨🇿[www.v2nodes.com] vless-CZ-1...
   - '🇦🇹 奥地利 | AUT #1'
+  - '🇳🇱 荷兰 | NLD #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇷🇺 俄罗斯 | RUS #1'
   - '🇺🇸 美国 | USA #1'
-  - 🇷🇺RU_1|1.0MB/s
   - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸 美国 | USA
   - '🇺🇸 美国 | USA #2'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   - '🇫🇷 法国 | FRA #1'
-  - 🇨🇿 捷克 | CZE
-  - 🇦🇹 奥地利 | AUT
-  - '🇵🇱 波兰 | POL #4'
+  - 🇨🇿[www.v2nodes.com] vless-CZ-1...
   - '🇦🇹 奥地利 | AUT #1'
+  - '🇳🇱 荷兰 | NLD #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇷🇺 俄罗斯 | RUS #1'
   - '🇺🇸 美国 | USA #1'
-  - 🇷🇺RU_1|1.0MB/s
   - '@meliproxyy'
 rules:
 - MATCH,SELECT

@@ -11,19 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知47
-  server: 185.143.232.178
-  port: 8080
-  udp: true
-  ws-opts:
-    path: /s2BSpP6uUOPQ499phpYH87TsXl
-    headers:
-      Host: cdn.tr.one.nemava.com
-- type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
@@ -36,6 +23,19 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
+- type: vmess
+  uuid: fd26012b-e43b-4d6f-814f-c2c058e0d2eb
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知47
+  server: 185.143.232.178
+  port: 8080
+  udp: true
+  ws-opts:
+    path: /s2BSpP6uUOPQ499phpYH87TsXl
+    headers:
+      Host: cdn.tr.one.nemava.com
 - type: hysteria2
   password: cust-2530ca
   name: '@bored_vpn'
@@ -52,15 +52,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知47
   - 未知12
+  - 未知47
   - '@bored_vpn'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知47
   - 未知12
+  - 未知47
   - '@bored_vpn'
 rules:
 - MATCH,SELECT

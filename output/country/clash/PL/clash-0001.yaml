@@ -12,11 +12,11 @@ dns:
 proxies:
 - type: vless
   uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  name: 🇵🇱 波兰 | POL
+  name: '🇵🇱 波兰 | POL #1'
   server: 31.77.56.142
   port: 8443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: pl1.relayhub.icu
   client-fingerprint: firefox
@@ -32,20 +32,10 @@ proxies:
 - type: vless
   uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
   name: 🇵🇱 波兰 | POL
-  server: 31.77.56.141
-  port: 8443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: pl2.relaysurf.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 3a4a4cef-d1b9-4b7e-9f92-038208791fb9
-  name: '🇵🇱 波兰 | POL #1'
   server: 31.77.56.142
   port: 8443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
   servername: pl1.relayhub.icu
   client-fingerprint: firefox
@@ -69,6 +59,17 @@ proxies:
   udp: true
 - type: vless
   uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  name: '🇳🇱 荷兰 | NLD #2'
+  server: 212.2.34.190
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 3f5607t.nl16.dunmore.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
   name: 🇳🇱 荷兰 | NLD
   server: 212.2.34.190
   port: 443
@@ -81,17 +82,6 @@ proxies:
   reality-opts:
     public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
     short-id: 9efb5271d6c5a1c1
-- type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 212.2.34.190
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
 - type: vless
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   name: 🇳🇱[www.v2nodes.com] vless-NL-1...
@@ -115,28 +105,26 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇵🇱 波兰 | POL
-  - '🇵🇱 波兰 | POL #1'
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - '🇳🇱 荷兰 | NLD #2'
   - 🇳🇱 荷兰 | NLD
-  - '🇳🇱 荷兰 | NLD #1'
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱[www.v2nodes.com] vless-PL-1...
   - 🇵🇱 波兰 | POL
-  - '🇵🇱 波兰 | POL #1'
   - '🇵🇱[www.v2nodes.com] vless-PL-1... #1'
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - '🇳🇱 荷兰 | NLD #2'
   - 🇳🇱 荷兰 | NLD
-  - '🇳🇱 荷兰 | NLD #1'
   - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '@OutlineReleasedKey'
 rules:
