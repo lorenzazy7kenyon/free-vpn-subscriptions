@@ -11,30 +11,26 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: a474b823-b9dc-4af8-88dc-10de3b6443a6
-  name: EPODONIOS
-  server: 193.56.135.153
+  uuid: bebdd83f-bcd8-45be-8aec-81fea9eb9f26
+  name: '🇩🇪 德国 | DEU #2'
+  server: 82.198.12.187
   port: 443
   udp: true
-  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: nr.photocdn.ru
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: VDBEJ76wrPwaKzNRWZszIVxUTxZWs0oWA_aj8GzalWA
-    short-id: 09
+  servername: gta6dlc.online
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - EPODONIOS
+  - '🇩🇪 德国 | DEU #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - EPODONIOS
+  - '🇩🇪 德国 | DEU #2'
 rules:
 - MATCH,SELECT

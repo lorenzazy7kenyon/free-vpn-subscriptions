@@ -1,23 +1,26 @@
 {
   "outbounds": [
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "84.75.165.17",
-      "server_port": 1270,
-      "tag": "🇳🇴NO_1|2.3MB/s",
+      "flow": "xtls-rprx-vision",
+      "server": "82.40.51.16",
+      "server_port": 52014,
+      "tag": "🇳🇴 挪威 | NOR #1",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "xmfhlpy.com"
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇳🇴NO_1|2.3MB/s"
+        "🇳🇴 挪威 | NOR #1"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -26,7 +29,7 @@
     {
       "outbounds": [
         "auto",
-        "🇳🇴NO_1|2.3MB/s"
+        "🇳🇴 挪威 | NOR #1"
       ],
       "tag": "select",
       "type": "selector"

@@ -64,15 +64,16 @@ proxies:
   servername: api.erlenwiese.top
   client-fingerprint: firefox
 - type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 201.34.142.108
-  port: 443
+  uuid: 129a2b07-4539-03ed-82f9-458aed4969a3
+  name: '🇪🇸 西班牙 | ESP #1'
+  server: 5.42.96.196
+  port: 18443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
+  servername: ru1.rupanel.top
+  client-fingerprint: firefox
 - type: vless
   uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
   name: 🇳🇱 荷兰 | NLD
@@ -84,14 +85,70 @@ proxies:
   servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
+  uuid: 129a2b07-4539-03ec-82f9-458aed4969a3
+  name: '🇵🇹 葡萄牙 | PRT #1'
+  server: 5.42.96.196
+  port: 18443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: ru1.rupanel.top
+  client-fingerprint: firefox
+- type: vless
+  uuid: a69b4ea1-0f62-432d-865f-71c39784a122
+  name: 🇷🇺 俄罗斯 | RUS 2
+  server: 37.252.21.44
+  port: 2090
+  udp: true
+  network: grpc
+  tls: true
+  servername: ads.x5.ru
+  client-fingerprint: firefox
+- type: vless
+  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 201.34.142.108
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 201.34.142.108
+  client-fingerprint: chrome
+- type: vless
   uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  name: '🇺🇸 美国 | USA #1'
+  name: '🇩🇪 德国 | DEU #17'
   server: 31.58.191.140
   port: 8443
   udp: true
   network: tcp
   tls: true
   servername: aws.amazon.com
+  client-fingerprint: firefox
+- type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知76
+  server: 37.220.161.247
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-129.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+- type: vless
+  uuid: bebdd83f-bcd8-45be-8aec-81fea9eb9f26
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 45.130.42.227
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: gta6streams.online
   client-fingerprint: firefox
 - type: hysteria2
   password: '1798449136'
@@ -114,9 +171,14 @@ proxy-groups:
   - '🇫🇷 法国 | FRA #1'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
   - '🇦🇹 奥地利 | AUT #1'
-  - '🇳🇱 荷兰 | NLD #1'
+  - '🇪🇸 西班牙 | ESP #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇺🇸 美国 | USA #1'
+  - '🇵🇹 葡萄牙 | PRT #1'
+  - 🇷🇺 俄罗斯 | RUS 2
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇩🇪 德国 | DEU #17'
+  - 未知76
+  - '🇷🇺 俄罗斯 | RUS #1'
   - '@meliproxyy'
 - name: SELECT
   type: select
@@ -127,9 +189,14 @@ proxy-groups:
   - '🇫🇷 法国 | FRA #1'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
   - '🇦🇹 奥地利 | AUT #1'
-  - '🇳🇱 荷兰 | NLD #1'
+  - '🇪🇸 西班牙 | ESP #1'
   - 🇳🇱 荷兰 | NLD
-  - '🇺🇸 美国 | USA #1'
+  - '🇵🇹 葡萄牙 | PRT #1'
+  - 🇷🇺 俄罗斯 | RUS 2
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇩🇪 德国 | DEU #17'
+  - 未知76
+  - '🇷🇺 俄罗斯 | RUS #1'
   - '@meliproxyy'
 rules:
 - MATCH,SELECT
