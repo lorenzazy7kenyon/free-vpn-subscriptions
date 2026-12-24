@@ -11,32 +11,25 @@ dns:
   - 8.8.8.8
 proxies:
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇮🇪 爱尔兰 | IRL #1'
-  server: 151.245.149.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: 2022-blake3-chacha20-poly1305
-  password: Ox0HdAq19TfZ/1hQnclFSTgdhtx96ymweZRlx08PvVE=
-  name: '🇩🇪 德国 | DEU #14'
-  server: 108.129.85.38
-  port: 443
-  udp: true
-- type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: n8rZ0rlTspRbKPFxPaLJ3om6ZlQGoUT2GPXNT9j1AiA=
-  name: '🇩🇪 德国 | DEU #12'
+  name: 🇩🇪 德国 | DEU
   server: 3.251.96.193
   port: 443
   udp: true
 - type: ss
   cipher: 2022-blake3-chacha20-poly1305
   password: ids8OqmKieWf4/K+wufhH7vs32vcCkKMzZfTm6z0KYs=
-  name: '🇩🇪 德国 | DEU #14'
+  name: 🇩🇪 德国 | DEU
   server: 34.241.244.177
   port: 443
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇮🇪 爱尔兰 | IRL
+  server: 151.245.149.9
+  port: 19999
   udp: true
 proxy-groups:
 - name: AUTO
@@ -44,17 +37,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇪 爱尔兰 | IRL #1'
-  - '🇩🇪 德国 | DEU #14'
-  - '🇩🇪 德国 | DEU #12'
-  - '🇩🇪 德国 | DEU #14'
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU
+  - 🇮🇪 爱尔兰 | IRL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇪 爱尔兰 | IRL #1'
-  - '🇩🇪 德国 | DEU #14'
-  - '🇩🇪 德国 | DEU #12'
-  - '🇩🇪 德国 | DEU #14'
+  - 🇩🇪 德国 | DEU
+  - 🇩🇪 德国 | DEU
+  - 🇮🇪 爱尔兰 | IRL
 rules:
 - MATCH,SELECT

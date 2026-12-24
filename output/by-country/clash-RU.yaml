@@ -11,17 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇺🇸 美国 | USA #2'
-  server: 45.128.131.24
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: blueridgelink.top
-  client-fingerprint: firefox
-- type: vless
   uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
   name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   server: 189.74.114.126
@@ -33,17 +22,6 @@ proxies:
   client-fingerprint: ios
 - type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇫🇷 法国 | FRA #1'
-  server: 189.74.117.42
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: riveloire.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   server: 189.74.118.19
   port: 443
@@ -51,38 +29,6 @@ proxies:
   network: grpc
   tls: true
   servername: api.visteno.site
-  client-fingerprint: chrome
-- type: vless
-  uuid: 7b874035-5cb5-4942-9998-5789ff17462e
-  name: '🇦🇹 奥地利 | AUT #1'
-  server: 189.74.115.10
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: api.erlenwiese.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 129a2b07-4539-03ed-82f9-458aed4969a3
-  name: '🇪🇸 西班牙 | ESP #1'
-  server: 5.42.96.196
-  port: 18443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: ru1.rupanel.top
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: 🇳🇱 荷兰 | NLD
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 201.34.142.108
   client-fingerprint: chrome
 - type: vless
   uuid: 129a2b07-4539-03ec-82f9-458aed4969a3
@@ -95,43 +41,13 @@ proxies:
   tls: true
   servername: ru1.rupanel.top
   client-fingerprint: firefox
-- type: vless
-  uuid: a69b4ea1-0f62-432d-865f-71c39784a122
-  name: 🇷🇺 俄罗斯 | RUS 2
-  server: 37.252.21.44
-  port: 2090
-  udp: true
-  network: grpc
-  tls: true
-  servername: ads.x5.ru
-  client-fingerprint: firefox
-- type: vless
-  uuid: 4777d90d-265b-4927-a0d1-63f36ed1421c
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  server: 201.34.142.108
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 201.34.142.108
-  client-fingerprint: chrome
-- type: vless
-  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
-  name: '🇩🇪 德国 | DEU #17'
-  server: 31.58.191.140
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: aws.amazon.com
-  client-fingerprint: firefox
 - type: vmess
   uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知76
-  server: 37.220.161.247
+  name: 未知65
+  server: 37.220.161.249
   port: 443
   udp: true
   tls: true
@@ -141,14 +57,54 @@ proxies:
     headers:
       Host: renderer-stream-2-129.mirra.now
 - type: vless
-  uuid: bebdd83f-bcd8-45be-8aec-81fea9eb9f26
-  name: '🇷🇺 俄罗斯 | RUS #1'
-  server: 45.130.42.227
-  port: 443
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  name: 🇺🇸 美国 | USA
+  server: 31.58.191.140
+  port: 8443
   udp: true
   network: tcp
   tls: true
+  servername: aws.amazon.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: X77b9yraSB4efd1T1sw-9uy_CnyDUUsoE7JmmNeYUjc
+    short-id: 75add29ad308a69f
+- type: vless
+  uuid: 129a2b07-4539-03ed-82f9-458aed4969a3
+  name: 🇪🇸 西班牙 | ESP
+  server: 5.42.96.196
+  port: 18443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: ru1.rupanel.top
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: rIdNHXmSPNmJTmtQnY5TwaQL2IcJgqD5z-VSWTDFBHo
+    short-id: ba72496a1e23e1bc
+- type: vless
+  uuid: bebdd83f-bcd8-45be-8aec-81fea9eb9f26
+  name: 🇷🇺 俄罗斯 | RUS
+  server: 45.130.42.227
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
   servername: gta6streams.online
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: J8WKDVkTqNxKRXnXHSqUcTFXdM16lYqp1oRuzge96yQ
+    short-id: fdb93de741be710e
+- type: vless
+  uuid: ddba5bcc-f901-4188-bdb1-a1e725463763
+  name: '🇩🇪 德国 | DEU #17'
+  server: 31.58.191.140
+  port: 8443
+  udp: true
+  network: tcp
+  tls: true
+  servername: aws.amazon.com
   client-fingerprint: firefox
 - type: hysteria2
   password: '1798449136'
@@ -166,37 +122,27 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇺🇸 美国 | USA #2'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
-  - '🇫🇷 法国 | FRA #1'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
-  - '🇦🇹 奥地利 | AUT #1'
-  - '🇪🇸 西班牙 | ESP #1'
-  - 🇳🇱 荷兰 | NLD
   - '🇵🇹 葡萄牙 | PRT #1'
-  - 🇷🇺 俄罗斯 | RUS 2
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - 未知65
+  - 🇺🇸 美国 | USA
+  - 🇪🇸 西班牙 | ESP
+  - 🇷🇺 俄罗斯 | RUS
   - '🇩🇪 德国 | DEU #17'
-  - 未知76
-  - '🇷🇺 俄罗斯 | RUS #1'
   - '@meliproxyy'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇺🇸 美国 | USA #2'
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
-  - '🇫🇷 法国 | FRA #1'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
-  - '🇦🇹 奥地利 | AUT #1'
-  - '🇪🇸 西班牙 | ESP #1'
-  - 🇳🇱 荷兰 | NLD
   - '🇵🇹 葡萄牙 | PRT #1'
-  - 🇷🇺 俄罗斯 | RUS 2
-  - '🇷🇺 俄罗斯 | RUS #1'
+  - 未知65
+  - 🇺🇸 美国 | USA
+  - 🇪🇸 西班牙 | ESP
+  - 🇷🇺 俄罗斯 | RUS
   - '🇩🇪 德国 | DEU #17'
-  - 未知76
-  - '🇷🇺 俄罗斯 | RUS #1'
   - '@meliproxyy'
 rules:
 - MATCH,SELECT

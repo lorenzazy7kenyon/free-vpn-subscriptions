@@ -13,8 +13,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽MX-151.242.20.9-0197
-  server: 151.242.20.9
+  name: '🏳[www.v2nodes.com] ss- #17'
+  server: 178.93.231.9
   port: 19999
   udp: true
 - type: vmess
@@ -31,40 +31,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽MX-151.242.20.18-0166
-  server: 151.242.20.18
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇲🇽[www.v2nodes.com] ss-MX-1626... #1'
-  server: 151.242.20.27
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇲🇽 墨西哥 | MEX #1'
-  server: 178.93.231.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇦UA-178.93.231.18-0180
-  server: 178.93.231.18
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽[www.v2nodes.com] ss-MX-1626...
-  server: 178.93.231.9
+  name: 🇲🇽MX-151.242.20.9-0197
+  server: 151.242.20.9
   port: 19999
   udp: true
 - type: ss
@@ -74,31 +42,50 @@ proxies:
   server: 151.242.20.36
   port: 19999
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.18-0166
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  server: 151.242.20.27
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇦UA-178.93.231.18-0180
+  server: 178.93.231.18
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇽MX-151.242.20.9-0197
+  - '🏳[www.v2nodes.com] ss- #17'
   - 🇲🇽MX_1|1.2MB/s
-  - 🇲🇽MX-151.242.20.18-0166
-  - '🇲🇽[www.v2nodes.com] ss-MX-1626... #1'
-  - '🇲🇽 墨西哥 | MEX #1'
-  - 🇺🇦UA-178.93.231.18-0180
-  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇲🇽MX-151.242.20.9-0197
   - 🇲🇽MX-151.242.20.36-5875
+  - 🇲🇽MX-151.242.20.18-0166
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇺🇦UA-178.93.231.18-0180
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇲🇽MX-151.242.20.9-0197
+  - '🏳[www.v2nodes.com] ss- #17'
   - 🇲🇽MX_1|1.2MB/s
-  - 🇲🇽MX-151.242.20.18-0166
-  - '🇲🇽[www.v2nodes.com] ss-MX-1626... #1'
-  - '🇲🇽 墨西哥 | MEX #1'
-  - 🇺🇦UA-178.93.231.18-0180
-  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇲🇽MX-151.242.20.9-0197
   - 🇲🇽MX-151.242.20.36-5875
+  - 🇲🇽MX-151.242.20.18-0166
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  - 🇺🇦UA-178.93.231.18-0180
 rules:
 - MATCH,SELECT

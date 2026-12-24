@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇳🇴 挪威 | NOR #1'
+  name: 🇳🇴 挪威 | NOR
   server: 82.40.51.16
   port: 52014
   udp: true
@@ -21,17 +21,20 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇴 挪威 | NOR #1'
+  - 🇳🇴 挪威 | NOR
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇴 挪威 | NOR #1'
+  - 🇳🇴 挪威 | NOR
 rules:
 - MATCH,SELECT
