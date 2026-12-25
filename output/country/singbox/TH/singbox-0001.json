@@ -1,17 +1,25 @@
 {
   "outbounds": [
     {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "158.173.247.130",
-      "server_port": 19999,
-      "tag": "🇹🇭TH-158.173.247.130-0305",
-      "type": "ss"
+      "server": "119.59.98.52",
+      "server_port": 443,
+      "tag": "TH_speednode_0150",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "64f1b1f0-6544-41c0-9ebf-c57997383b63"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇹🇭TH-158.173.247.130-0305"
+        "TH_speednode_0150"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -20,7 +28,7 @@
     {
       "outbounds": [
         "auto",
-        "🇹🇭TH-158.173.247.130-0305"
+        "TH_speednode_0150"
       ],
       "tag": "select",
       "type": "selector"

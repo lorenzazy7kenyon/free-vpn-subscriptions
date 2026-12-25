@@ -10,20 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇳🇴 挪威 | NOR
-  server: 82.40.51.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
   network: tcp
+  name: 🇳🇴 挪威 | NOR
+  server: 84.75.165.26
+  port: 1270
+  udp: true
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test

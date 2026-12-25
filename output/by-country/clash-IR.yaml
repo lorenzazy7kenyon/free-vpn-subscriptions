@@ -10,28 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: f7669088-5d64-48d7-a39d-8e9148f742a2
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知52
-  server: 94.184.17.137
-  port: 8538
-  udp: true
-- type: vmess
-  uuid: 564a7098-9031-4cab-af38-b7f00e5da147
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知127
-  server: 37.202.229.101
-  port: 8880
-  udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: 37.202.229.101
 - type: hysteria2
   password: cust-2530ca
   name: '@bored_vpn'
@@ -48,15 +26,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知52
-  - 未知127
   - '@bored_vpn'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知52
-  - 未知127
   - '@bored_vpn'
 rules:
 - MATCH,SELECT

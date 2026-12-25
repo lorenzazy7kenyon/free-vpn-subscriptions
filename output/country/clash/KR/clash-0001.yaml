@@ -10,13 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  server: 115.161.136.145
-  port: 10099
-  udp: true
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -26,9 +19,20 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  uuid: 6afcf03a-1fef-404f-90b0-13333c5b609b
+  name: '🇰🇷 韩国 | KOR #3'
+  server: 107.149.126.23
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: '🇰🇷 韩国 | KOR #1'
+  name: 🇰🇷KR-🚀@VPNine1
   server: 52.79.200.27
   port: 443
   udp: true
@@ -40,15 +44,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🇰🇷 韩国 | KOR #1'
+  - '🇰🇷 韩国 | KOR #3'
+  - 🇰🇷KR-🚀@VPNine1
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - '🇰🇷 韩国 | KOR #1'
+  - '🇰🇷 韩国 | KOR #3'
+  - 🇰🇷KR-🚀@VPNine1
 rules:
 - MATCH,SELECT

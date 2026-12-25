@@ -10,31 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
   name: 🇱🇹 立陶宛 | LTU
-  server: 84.32.215.27
-  port: 443
+  server: 87.86.208.6
+  port: 11371
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
   tls: true
-  servername: lt.bvps.cloud
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: U7HBZ8z_lEujP46JoRz5YmA_iKLd4Gx3TP3nG5LV7VQ
-    short-id: 8cb4b6e9719e
-- type: vless
-  uuid: a5d47cbf-5cc7-4054-a4af-9db90eb080f1
-  name: '🇱🇹 立陶宛 | LTU #1'
-  server: 84.32.215.27
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: lt.bvps.cloud
-  client-fingerprint: firefox
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -42,12 +28,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇹 立陶宛 | LTU
-  - '🇱🇹 立陶宛 | LTU #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇹 立陶宛 | LTU
-  - '🇱🇹 立陶宛 | LTU #1'
 rules:
 - MATCH,SELECT
