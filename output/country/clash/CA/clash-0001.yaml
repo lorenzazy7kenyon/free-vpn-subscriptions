@@ -12,6 +12,20 @@ dns:
 proxies:
 - type: vless
   uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  name: 🇺🇸 美国 | USA
+  server: 173.245.49.24
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
+- type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
   name: '🇩🇪 德国 | DEU #3'
   server: 162.159.153.209
   port: 443
@@ -23,19 +37,46 @@ proxies:
     path: /fp=chrome
     headers:
       Host: xx.jimobenpao.com
-- type: vmess
-  uuid: 43dcdce1-3cea-4193-bc8d-90b92071d779
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知49
-  server: 188.114.96.145
-  port: 80
+- type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  name: '🇺🇸 美国 | USA #4'
+  server: 162.159.237.72
+  port: 443
   udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
   ws-opts:
-    path: /?BIA_TELEGRAM@AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1_AZARBAYJAB1
+    path: /fp=chrome
     headers:
-      Host: tr1-smart.adelping.com
+      Host: xx.jimobenpao.com
+- type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  name: '🇺🇸 美国 | USA #16'
+  server: 173.245.49.24
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  ws-opts:
+    path: /fp=chrome
+    headers:
+      Host: xx.jimobenpao.com
+- type: vless
+  uuid: 54a84681-99f5-4cff-b42a-832746b0877d
+  name: 🇺🇸 美国 | USA
+  server: 162.159.237.72
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: xx.jimobenpao.com
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: xx.jimobenpao.com
 - type: ss
   cipher: aes-256-gcm
   password: zDNVedRFPQexG9v
@@ -46,156 +87,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-158.173.16.9-0198
+  name: 🇨🇦CA-158.173.16.9-0218
   server: 158.173.16.9
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
-  server: 178.93.212.106
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  server: 178.93.212.36
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  server: 178.93.212.72
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦 加拿大 | CAN #1'
-  server: 178.93.212.144
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇨🇦 加拿大 | CAN #1'
-  server: 178.93.212.214
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.180-0176
-  server: 178.93.212.180
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.81-0194
-  server: 178.93.212.81
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.225-0165
-  server: 178.93.212.225
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.234-0175
-  server: 178.93.212.234
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.90-0188
-  server: 178.93.212.90
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.189-0162
-  server: 178.93.212.189
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.45-0147
-  server: 178.93.212.45
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  server: 178.93.212.153
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.126-0161
-  server: 178.93.212.126
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.99-0201
-  server: 178.93.212.99
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.162-0151
-  server: 178.93.212.162
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.216-0160
-  server: 178.93.212.216
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.207-5950
-  server: 178.93.212.207
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.171-0167
-  server: 178.93.212.171
   port: 19999
   udp: true
 - type: ss
@@ -208,17 +101,105 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 178.93.212.27
+  name: 🇨🇦CA-178.93.212.162-0201
+  server: 178.93.212.162
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
-  server: 178.93.212.198
+  name: 🇨🇦CA-178.93.212.45-0182
+  server: 178.93.212.45
   port: 19999
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.99-0159
+  server: 178.93.212.99
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  server: 178.93.212.36
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  server: 178.93.212.72
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.171-0212
+  server: 178.93.212.171
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.216-0164
+  server: 178.93.212.216
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.207-0249
+  server: 178.93.212.207
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.108-0154
+  server: 178.93.212.108
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.126-0155
+  server: 178.93.212.126
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.135-0156
+  server: 178.93.212.135
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.180-0170
+  server: 178.93.212.180
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.90-0228
+  server: 178.93.212.90
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇨🇦[www.v2nodes.com] vless-CA-1...
+  server: 178.93.212.106
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -229,16 +210,72 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.135-0158
-  server: 178.93.212.135
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  server: 178.93.212.27
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.108-0155
-  server: 178.93.212.108
+  name: '🇨🇦 加拿大 | CAN #1'
+  server: 178.93.212.144
   port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.189-0203
+  server: 178.93.212.189
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.81-0207
+  server: 178.93.212.81
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  server: 178.93.212.198
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.234-0183
+  server: 178.93.212.234
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.225-0200
+  server: 178.93.212.225
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  server: 178.93.212.153
+  port: 19999
+  udp: true
+- type: ss
+  cipher: rc4-md5
+  password: 14fFPrbezE3HDZzsMOr6
+  name: 🇨🇦CA-137.184.174.93-6088
+  server: 137.184.174.93
+  port: 8080
   udp: true
 proxy-groups:
 - name: AUTO
@@ -246,69 +283,75 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇺🇸 美国 | USA
   - '🇩🇪 德国 | DEU #3'
-  - 未知49
+  - '🇺🇸 美国 | USA #4'
+  - '🇺🇸 美国 | USA #16'
+  - 🇺🇸 美国 | USA
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 🇨🇦CA-158.173.16.9-0198
-  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
-  - 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  - '🇨🇦 加拿大 | CAN #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦CA-178.93.212.180-0176
-  - 🇨🇦CA-178.93.212.81-0194
-  - 🇨🇦CA-178.93.212.225-0165
-  - 🇨🇦CA-178.93.212.234-0175
-  - 🇨🇦CA-178.93.212.90-0188
-  - 🇨🇦CA-178.93.212.189-0162
-  - 🇨🇦CA-178.93.212.45-0147
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 🇨🇦CA-178.93.212.126-0161
-  - 🇨🇦CA-178.93.212.99-0201
-  - 🇨🇦CA-178.93.212.162-0151
-  - 🇨🇦CA-178.93.212.216-0160
-  - 🇨🇦CA-178.93.212.207-5950
-  - 🇨🇦CA-178.93.212.171-0167
+  - 🇨🇦CA-158.173.16.9-0218
   - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - 🇨🇦CA-178.93.212.162-0201
+  - 🇨🇦CA-178.93.212.45-0182
+  - 🇨🇦CA-178.93.212.99-0159
+  - 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - 🇨🇦CA-178.93.212.171-0212
+  - 🇨🇦CA-178.93.212.216-0164
+  - 🇨🇦CA-178.93.212.207-0249
+  - 🇨🇦CA-178.93.212.108-0154
+  - 🇨🇦CA-178.93.212.126-0155
+  - 🇨🇦CA-178.93.212.135-0156
+  - 🇨🇦CA-178.93.212.180-0170
+  - 🇨🇦CA-178.93.212.90-0228
+  - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - 🇨🇦CA-178.93.212.135-0158
-  - 🇨🇦CA-178.93.212.108-0155
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - '🇨🇦 加拿大 | CAN #1'
+  - 🇨🇦CA-178.93.212.189-0203
+  - 🇨🇦CA-178.93.212.81-0207
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  - 🇨🇦CA-178.93.212.234-0183
+  - 🇨🇦CA-178.93.212.225-0200
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦CA-137.184.174.93-6088
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇺🇸 美国 | USA
   - '🇩🇪 德国 | DEU #3'
-  - 未知49
+  - '🇺🇸 美国 | USA #4'
+  - '🇺🇸 美国 | USA #16'
+  - 🇺🇸 美国 | USA
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  - 🇨🇦CA-158.173.16.9-0198
-  - '🇨🇦[www.v2nodes.com] vless-CA-1... #1'
-  - 🇨🇦[www.v2nodes.com] ss-CA-1625...
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  - '🇨🇦 加拿大 | CAN #1'
-  - '🇨🇦 加拿大 | CAN #1'
-  - 🇨🇦CA-178.93.212.180-0176
-  - 🇨🇦CA-178.93.212.81-0194
-  - 🇨🇦CA-178.93.212.225-0165
-  - 🇨🇦CA-178.93.212.234-0175
-  - 🇨🇦CA-178.93.212.90-0188
-  - 🇨🇦CA-178.93.212.189-0162
-  - 🇨🇦CA-178.93.212.45-0147
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 🇨🇦CA-178.93.212.126-0161
-  - 🇨🇦CA-178.93.212.99-0201
-  - 🇨🇦CA-178.93.212.162-0151
-  - 🇨🇦CA-178.93.212.216-0160
-  - 🇨🇦CA-178.93.212.207-5950
-  - 🇨🇦CA-178.93.212.171-0167
+  - 🇨🇦CA-158.173.16.9-0218
   - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
-  - '🏳[www.v2nodes.com] ss- #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - 🇨🇦CA-178.93.212.162-0201
+  - 🇨🇦CA-178.93.212.45-0182
+  - 🇨🇦CA-178.93.212.99-0159
+  - 🇨🇦[www.v2nodes.com] ss-CA-1625...
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #5'
+  - 🇨🇦CA-178.93.212.171-0212
+  - 🇨🇦CA-178.93.212.216-0164
+  - 🇨🇦CA-178.93.212.207-0249
+  - 🇨🇦CA-178.93.212.108-0154
+  - 🇨🇦CA-178.93.212.126-0155
+  - 🇨🇦CA-178.93.212.135-0156
+  - 🇨🇦CA-178.93.212.180-0170
+  - 🇨🇦CA-178.93.212.90-0228
+  - 🇨🇦[www.v2nodes.com] vless-CA-1...
   - 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  - 🇨🇦CA-178.93.212.135-0158
-  - 🇨🇦CA-178.93.212.108-0155
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - '🇨🇦 加拿大 | CAN #1'
+  - 🇨🇦CA-178.93.212.189-0203
+  - 🇨🇦CA-178.93.212.81-0207
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  - 🇨🇦CA-178.93.212.234-0183
+  - 🇨🇦CA-178.93.212.225-0200
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦CA-137.184.174.93-6088
 rules:
 - MATCH,SELECT

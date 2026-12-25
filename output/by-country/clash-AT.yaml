@@ -13,33 +13,21 @@ proxies:
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
-  name: '🏳[www.v2nodes.com] ss- #1'
+  name: 🇦🇹[www.v2nodes.com] ss-AT-1614...
   server: 152.53.1.57
   port: 8388
   udp: true
-- type: vless
-  uuid: 0cbc7167-5ac4-54f0-a4b9-f5c72dc77bc7
-  name: '🇦🇹 奥地利 | AUT #2'
-  server: 83.141.82.61
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: austria3.tofreedom.ru
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🏳[www.v2nodes.com] ss- #1'
-  - '🇦🇹 奥地利 | AUT #2'
+  - 🇦🇹[www.v2nodes.com] ss-AT-1614...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🏳[www.v2nodes.com] ss- #1'
-  - '🇦🇹 奥地利 | AUT #2'
+  - 🇦🇹[www.v2nodes.com] ss-AT-1614...
 rules:
 - MATCH,SELECT

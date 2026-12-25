@@ -13,17 +13,27 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  server: 198.244.202.215
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  server: 198.244.201.129
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  server: 198.244.201.129
+  name: '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  server: 198.244.202.215
   port: 19999
   udp: true
+- type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  name: 🇵🇱PL_4|2.9MB/s
+  server: 82.41.162.158
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
@@ -37,15 +47,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 🇵🇱PL_4|2.9MB/s
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 🇵🇱PL_4|2.9MB/s
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 rules:
 - MATCH,SELECT

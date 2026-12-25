@@ -10,41 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇵🇭 菲律宾 | PHL
-  server: 217.119.143.8
-  port: 11371
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇸🇬SG_3|2.7MB/s
+  server: 217.119.143.9
+  port: 52014
   udp: true
-  tls: true
-  servername: 217.119.143.8
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
+  flow: xtls-rprx-vision-udp443
   network: tcp
-  name: 🇵🇭 菲律宾 | PHL
-  server: 217.119.143.8
-  port: 11371
-  udp: true
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇭 菲律宾 | PHL
-  - 🇵🇭 菲律宾 | PHL
+  - 🇸🇬SG_3|2.7MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇭 菲律宾 | PHL
-  - 🇵🇭 菲律宾 | PHL
+  - 🇸🇬SG_3|2.7MB/s
 rules:
 - MATCH,SELECT
