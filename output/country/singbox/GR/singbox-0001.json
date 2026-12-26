@@ -1,37 +1,26 @@
 {
   "outbounds": [
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "82.47.179.17",
-      "server_port": 1270,
-      "tag": "🇬🇷 希腊 | GRC",
-      "tls": {
-        "enabled": true,
-        "insecure": false
-      },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
-    },
-    {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "82.47.179.17",
-      "server_port": 1270,
-      "tag": "🇬🇷 希腊 | GRC",
+      "flow": "xtls-rprx-vision",
+      "server": "85.90.197.220",
+      "server_port": 443,
+      "tag": "🇬🇷[www.v2nodes.com] vless-GR-1...",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "xmfhlpy.com"
+        "server_name": "www.cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "type": "vless",
+      "uuid": "8f704ed6-9a1a-4d04-94dd-1bff501716de"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇬🇷 希腊 | GRC",
-        "🇬🇷 希腊 | GRC"
+        "🇬🇷[www.v2nodes.com] vless-GR-1..."
       ],
       "tag": "auto",
       "type": "urltest",
@@ -40,8 +29,7 @@
     {
       "outbounds": [
         "auto",
-        "🇬🇷 希腊 | GRC",
-        "🇬🇷 希腊 | GRC"
+        "🇬🇷[www.v2nodes.com] vless-GR-1..."
       ],
       "tag": "select",
       "type": "selector"

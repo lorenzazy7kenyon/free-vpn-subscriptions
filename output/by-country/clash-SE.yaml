@@ -11,52 +11,28 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
-  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
-  server: 138.124.86.230
-  port: 48115
+  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
+  name: 🏳[www.v2nodes.com] vless-
+  server: 150.241.87.52
+  port: 443
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: 138-124-86-230.sslip.io
-  client-fingerprint: firefox
+  servername: pl.galacticworld.online
+  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   server: 151.247.88.63
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇸🇪 瑞典 | SWE #1'
-  server: 45.159.13.7
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.81-0300
-  server: 151.247.88.81
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.54-0338
-  server: 151.247.88.54
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.45-0342
-  server: 151.247.88.45
   port: 19999
   udp: true
 - type: ss
@@ -69,13 +45,6 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  server: 151.247.88.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
   server: 151.247.88.27
   port: 19999
@@ -83,13 +52,44 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
+  name: 🇦🇪AE-151.247.88.54-0338
+  server: 151.247.88.54
   port: 19999
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  server: 151.247.88.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.88.81-0300
+  server: 151.247.88.81
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.88.45-0342
+  server: 151.247.88.45
+  port: 19999
+  udp: true
+- type: vless
+  uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
+  name: 🇸🇪[www.v2nodes.com] vless-SE-1...
+  server: 138.124.86.230
+  port: 48115
+  udp: true
+  network: grpc
+  tls: true
+  servername: 138-124-86-230.sslip.io
+  client-fingerprint: firefox
 - type: hysteria2
   password: d4ca9415f0eac7897472e1e5b86d2e96
-  name: '@OutlineReleasedKey #2'
+  name: '@OutlineReleasedKey #4'
   server: 50.7.38.243
   port: 443
   udp: true
@@ -100,31 +100,31 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
-  - '🇸🇪 瑞典 | SWE #1'
-  - 🇦🇪AE-151.247.88.81-0300
-  - 🇦🇪AE-151.247.88.54-0338
-  - 🇦🇪AE-151.247.88.45-0342
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  - 🏳[www.v2nodes.com] vless-
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '@OutlineReleasedKey #2'
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  - 🇦🇪AE-151.247.88.54-0338
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  - 🇦🇪AE-151.247.88.81-0300
+  - 🇦🇪AE-151.247.88.45-0342
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - '@OutlineReleasedKey #4'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
-  - '🇸🇪 瑞典 | SWE #1'
-  - 🇦🇪AE-151.247.88.81-0300
-  - 🇦🇪AE-151.247.88.54-0338
-  - 🇦🇪AE-151.247.88.45-0342
-  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  - 🏳[www.v2nodes.com] vless-
   - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - '@OutlineReleasedKey #2'
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇸🇪[www.v2nodes.com] ss-SE-1625...
+  - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
+  - 🇦🇪AE-151.247.88.54-0338
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  - 🇦🇪AE-151.247.88.81-0300
+  - 🇦🇪AE-151.247.88.45-0342
+  - 🇸🇪[www.v2nodes.com] vless-SE-1...
+  - '@OutlineReleasedKey #4'
 rules:
 - MATCH,SELECT

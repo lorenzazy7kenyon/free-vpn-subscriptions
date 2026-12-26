@@ -11,16 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 6b27a65e-7f63-44d4-8da0-4aadfca939ac
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
-  server: 189.74.114.126
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: portal.noordeno.space
-  client-fingerprint: ios
-- type: vless
   uuid: 7b874035-5cb5-4942-9998-5789ff17462e
   name: 🇨🇿[www.v2nodes.com] vless-CZ-1...
   server: 189.74.118.19
@@ -31,31 +21,54 @@ proxies:
   servername: api.visteno.site
   client-fingerprint: chrome
 - type: vless
-  uuid: 7914b0c4-dbef-437c-8034-13f45ea204ea
-  name: '🇸🇪 瑞典 | SWE #2'
-  server: 200.165.230.156
-  port: 443
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  name: 🇫🇮FI_4|3.2MB/s
+  server: 45.88.182.244
+  port: 8443
   udp: true
-  flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: nordway.superbuba.top
+  servername: stream.study.golangwikito.cfd
   client-fingerprint: firefox
+- type: vmess
+  uuid: 27653b37-603c-4c90-b1f5-25c4d23f8932
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知59
+  server: 37.220.161.249
+  port: 443
+  udp: true
+  tls: true
+  servername: renderer-stream-2-129.mirra.now
+  ws-opts:
+    path: /api/v1/gpu-stream/socket
+    headers:
+      Host: renderer-stream-2-129.mirra.now
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: wVLeGJNfDXwqQflLCSryq2
+  name: 🇷🇺RU_1|1.4MB/s
+  server: 31.77.143.194
+  port: 41697
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
-  - '🇸🇪 瑞典 | SWE #2'
+  - 🇫🇮FI_4|3.2MB/s
+  - 未知59
+  - 🇷🇺RU_1|1.4MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
-  - '🇸🇪 瑞典 | SWE #2'
+  - 🇫🇮FI_4|3.2MB/s
+  - 未知59
+  - 🇷🇺RU_1|1.4MB/s
 rules:
 - MATCH,SELECT

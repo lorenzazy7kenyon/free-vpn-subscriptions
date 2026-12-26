@@ -24,6 +24,17 @@ proxies:
   server: 136.176.200.18
   port: 19999
   udp: true
+- type: vless
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  name: 台湾|@ripaojiedian
+  server: 130.94.36.68
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -32,11 +43,13 @@ proxy-groups:
   proxies:
   - 🇹🇼TW-136.176.200.9-0240
   - 🇹🇼TW-136.176.200.18-0211
+  - 台湾|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇹🇼TW-136.176.200.9-0240
   - 🇹🇼TW-136.176.200.18-0211
+  - 台湾|@ripaojiedian
 rules:
 - MATCH,SELECT

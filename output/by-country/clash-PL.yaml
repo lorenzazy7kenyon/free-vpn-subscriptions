@@ -10,33 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: 🇵🇱PL_2|1.1MB/s
-  server: 132.243.212.124
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: pl2.relaysurf.icu
-  client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  server: 84.20.4.84
-  port: 19999
-  udp: true
-- type: vless
-  uuid: 2a30e0a3-ec32-4524-b928-5a0d44da3b1e
-  name: '🇵🇱 波兰 | POL #1'
-  server: 185.138.90.170
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: pl1.efv.me
-  client-fingerprint: firefox
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -44,19 +17,40 @@ proxies:
   server: 178.95.224.9
   port: 19999
   udp: true
-- type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  server: 212.2.39.52
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  server: 84.20.4.84
+  port: 19999
   udp: true
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
+- type: vmess
+  uuid: 059fda3e-5ca9-4fbd-dd89-01cc6d4bb5dd
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知71
+  server: 54.37.131.126
+  port: 80
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
 - type: vless
   uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: 🇳🇱 荷兰 | NLD
+  name: '🇵🇱 波兰 | POL #2'
+  server: 212.2.34.190
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 3f5607t.nl16.dunmore.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  name: 🇵🇱 波兰 | POL
   server: 212.2.34.190
   port: 443
   udp: true
@@ -70,7 +64,7 @@ proxies:
     short-id: 9efb5271d6c5a1c1
 - type: vless
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: 🇳🇱 荷兰 | NLD
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   server: 212.2.39.52
   port: 443
   udp: true
@@ -78,20 +72,15 @@ proxies:
   tls: true
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-  reality-opts:
-    public-key: U7ImjCYEBT1tWOuNwz06qezlLVXsXDkcwVUKfIwV6BM
-    short-id: 3c32e1d148f1b29c
-- type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: '🇳🇱 荷兰 | NLD #1'
-  server: 212.2.34.190
-  port: 443
+- type: hysteria2
+  password: fyxh5a8xc6d1myq5
+  name: '@V2rayNPVTConfig'
+  server: 135.126.121.90
+  port: 34966
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
+  sni: www.cloudwave.solutions
+  obfs: salamander
+  obfs-password: 6geq0safp8dq46zn
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -105,27 +94,25 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱PL_2|1.1MB/s
-  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  - 未知71
+  - '🇵🇱 波兰 | POL #2'
+  - 🇵🇱 波兰 | POL
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱 荷兰 | NLD
-  - '🇳🇱 荷兰 | NLD #1'
+  - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱PL_2|1.1MB/s
-  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  - '🇵🇱 波兰 | POL #1'
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  - 未知71
+  - '🇵🇱 波兰 | POL #2'
+  - 🇵🇱 波兰 | POL
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇳🇱 荷兰 | NLD
-  - 🇳🇱 荷兰 | NLD
-  - '🇳🇱 荷兰 | NLD #1'
+  - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 rules:
 - MATCH,SELECT

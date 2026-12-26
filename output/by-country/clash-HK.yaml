@@ -17,6 +17,17 @@ proxies:
   server: 47.242.116.137
   port: 10612
   udp: true
+- type: vless
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+  name: 香港2|@ripaojiedian
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -26,29 +37,26 @@ proxies:
   udp: true
 - type: vless
   uuid: a406f62a-d043-4660-8ea2-4501462e8032
-  name: 香港|@ripaojiedian
+  name: 🇭🇰 香港|@ripaojiedian
   server: 191.223.39.79
   port: 443
   udp: true
-  flow: xtls-rprx-vision
+  flow: xtls-rprx-vision-udp443
   network: tcp
   tls: true
   servername: www.17173.com
   client-fingerprint: chrome
 - type: vless
-  uuid: a406f62a-d043-4660-8ea2-4501462e8032
-  name: 🇭🇰 香港 | HKG
-  server: 191.223.39.79
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  name: 香港|@ripaojiedian
+  server: 181.215.18.22
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.17173.com
+  servername: www.ubuntu.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: pXPZwv2ozs6qlhDc_yQ6cQRHnSLEitYW999qyD3-qHM
-    short-id: c6b71ca78e0b8edf
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
@@ -59,22 +67,6 @@ proxies:
 - type: trojan
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   name: 🇦🇪[www.v2nodes.com] trojan-AE-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  name: 🇧🇪[www.v2nodes.com] trojan-BE-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -97,8 +89,40 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
 - type: trojan
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
+  name: 🇹🇷[www.v2nodes.com] trojan-TR-...
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
+  name: 🇧🇪[www.v2nodes.com] trojan-BE-...
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
+  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: e2f2d48f-de70-4854-a877-61accde2ede8
+  name: 🇬🇧[www.v2nodes.com] trojan-GB-...
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
+  name: 🇮🇹[www.v2nodes.com] trojan-IT-...
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -113,14 +137,6 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
 - type: trojan
-  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-  name: 🇵🇱[www.v2nodes.com] trojan-PL-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
   password: 4e9ba37c-f557-4f30-9603-7be27810b617
   name: 🇳🇴[www.v2nodes.com] trojan-NO-...
   server: 152.175.12.244
@@ -129,8 +145,8 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
 - type: trojan
-  password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
-  name: 🇮🇹[www.v2nodes.com] trojan-IT-...
+  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
+  name: 🇵🇱[www.v2nodes.com] trojan-PL-...
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -159,20 +175,22 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  - 香港2|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇭🇰 香港|@ripaojiedian
   - 香港|@ripaojiedian
-  - 🇭🇰 香港 | HKG
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - 🇦🇺[www.v2nodes.com] trojan-AU-...
   - 🇪🇸[www.v2nodes.com] trojan-ES-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
-  - 🇸🇪[www.v2nodes.com] trojan-SE-...
-  - 🇵🇱[www.v2nodes.com] trojan-PL-...
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇹🇷[www.v2nodes.com] trojan-TR-...
+  - 🇧🇪[www.v2nodes.com] trojan-BE-...
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
+  - 🇸🇪[www.v2nodes.com] trojan-SE-...
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇵🇱[www.v2nodes.com] trojan-PL-...
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
 - name: SELECT
@@ -180,20 +198,22 @@ proxy-groups:
   proxies:
   - AUTO
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #2'
+  - 香港2|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇭🇰 香港|@ripaojiedian
   - 香港|@ripaojiedian
-  - 🇭🇰 香港 | HKG
   - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
   - 🇦🇺[www.v2nodes.com] trojan-AU-...
   - 🇪🇸[www.v2nodes.com] trojan-ES-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
-  - 🇸🇪[www.v2nodes.com] trojan-SE-...
-  - 🇵🇱[www.v2nodes.com] trojan-PL-...
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇹🇷[www.v2nodes.com] trojan-TR-...
+  - 🇧🇪[www.v2nodes.com] trojan-BE-...
+  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇬🇧[www.v2nodes.com] trojan-GB-...
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
+  - 🇸🇪[www.v2nodes.com] trojan-SE-...
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇵🇱[www.v2nodes.com] trojan-PL-...
   - 🇺🇦[www.v2nodes.com] trojan-UA-...
   - 🇿🇦[www.v2nodes.com] trojan-ZA-...
 rules:
