@@ -10,30 +10,37 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  server: 2.27.130.64
+  port: 443
+  udp: true
+  network: tcp
 - type: vmess
   uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知29
+  name: 未知26
   server: 38.107.234.57
   port: 80
   udp: true
   ws-opts:
     path: /vmess/
-    headers:
-      Host: google.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知29
+  - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 未知26
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知29
+  - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 未知26
 rules:
 - MATCH,SELECT
