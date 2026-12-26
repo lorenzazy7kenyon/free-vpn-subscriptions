@@ -12,6 +12,17 @@ dns:
 proxies:
 - type: vless
   uuid: 55bd4521-3f45-4749-9855-6f37d0140984
+  name: '🇩🇪 德国 | DEU #22'
+  server: 196.196.148.187
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 33999at.de22.hopnode.icu
+  client-fingerprint: chrome
+- type: vless
+  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
   name: 🇩🇪 德国 | DEU
   server: 196.196.148.187
   port: 443
@@ -24,30 +35,19 @@ proxies:
   reality-opts:
     public-key: HTvcrX7gBbvxwZ_0Ok-P8fB_3tYJI_AxdnLi6qzpW2Q
     short-id: 217d9020b82aa769
-- type: vless
-  uuid: 55bd4521-3f45-4749-9855-6f37d0140984
-  name: '🇩🇪 德国 | DEU #22'
-  server: 196.196.148.187
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 33999at.de22.hopnode.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU
   - '🇩🇪 德国 | DEU #22'
+  - 🇩🇪 德国 | DEU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU
   - '🇩🇪 德国 | DEU #22'
+  - 🇩🇪 德国 | DEU
 rules:
 - MATCH,SELECT

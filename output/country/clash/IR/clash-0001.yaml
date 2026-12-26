@@ -10,6 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: b831381d-6324-4d53-ad4f-8cda48b30811
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知32
+  server: 185.143.234.120
+  port: 80
+  udp: true
+  ws-opts:
+    path: /graphql
+    headers:
+      Host: koochehpas.com
 - type: hysteria2
   password: cust-2530ca
   name: '@bored_vpn'
@@ -26,11 +39,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知32
   - '@bored_vpn'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知32
   - '@bored_vpn'
 rules:
 - MATCH,SELECT

@@ -17,32 +17,6 @@ proxies:
   server: 213.176.92.148
   port: 40647
   udp: true
-- type: vmess
-  uuid: db50a20e-7ff5-4e70-948f-17cc9ca7c154
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知100
-  server: 91.217.76.237
-  port: 443
-  udp: true
-  tls: true
-  servername: renderer-stream-2-62.mirra.now
-  ws-opts:
-    path: /api/v1/gpu-stream/socket
-    headers:
-      Host: renderer-stream-2-62.mirra.now
-- type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: '🇹🇷 土耳其 | TUR #2'
-  server: 164.5.225.111
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: firefox
 - type: vless
   uuid: 45e66283-51ea-4184-8104-bef27b73b989
   name: 🇹🇷 土耳其 | TUR
@@ -57,6 +31,17 @@ proxies:
   reality-opts:
     public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
     short-id: 35743ad235e9b7aa
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: '🇹🇷 土耳其 | TUR #2'
+  server: 164.5.225.111
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: firefox
 - type: hysteria2
   password: 6aab8efdf13945829ae3699c342be406
   name: Telegram:@v2rayng3
@@ -73,18 +58,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - 未知100
-  - '🇹🇷 土耳其 | TUR #2'
   - 🇹🇷 土耳其 | TUR
+  - '🇹🇷 土耳其 | TUR #2'
   - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  - 未知100
-  - '🇹🇷 土耳其 | TUR #2'
   - 🇹🇷 土耳其 | TUR
+  - '🇹🇷 土耳其 | TUR #2'
   - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT

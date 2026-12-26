@@ -24,6 +24,17 @@ proxies:
   server: 198.244.202.215
   port: 19999
   udp: true
+- type: vmess
+  uuid: 32adde06-2036-416a-de77-2665d5205883
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知7
+  server: 13.140.68.94
+  port: 80
+  udp: true
+  ws-opts:
+    path: /@nkka404
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
@@ -39,6 +50,7 @@ proxy-groups:
   proxies:
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 未知7
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 - name: SELECT
   type: select
@@ -46,6 +58,7 @@ proxy-groups:
   - AUTO
   - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
+  - 未知7
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 rules:
 - MATCH,SELECT

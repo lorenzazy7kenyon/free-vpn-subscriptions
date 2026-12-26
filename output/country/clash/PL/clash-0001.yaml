@@ -13,30 +13,27 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
-  server: 178.95.224.9
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  server: 84.20.4.84
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  server: 84.20.4.84
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  server: 178.95.224.9
   port: 19999
   udp: true
-- type: vmess
-  uuid: 059fda3e-5ca9-4fbd-dd89-01cc6d4bb5dd
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知71
-  server: 54.37.131.126
-  port: 80
+- type: vless
+  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
+  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
+  server: 212.2.39.52
+  port: 443
   udp: true
-  ws-opts:
-    path: /
-    headers:
-      Host: google.whatsapp.snapp.torob.basalam.hesanid8.ir.
+  network: tcp
+  tls: true
+  servername: 8d3887t.nl25.h1clayd.shop
+  client-fingerprint: chrome
 - type: vless
   uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
   name: '🇵🇱 波兰 | POL #2'
@@ -62,16 +59,6 @@ proxies:
   reality-opts:
     public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
     short-id: 9efb5271d6c5a1c1
-- type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  server: 212.2.39.52
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
 - type: hysteria2
   password: fyxh5a8xc6d1myq5
   name: '@V2rayNPVTConfig'
@@ -94,24 +81,22 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  - 未知71
+  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - '🇵🇱 波兰 | POL #2'
   - 🇵🇱 波兰 | POL
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
   - 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  - 未知71
+  - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - '🇵🇱 波兰 | POL #2'
   - 🇵🇱 波兰 | POL
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
   - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 rules:
