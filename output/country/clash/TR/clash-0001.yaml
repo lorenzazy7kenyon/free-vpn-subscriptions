@@ -15,36 +15,36 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知71
-  server: 168.222.66.17
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
   name: 未知122
   server: 168.222.66.15
   port: 11371
   udp: true
   tls: true
   servername: xmflhpy.com
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知71
+  server: 168.222.66.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知71
   - 未知122
+  - 未知71
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知71
   - 未知122
+  - 未知71
 rules:
 - MATCH,SELECT

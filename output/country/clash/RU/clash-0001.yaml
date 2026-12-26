@@ -21,6 +21,16 @@ proxies:
   servername: api.visteno.site
   client-fingerprint: chrome
 - type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  name: 🇫🇮FI_2|1.0MB/s
+  server: 45.88.182.244
+  port: 8443
+  udp: true
+  network: tcp
+  tls: true
+  servername: stream.study.golangwikito.cfd
+  client-fingerprint: firefox
+- type: vless
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
   name: 🇮🇹 意大利 | ITA
   server: 201.24.113.15
@@ -47,6 +57,13 @@ proxies:
     path: /apifp=chrome
     headers:
       Host: rockdash113.argonaft2.online
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  name: 🇩🇪DE_1|1.1MB/s
+  server: 185.184.128.1
+  port: 22
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -54,14 +71,18 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
+  - 🇫🇮FI_2|1.0MB/s
   - 🇮🇹 意大利 | ITA
   - '🇮🇹 意大利 | ITA #2'
+  - 🇩🇪DE_1|1.1MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇨🇿[www.v2nodes.com] vless-CZ-1...
+  - 🇫🇮FI_2|1.0MB/s
   - 🇮🇹 意大利 | ITA
   - '🇮🇹 意大利 | ITA #2'
+  - 🇩🇪DE_1|1.1MB/s
 rules:
 - MATCH,SELECT
