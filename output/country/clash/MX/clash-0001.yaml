@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽[www.v2nodes.com] ss-MX-1626...
+  server: 151.242.20.27
+  port: 19999
+  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -28,6 +35,20 @@ proxies:
   server: 151.242.20.18
   port: 19999
   udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.36-0196
+  server: 151.242.20.36
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.9-0276
+  server: 151.242.20.9
+  port: 19999
+  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
@@ -42,13 +63,6 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇦UA-178.93.231.9-0193
-  server: 178.93.231.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇺🇦UA-178.93.231.18-0195
   server: 178.93.231.18
   port: 19999
@@ -56,22 +70,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽MX-151.242.20.36-0196
-  server: 151.242.20.36
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽[www.v2nodes.com] ss-MX-1626...
-  server: 151.242.20.27
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇲🇽MX-151.242.20.9-0276
-  server: 151.242.20.9
+  name: 🇺🇦UA-178.93.231.9-0193
+  server: 178.93.231.9
   port: 19999
   udp: true
 proxy-groups:
@@ -80,25 +80,25 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽MX-151.242.20.18-0203
-  - 🇲🇽 墨西哥 | MEX
-  - 🇺🇦UA-178.93.231.9-0193
-  - 🇺🇦UA-178.93.231.18-0195
   - 🇲🇽MX-151.242.20.36-0196
-  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
   - 🇲🇽MX-151.242.20.9-0276
+  - 🇲🇽 墨西哥 | MEX
+  - 🇺🇦UA-178.93.231.18-0195
+  - 🇺🇦UA-178.93.231.9-0193
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
   - 🇲🇽 墨西哥 | MEX
   - 🇲🇽MX-151.242.20.18-0203
-  - 🇲🇽 墨西哥 | MEX
-  - 🇺🇦UA-178.93.231.9-0193
-  - 🇺🇦UA-178.93.231.18-0195
   - 🇲🇽MX-151.242.20.36-0196
-  - 🇲🇽[www.v2nodes.com] ss-MX-1626...
   - 🇲🇽MX-151.242.20.9-0276
+  - 🇲🇽 墨西哥 | MEX
+  - 🇺🇦UA-178.93.231.18-0195
+  - 🇺🇦UA-178.93.231.9-0193
 rules:
 - MATCH,SELECT

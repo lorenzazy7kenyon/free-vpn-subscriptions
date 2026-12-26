@@ -11,17 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: ecc0e60a-f2cc-4266-8353-b228df89730a
-  name: 🏳[www.v2nodes.com] vless-
-  server: 150.241.87.52
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: pl.galacticworld.online
-  client-fingerprint: chrome
-- type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: 🇸🇪[www.v2nodes.com] vless-SE-1...
   server: 138.124.86.230
@@ -31,13 +20,6 @@ proxies:
   tls: true
   servername: 138-124-86-230.sslip.io
   client-fingerprint: firefox
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
-  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -66,17 +48,13 @@ proxies:
   server: 45.159.13.9
   port: 19999
   udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知90
-  server: 45.159.13.8
-  port: 1270
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
+  server: 138.199.55.243
+  port: 19999
   udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: hysteria2
   password: d4ca9415f0eac7897472e1e5b86d2e96
   name: '@OutlineReleasedKey #4'
@@ -90,27 +68,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🏳[www.v2nodes.com] vless-
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 未知90
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '@OutlineReleasedKey #4'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🏳[www.v2nodes.com] vless-
   - 🇸🇪[www.v2nodes.com] vless-SE-1...
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 未知90
+  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
   - '@OutlineReleasedKey #4'
 rules:
 - MATCH,SELECT

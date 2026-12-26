@@ -13,17 +13,38 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
-  server: 84.20.4.84
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  server: 178.95.224.9
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇵🇱[www.v2nodes.com] ss-PL-1625...
-  server: 178.95.224.9
+  name: 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  server: 84.20.4.84
   port: 19999
   udp: true
+- type: vless
+  uuid: 645710cd-317d-420b-bb07-db6620cc65d0
+  name: 🇩🇪 德国 | DEU 6
+  server: 135.126.85.18
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: quill-harbor.cdn.cachefleet.com
+  client-fingerprint: qq
+- type: vless
+  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
+  name: 🇳🇱[www.v2nodes.com] vless-NL-1...
+  server: 212.2.34.190
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 3f5607t.nl16.dunmore.icu
+  client-fingerprint: firefox
 - type: vless
   uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
   name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
@@ -34,31 +55,6 @@ proxies:
   tls: true
   servername: 8d3887t.nl25.h1clayd.shop
   client-fingerprint: chrome
-- type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: '🇵🇱 波兰 | POL #2'
-  server: 212.2.34.190
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: 🇵🇱 波兰 | POL
-  server: 212.2.34.190
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: OjLew3k2i-OMQApqO51ESZywLjXGpYr2CVEy7TE0mWk
-    short-id: 9efb5271d6c5a1c1
 - type: hysteria2
   password: fyxh5a8xc6d1myq5
   name: '@V2rayNPVTConfig'
@@ -81,22 +77,22 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  - 🇩🇪 德国 | DEU 6
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🇵🇱 波兰 | POL #2'
-  - 🇵🇱 波兰 | POL
   - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
   - 🇵🇱[www.v2nodes.com] ss-PL-1625...
+  - 🇵🇱[www.v2nodes.com] ss-PL-1626...
+  - 🇩🇪 德国 | DEU 6
+  - 🇳🇱[www.v2nodes.com] vless-NL-1...
   - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - '🇵🇱 波兰 | POL #2'
-  - 🇵🇱 波兰 | POL
   - '@V2rayNPVTConfig'
   - '@OutlineReleasedKey'
 rules:
