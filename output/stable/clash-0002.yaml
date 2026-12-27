@@ -11,40 +11,76 @@ dns:
   - 8.8.8.8
 proxies:
 - type: ss
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  name: 🇩🇪 德国 | DEU 2
-  server: 185.184.128.1
-  port: 22
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  server: 8.216.17.52
+  port: 5555
   udp: true
-- type: vless
-  uuid: 5e080dc4-90ba-4cf1-b87b-cb6c1618c441
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  server: 212.2.34.190
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  server: 8.216.18.189
+  port: 5555
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 3f5607t.nl16.dunmore.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
-  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
-  server: 150.95.109.109
-  port: 2086
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  server: 8.216.9.42
+  port: 5555
   udp: true
-  network: tcp
-- type: vless
-  uuid: 2d6b68d0-8376-4338-8225-db1c8226a6eb
-  name: '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
-  server: 212.2.39.52
-  port: 443
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  server: 8.216.15.30
+  port: 5555
   udp: true
-  network: tcp
-  tls: true
-  servername: 8d3887t.nl25.h1clayd.shop
-  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  server: 8.216.6.223
+  port: 5555
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  server: 47.74.17.125
+  port: 5555
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  server: 8.216.9.217
+  port: 5555
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  server: 8.216.14.94
+  port: 5555
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: '123456'
+  name: '🏳[www.v2nodes.com] ss- #14'
+  server: 8.209.221.90
+  port: 5555
+  udp: true
+- type: trojan
+  password: fa44af33-4a12-4967-838a-23cbf2c1b21f
+  name: 美国5|@ripaojiedian
+  server: 38.106.19.247
+  port: 22301
+  udp: true
+  sni: qwec35.sadmartini.com
+  skip-cert-verify: true
 - type: vmess
   uuid: 3ce657b3-57bd-48ff-b402-3a9ed91583a7
   alterId: 0
@@ -59,16 +95,48 @@ proxies:
     headers:
       Host: tunel-lxxn.povrak.ir
 - type: vmess
-  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71
   alterId: 0
   cipher: auto
-  network: ws
-  name: 未知119
-  server: 120.48.133.162
-  port: 10086
+  network: tcp
+  name: 未知99
+  server: girm.thugiping.com
+  port: 4489
   udp: true
-  ws-opts:
-    path: /
+- type: vmess
+  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知73
+  server: gote.thugiping.com
+  port: 5589
+  udp: true
+- type: vless
+  uuid: c053afcc-58b1-42d2-98cd-9709a96fddb6
+  name: 日本5|@ripaojiedian
+  server: 172.81.96.32
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: ecf94f91-d273-44d6-aa61-b57b67668141
+  name: 🇯🇵 日本 | JPN
+  server: 172.81.96.32
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: L2PXlm7SPJfrbtRYr_AFKBurqhnI3K8HCRa9udBgcxw
+    short-id: 6fe1b8edbe2e29e7
 - type: vless
   uuid: 39947382-3212-41c9-bc3a-589574ac8b23
   name: '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
@@ -81,47 +149,33 @@ proxies:
     headers:
       Host: uae.unixzone.us
 - type: vmess
-  uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71
+  uuid: 082ed479-914d-4d72-98f7-9e8ffa1636d4
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知99
-  server: girm.thugiping.com
-  port: 4489
+  name: 未知47
+  server: spain.smartpump.ir
+  port: 5049
   udp: true
 - type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: 🇹🇷[www.v2nodes.com] vless-TR-1...
-  server: 6eceedt.tr2.safetunn.shop
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  name: '🇰🇿 哈萨克斯坦 | KAZ #2'
+  server: 2.27.130.64
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: 6eceedt.tr2.safetunn.shop
-  client-fingerprint: chrome
-- type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: 🇹🇷 土耳其 | TUR
-  server: 164.5.225.111
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: 6eceedt.tr2.safetunn.shop
+  servername: kz.pink-service.ru
   client-fingerprint: firefox
-  reality-opts:
-    public-key: oRR27NrdJGzUePePlioVeOrSjROlwzTDIqORVGZm4jY
-    short-id: 35743ad235e9b7aa
 - type: vmess
   uuid: 082ed479-914d-4d72-98f7-9e8ffa1636d4
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知35
+  name: 未知43
   server: spain.smartpump.ir
-  port: 2015
+  port: 2045
   udp: true
 - type: vmess
   uuid: db266163-bcd8-4d17-bd11-89dc2d47fe71
@@ -137,19 +191,97 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知43
+  name: 未知35
   server: spain.smartpump.ir
-  port: 2045
+  port: 2015
   udp: true
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇹🇷[www.v2nodes.com] vless-TR-1...
+  server: 6eceedt.tr2.safetunn.shop
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: 6eceedt.tr2.safetunn.shop
+  client-fingerprint: chrome
 - type: vmess
-  uuid: e0e09a65-9868-43de-9265-0af95e8b4dd8
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知134
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  ws-opts:
+    path: /
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇳🇬NG_1|1.9MB/s
+  server: 31.57.98.9
+  port: 19999
+  udp: true
+- type: vless
+  uuid: de992a29-f171-457c-9ef3-ee6c74c55097
+  name: 🇯🇵 日本 | JPN 2
+  server: 96.62.214.20
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  server: 158.173.18.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  server: 158.173.18.209
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #17'
+  server: 151.241.36.9
+  port: 19999
+  udp: true
+- type: trojan
+  password: 918cca0d-641f-4160-b3d2-1e48c15d1dd0
+  name: 台湾1|@ripaojiedian
+  server: zhilegelian444.bpca2026.top
+  port: 443
+  udp: true
+  sni: zhilegelian444.bpca2026.top
+  skip-cert-verify: true
+- type: vmess
+  uuid: fa27ff3b-936c-43f7-84d2-f138c7ea2e6c
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知73
-  server: gote.thugiping.com
-  port: 5589
+  name: 未知78
+  server: fi.c.digistoretg.ir
+  port: 6060
   udp: true
+- type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
 - type: vless
   uuid: 965ffbbe-c6b6-4d5f-8dea-6d8abc55d9c0
   name: 🇦🇪[www.v2nodes.com] vless-AE-1...
@@ -161,38 +293,54 @@ proxies:
     path: /vless
     headers:
       Host: 95.174.68.188
-- type: vmess
-  uuid: 082ed479-914d-4d72-98f7-9e8ffa1636d4
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知47
-  server: spain.smartpump.ir
-  port: 5049
-  udp: true
-- type: vmess
-  uuid: fa27ff3b-936c-43f7-84d2-f138c7ea2e6c
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知78
-  server: fi.c.digistoretg.ir
-  port: 6060
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  server: 123.31.38.177
-  port: 19999
-  udp: true
 - type: vless
-  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
-  name: 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  server: 2.27.130.64
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  name: '🇮🇳 印度 | IND #1'
+  server: 217.217.250.170
   port: 443
   udp: true
+  flow: xtls-rprx-vision
   network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: fe5388d5-f4b3-4e61-a9fc-d30dcde1eff6
+  name: 香港2|@ripaojiedian
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: f23bb427-c1f9-4373-876c-2f43e9f790f3
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: HK5
+  server: qtkdr8jxe3wefxjm.v.3dns.vip
+  port: 443
+  udp: true
+  tls: true
+  servername: qtkdr8jxe3wefxjm.v.3dns.vip
+  ws-opts:
+    path: /ws-vmess
+    headers:
+      Host: qTKDR8jXE3wEFxJM.v.3dns.vip
+- type: vless
+  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
+  name: 🇦🇺[www.v2nodes.com] vless-AU-1...
+  server: 203.57.51.177
+  port: 8443
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 203.57.51.177
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
@@ -200,30 +348,242 @@ proxies:
   server: 102.37.156.224
   port: 443
   udp: true
+- type: vless
+  uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
+  name: 香港|@ripaojiedian
+  server: 181.215.18.22
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇿🇦ZA_1|1.7MB/s
-  server: 217.217.207.18
+  name: '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  server: 149.88.107.47
+  port: 19999
+  udp: true
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇸🇬 新加坡|@ripaojiedian 2
+  server: 91.124.168.6
+  port: 11371
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇬 新加坡2|@ripaojiedian
+  server: 91.124.168.9
   port: 19999
   udp: true
 - type: vless
-  uuid: cda0862a-0f87-4be9-8ed8-1d0c9e382839
-  name: '🇺🇸 美国 | USA #4'
-  server: 9.247.54.226
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇸🇬 新加坡3|@ripaojiedian
+  server: 91.124.168.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: vmess
+  uuid: f8c8dc3d-0d37-46b0-8b34-a7232882fcfe
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知133 991.0KB/s
+  server: 149.88.23.207
+  port: 18000
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  server: 149.88.107.74
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇱🇰[www.v2nodes.com] ss-LK-1626...
+  server: 95.134.118.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  server: 158.173.142.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #19'
+  server: 149.88.106.74
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: NL_speednode_0069
+  server: 217.119.143.9
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  server: 151.247.44.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  server: 152.233.3.33
+  port: 19999
+  udp: true
+- type: trojan
+  password: 5931134d1cde66bf83a54acdfebe7ab2
+  name: 🇲🇾[www.v2nodes.com] trojan-MY-...
+  server: 47.250.84.25
+  port: 443
+  udp: true
+  sni: 47.250.84.25
+- type: vless
+  uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
+  name: 台湾|@ripaojiedian
+  server: 130.94.36.68
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 5c03c190-b7e7-40ee-bdff-df71a1be8e29
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  server: 217.142.185.237
+  port: 2053
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 217.142.185.237
+- type: vless
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  name: 🇮🇩[www.v2nodes.com] vless-ID-1...
+  server: 168.110.215.172
+  port: 8443
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
+- type: vless
+  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
+  name: 韩国|@ripaojiedian
+  server: 89.19.49.175
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 89900e62-0bb3-410e-991f-73001837294c
+  name: 新加坡|@ripaojiedian
+  server: 38.127.216.82
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: 32adde06-2036-416a-de77-2665d5205883
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知57
+  server: 13.140.68.94
+  port: 80
+  udp: true
+  ws-opts:
+    path: /@nkka404
+- type: vless
+  uuid: 9744a73b-359d-4524-818d-0935f015692c
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+  server: 213.35.126.38
+  port: 443
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 213.35.126.38
+- type: vless
+  uuid: eb6b6847-96fa-4c2d-a1a5-7e57c9dec180
+  name: 新加坡2|@ripaojiedian
+  server: 107.149.188.183
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vmess
+  uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知119
+  server: 120.48.133.162
+  port: 10086
+  udp: true
+  ws-opts:
+    path: /
+- type: vless
+  uuid: 1f0815cc-b9e7-4511-ad27-c01c73fcbf91
+  name: '🇻🇳 越南 | VNM #1'
+  server: 146.196.67.231
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 64f1b1f0-6544-41c0-9ebf-c57997383b63
+  name: TH_speednode_0150
+  server: 119.59.98.52
   port: 443
   udp: true
   network: tcp
   tls: true
-  servername: 35295cx.us8.h1clayd.click
-  client-fingerprint: firefox
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  server: 38.207.142.92
-  port: 3443
-  udp: true
+  servername: www.cloudflare.com
+  client-fingerprint: chrome
 - type: vmess
   uuid: ffa7b2ef-fffe-4643-b67c-f9fb9fa65766
   alterId: 0
@@ -233,6 +593,22 @@ proxies:
   server: sw4.thugiping.com
   port: 443
   udp: true
+- type: vmess
+  uuid: ffa7b2ef-fffe-4643-b67c-f9fb9fa65766
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知118
+  server: hl33.thugiping.com
+  port: 443
+  udp: true
+- type: vless
+  uuid: b83faafc-cbb7-4655-99d4-2c4c39a49d1b
+  name: 🇻🇳[www.v2nodes.com] vless-VN-1...
+  server: 150.95.109.109
+  port: 2086
+  udp: true
+  network: tcp
 - type: vmess
   uuid: a6bb2eee-a2dc-4511-8e10-5178ac7f9dfb
   alterId: 0
@@ -247,83 +623,55 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知118
-  server: hl33.thugiping.com
-  port: 443
-  udp: true
-- type: vmess
-  uuid: ffa7b2ef-fffe-4643-b67c-f9fb9fa65766
-  alterId: 0
-  cipher: auto
-  network: tcp
   name: 未知9
   server: hlhl.thugiping.com
   port: 6670
   udp: true
-- type: trojan
-  password: 64b75894-2dce-489d-8ccf-bf32eb5c1225
-  name: 🇪🇸[www.v2nodes.com] trojan-ES-...
-  server: 152.175.12.244
-  port: 55619
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  server: 123.31.38.177
+  port: 19999
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
-  name: 🇦🇪[www.v2nodes.com] trojan-AE-...
-  server: 152.175.12.244
-  port: 55619
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
+  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  server: 38.207.142.92
+  port: 3443
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
-  name: 🇧🇪[www.v2nodes.com] trojan-BE-...
-  server: 152.175.12.244
-  port: 55619
+- type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  name: '🇩🇪 德国 | DEU #7'
+  server: r8.pythonmakemigreat.wiki
+  port: 443
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: e2f2d48f-de70-4854-a877-61accde2ede8
-  name: 🇬🇧[www.v2nodes.com] trojan-GB-...
-  server: 152.175.12.244
-  port: 55619
+  network: tcp
+  tls: true
+  servername: cdn.study.golangwikito.cfd
+  client-fingerprint: ios
+- type: vless
+  uuid: a406f62a-d043-4660-8ea2-4501462e8032
+  name: 🇭🇰 香港|@ripaojiedian
+  server: 191.223.39.79
+  port: 443
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 9a08e96f-d240-4464-aa11-9303fe9af3bf
-  name: 🇵🇱[www.v2nodes.com] trojan-PL-...
-  server: 152.175.12.244
-  port: 55619
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: ced310d4-b55a-484a-a048-7d5151347c55
+  name: '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
+  server: specialforces.asia
+  port: 443
   udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 2c9c8720-b76c-4249-a4dc-612732d6a469
-  name: 🇹🇷[www.v2nodes.com] trojan-TR-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: ca51d8ac-3ad4-4266-b038-bfc478c068d5
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: 3eb7c0bc-7e98-4eb2-bcda-a083b977c843
-  name: 🇸🇪[www.v2nodes.com] trojan-SE-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
+  network: tcp
+  tls: true
+  servername: m.zoom.us
+  client-fingerprint: chrome
 - type: trojan
   password: eadc39f6-48cf-4f35-b786-7d8606bb01a8
   name: 🇮🇹[www.v2nodes.com] trojan-IT-...
@@ -332,63 +680,24 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
-- type: hysteria2
-  password: ff7af332-575f-4078-b4cc-0c6945a90fa6
-  name: '@OutlineReleasedKey #6'
-  server: 66.90.116.144
-  port: 443
+- type: vless
+  uuid: 25f86cb1-2140-4085-abcb-c3a0ea7a4be0
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
+  server: ov-france1.09vpn.com
+  port: 80
   udp: true
-  sni: app.streamru30.net
+  network: ws
+  ws-opts:
+    path: /vless/
+    headers:
+      Host: ov-france1.09vpn.com
 - type: hysteria2
-  password: 6aab8efdf13945829ae3699c342be406
-  name: Telegram:@v2rayng3
-  server: 31.76.80.69
-  port: 443
+  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
+  name: '@OutlineReleasedKey #3'
+  server: 31.56.184.37
+  port: 37447
   udp: true
-  sni: fiproxy1.lockdwn.com
-  obfs: salamander
-  obfs-password: uw9b2qq5rx
-- type: hysteria2
-  password: 55sr4jfcmwvaddh4
-  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
-  server: dl.shayanshopsoftnew.ir
-  port: 27822
-  udp: true
-  sni: dl.shayanshopsoftnew.ir
-  obfs: salamander
-  obfs-password: eqzkfwjlso4xl4dn
-- type: hysteria2
-  password: 21a94b87-449a-4542-8537-af5f97599d5b
-  name: '@VPsave'
-  server: 134.65.224.86
-  port: 33000
-  udp: true
-  sni: hy1.kipfel.dev
-- type: hysteria2
-  password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
-  name: '@confiig_hub #1'
-  server: 130.49.161.70
-  port: 443
-  udp: true
-  sni: hy2.aspidnet.xyz
-  obfs: salamander
-  obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
-- type: hysteria2
-  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
-  name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  server: 54.213.89.22
-  port: 443
-  udp: true
-  sni: vk.com
-  skip-cert-verify: true
-- type: hysteria2
-  password: AJ02ZEa6nTedX4HpVsdk
-  name: 🚹100@v2ray_configs_pools
-  server: 176.122.142.220
-  port: 8444
-  udp: true
-  sni: www.lovelive-anime.jp
-  skip-cert-verify: true
+  sni: sin.wolfrzb.com
 - type: hysteria2
   password: 04920673-035c-410d-94e4-5b1469d3fb6f
   name: '@OutlineReleasedKey'
@@ -396,13 +705,6 @@ proxies:
   port: 42848
   udp: true
   sni: ''
-- type: hysteria2
-  password: d4ca9415f0eac7897472e1e5b86d2e96
-  name: '@OutlineReleasedKey #5'
-  server: 50.7.38.243
-  port: 443
-  udp: true
-  sni: promo.betust.net
 - type: hysteria2
   password: KevinZakarian
   name: 🩵+@Azarakhsh_Proxy+🩷
@@ -414,12 +716,63 @@ proxies:
   obfs: salamander
   obfs-password: KevinZakarian
 - type: hysteria2
-  password: 4e6e5846-ba8a-4282-8ba4-83f7512ea07a
-  name: '@OutlineReleasedKey #3'
-  server: 31.56.184.37
-  port: 37447
+  password: d4ca9415f0eac7897472e1e5b86d2e96
+  name: '@OutlineReleasedKey #5'
+  server: 50.7.38.243
+  port: 443
   udp: true
-  sni: sin.wolfrzb.com
+  sni: promo.betust.net
+- type: hysteria2
+  password: 2c366360-0333-4738-9423-6d5b378e3594
+  name: 🚹97@v2ray_configs_pools
+  server: 108.181.9.242
+  port: 443
+  udp: true
+  sni: iosapps.itunes.apple.com
+  skip-cert-verify: true
+- type: hysteria2
+  password: 6aab8efdf13945829ae3699c342be406
+  name: Telegram:@v2rayng3
+  server: 31.76.80.69
+  port: 443
+  udp: true
+  sni: fiproxy1.lockdwn.com
+  obfs: salamander
+  obfs-password: uw9b2qq5rx
+- type: hysteria2
+  password: p7Q76LzlnS4hIzr1W3staBOnUe_WwSkR
+  name: '@confiig_hub #1'
+  server: 130.49.161.70
+  port: 443
+  udp: true
+  sni: hy2.aspidnet.xyz
+  obfs: salamander
+  obfs-password: rG07s3COMIEvdnQipRyWzx_H_2xygNC3
+- type: hysteria2
+  password: 55sr4jfcmwvaddh4
+  name: ' ⚜️Join ->[Telegram:tik7net_vp...'
+  server: dl.shayanshopsoftnew.ir
+  port: 27822
+  udp: true
+  sni: dl.shayanshopsoftnew.ir
+  obfs: salamander
+  obfs-password: eqzkfwjlso4xl4dn
+- type: hysteria2
+  password: AJ02ZEa6nTedX4HpVsdk
+  name: 🚹100@v2ray_configs_pools
+  server: 176.122.142.220
+  port: 8444
+  udp: true
+  sni: www.lovelive-anime.jp
+  skip-cert-verify: true
+- type: hysteria2
+  password: qQe1z5kU8kN6SlKnDt9Ru3Qp
+  name: 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  server: 54.213.89.22
+  port: 443
+  udp: true
+  sni: vk.com
+  skip-cert-verify: true
 - type: hysteria2
   password: b652305a-0c63-4527-8cb3-0ea582076124
   name: '@OutlineReleasedKey #4'
@@ -427,16 +780,6 @@ proxies:
   port: 2443
   udp: true
   sni: rs6.freeguard.org
-- type: hysteria2
-  password: kZcIGgZ56NMs0lhYOyHoBdhTmTZoibQU
-  name: 🇳🇱 荷兰 | NLD
-  server: 172.233.38.91
-  port: 47751
-  udp: true
-  sni: api.push.apple.com
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: wyoOcudctAvHXATWFq6_2dNYgOD3htWY
 - type: hysteria2
   password: 71rv8razg7dylovi
   name: '@EXPRESSVPN_420'
@@ -447,124 +790,195 @@ proxies:
   obfs: salamander
   obfs-password: ovhugc2itg9w5jyx
 - type: hysteria2
-  password: 2c366360-0333-4738-9423-6d5b378e3594
-  name: 🚹97@v2ray_configs_pools
-  server: 108.181.9.242
-  port: 443
+  password: 21a94b87-449a-4542-8537-af5f97599d5b
+  name: '@VPsave'
+  server: 134.65.224.86
+  port: 33000
   udp: true
-  sni: iosapps.itunes.apple.com
-  skip-cert-verify: true
+  sni: hy1.kipfel.dev
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇩🇪 德国 | DEU 2
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - '🏳[www.v2nodes.com] ss- #14'
+  - 美国5|@ripaojiedian
   - 未知61
-  - 未知119
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 未知99
-  - 🇹🇷[www.v2nodes.com] vless-TR-1...
-  - 🇹🇷 土耳其 | TUR
-  - 未知35
-  - 未知5
-  - 未知43
   - 未知73
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 日本5|@ripaojiedian
+  - 🇯🇵 日本 | JPN
+  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 未知47
+  - '🇰🇿 哈萨克斯坦 | KAZ #2'
+  - 未知43
+  - 未知5
+  - 未知35
+  - 🇹🇷[www.v2nodes.com] vless-TR-1...
+  - 未知134
+  - 🇳🇬NG_1|1.9MB/s
+  - 🇯🇵 日本 | JPN 2
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  - 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  - '🏳[www.v2nodes.com] ss- #17'
+  - 台湾1|@ripaojiedian
   - 未知78
-  - 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - '🇮🇳 印度 | IND #1'
+  - 香港2|@ripaojiedian
+  - HK5
+  - 🇦🇺[www.v2nodes.com] vless-AU-1...
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - 🇿🇦ZA_1|1.7MB/s
-  - '🇺🇸 美国 | USA #4'
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 香港|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬 新加坡|@ripaojiedian 2
+  - 🇸🇬 新加坡2|@ripaojiedian
+  - 🇸🇬 新加坡3|@ripaojiedian
+  - 未知133 991.0KB/s
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 🇱🇰[www.v2nodes.com] ss-LK-1626...
+  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - '🏳[www.v2nodes.com] ss- #19'
+  - NL_speednode_0069
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 台湾|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - 韩国|@ripaojiedian
+  - 新加坡|@ripaojiedian
+  - 未知57
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+  - 新加坡2|@ripaojiedian
+  - 未知119
+  - '🇻🇳 越南 | VNM #1'
+  - TH_speednode_0150
   - 未知90
-  - 未知105
   - 未知118
+  - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - 未知105
   - 未知9
-  - 🇪🇸[www.v2nodes.com] trojan-ES-...
-  - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇬🇧[www.v2nodes.com] trojan-GB-...
-  - 🇵🇱[www.v2nodes.com] trojan-PL-...
-  - 🇹🇷[www.v2nodes.com] trojan-TR-...
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
-  - 🇸🇪[www.v2nodes.com] trojan-SE-...
+  - 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - '🇩🇪 德国 | DEU #7'
+  - 🇭🇰 香港|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
-  - '@OutlineReleasedKey #6'
-  - Telegram:@v2rayng3
-  - ' ⚜️Join ->[Telegram:tik7net_vp...'
-  - '@VPsave'
-  - '@confiig_hub #1'
-  - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🚹100@v2ray_configs_pools
-  - '@OutlineReleasedKey'
-  - '@OutlineReleasedKey #5'
-  - 🩵+@Azarakhsh_Proxy+🩷
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   - '@OutlineReleasedKey #3'
-  - '@OutlineReleasedKey #4'
-  - 🇳🇱 荷兰 | NLD
-  - '@EXPRESSVPN_420'
+  - '@OutlineReleasedKey'
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - '@OutlineReleasedKey #5'
   - 🚹97@v2ray_configs_pools
+  - Telegram:@v2rayng3
+  - '@confiig_hub #1'
+  - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - 🚹100@v2ray_configs_pools
+  - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #4'
+  - '@EXPRESSVPN_420'
+  - '@VPsave'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇩🇪 德国 | DEU 2
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #1'
-  - 🇻🇳[www.v2nodes.com] vless-VN-1...
-  - '🇳🇱[www.v2nodes.com] vless-NL-1... #2'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #6'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #8'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #9'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #10'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #13'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #14'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #15'
+  - '🇯🇵[www.v2nodes.com] ss-JP-1625... #16'
+  - '🏳[www.v2nodes.com] ss- #14'
+  - 美国5|@ripaojiedian
   - 未知61
-  - 未知119
-  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 未知99
-  - 🇹🇷[www.v2nodes.com] vless-TR-1...
-  - 🇹🇷 土耳其 | TUR
-  - 未知35
-  - 未知5
-  - 未知43
   - 未知73
-  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - 日本5|@ripaojiedian
+  - 🇯🇵 日本 | JPN
+  - '🇦🇪[www.v2nodes.com] vless-AE-1... #1'
   - 未知47
+  - '🇰🇿 哈萨克斯坦 | KAZ #2'
+  - 未知43
+  - 未知5
+  - 未知35
+  - 🇹🇷[www.v2nodes.com] vless-TR-1...
+  - 未知134
+  - 🇳🇬NG_1|1.9MB/s
+  - 🇯🇵 日本 | JPN 2
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  - 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  - '🏳[www.v2nodes.com] ss- #17'
+  - 台湾1|@ripaojiedian
   - 未知78
-  - 🇻🇳[www.v2nodes.com] ss-VN-1625...
-  - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇦🇪[www.v2nodes.com] vless-AE-1...
+  - '🇮🇳 印度 | IND #1'
+  - 香港2|@ripaojiedian
+  - HK5
+  - 🇦🇺[www.v2nodes.com] vless-AU-1...
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - 🇿🇦ZA_1|1.7MB/s
-  - '🇺🇸 美国 | USA #4'
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 香港|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] ss-SG-1615... #1'
+  - 🇸🇬 新加坡|@ripaojiedian 2
+  - 🇸🇬 新加坡2|@ripaojiedian
+  - 🇸🇬 新加坡3|@ripaojiedian
+  - 未知133 991.0KB/s
+  - 🇸🇬[www.v2nodes.com] ss-SG-1615...
+  - 🇱🇰[www.v2nodes.com] ss-LK-1626...
+  - 🇸🇬[www.v2nodes.com] ss-SG-1626...
+  - '🏳[www.v2nodes.com] ss- #19'
+  - NL_speednode_0069
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇲🇾[www.v2nodes.com] ss-MY-1625...
+  - 🇲🇾[www.v2nodes.com] trojan-MY-...
+  - 台湾|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #6'
+  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - 韩国|@ripaojiedian
+  - 新加坡|@ripaojiedian
+  - 未知57
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #9'
+  - 新加坡2|@ripaojiedian
+  - 未知119
+  - '🇻🇳 越南 | VNM #1'
+  - TH_speednode_0150
   - 未知90
-  - 未知105
   - 未知118
+  - 🇻🇳[www.v2nodes.com] vless-VN-1...
+  - 未知105
   - 未知9
-  - 🇪🇸[www.v2nodes.com] trojan-ES-...
-  - 🇦🇪[www.v2nodes.com] trojan-AE-...
-  - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇬🇧[www.v2nodes.com] trojan-GB-...
-  - 🇵🇱[www.v2nodes.com] trojan-PL-...
-  - 🇹🇷[www.v2nodes.com] trojan-TR-...
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
-  - 🇸🇪[www.v2nodes.com] trojan-SE-...
+  - 🇻🇳[www.v2nodes.com] ss-VN-1625...
+  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - '🇩🇪 德国 | DEU #7'
+  - 🇭🇰 香港|@ripaojiedian
+  - '🇸🇬[www.v2nodes.com] vless-SG-1... #1'
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
-  - '@OutlineReleasedKey #6'
-  - Telegram:@v2rayng3
-  - ' ⚜️Join ->[Telegram:tik7net_vp...'
-  - '@VPsave'
-  - '@confiig_hub #1'
-  - 🇺🇸139909 | ⚡️Telegram = t.me/S...
-  - 🚹100@v2ray_configs_pools
-  - '@OutlineReleasedKey'
-  - '@OutlineReleasedKey #5'
-  - 🩵+@Azarakhsh_Proxy+🩷
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #1'
   - '@OutlineReleasedKey #3'
-  - '@OutlineReleasedKey #4'
-  - 🇳🇱 荷兰 | NLD
-  - '@EXPRESSVPN_420'
+  - '@OutlineReleasedKey'
+  - 🩵+@Azarakhsh_Proxy+🩷
+  - '@OutlineReleasedKey #5'
   - 🚹97@v2ray_configs_pools
+  - Telegram:@v2rayng3
+  - '@confiig_hub #1'
+  - ' ⚜️Join ->[Telegram:tik7net_vp...'
+  - 🚹100@v2ray_configs_pools
+  - 🇺🇸139909 | ⚡️Telegram = t.me/S...
+  - '@OutlineReleasedKey #4'
+  - '@EXPRESSVPN_420'
+  - '@VPsave'
 rules:
 - MATCH,SELECT

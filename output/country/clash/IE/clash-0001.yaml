@@ -12,9 +12,23 @@ dns:
 proxies:
 - type: ss
   cipher: 2022-blake3-chacha20-poly1305
-  password: QZ3CXqhkg4R9gPFkT/NRXEJOBR3UgF9y/o0ZYZH3ul0=
-  name: '🇩🇪 德国 | DEU #3'
-  server: 52.215.204.80
+  password: omCbLzOw74i4g1MkbDZZeSmjPvFbdeSxUzZOsh+sZt4=
+  name: '🇩🇪 德国 | DEU #16'
+  server: 34.247.184.34
+  port: 443
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: yywAuxulgiNO1T6I2RxtGmRPFATLYHfjg+D9a8PIK20=
+  name: '🇩🇪 德国 | DEU #19'
+  server: 54.246.249.138
+  port: 443
+  udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: mSWFe+EQZHV6hoiALEeGn/8fA3LWPy/3KbOAgLZYy10=
+  name: '🇩🇪 德国 | DEU #13'
+  server: 34.245.145.19
   port: 443
   udp: true
 proxy-groups:
@@ -23,11 +37,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪 德国 | DEU #3'
+  - '🇩🇪 德国 | DEU #16'
+  - '🇩🇪 德国 | DEU #19'
+  - '🇩🇪 德国 | DEU #13'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪 德国 | DEU #3'
+  - '🇩🇪 德国 | DEU #16'
+  - '🇩🇪 德国 | DEU #19'
+  - '🇩🇪 德国 | DEU #13'
 rules:
 - MATCH,SELECT

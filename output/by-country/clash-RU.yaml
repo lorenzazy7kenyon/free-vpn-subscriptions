@@ -32,16 +32,6 @@ proxies:
   client-fingerprint: chrome
 - type: vless
   uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇩🇪 德国 | DEU
-  server: 196.240.7.8
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: firefox
-- type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
   name: 🇳🇱NL_4|1.3MB/s
   server: 196.240.7.7
   port: 443
@@ -50,6 +40,36 @@ proxies:
   tls: true
   servername: bc28780a.ferrin.uk
   client-fingerprint: chrome
+- type: vless
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  name: '🇺🇸 美国 | USA #1'
+  server: 45.88.177.132
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: usa61.tcpnet.fun
+  ws-opts:
+    path: /wsfp=firefox
+- type: vless
+  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
+  name: 🇺🇸 美国 | USA
+  server: 45.88.177.132
+  port: 443
+  udp: true
+  network: ws
+  tls: true
+  servername: usa61.tcpnet.fun
+  client-fingerprint: firefox
+  ws-opts:
+    path: /ws
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  name: '🇩🇪 德国 | DEU #8'
+  server: 185.184.128.1
+  port: 22
+  udp: true
 - type: vless
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   name: 🇩🇪 德国 | DEU 8
@@ -60,23 +80,6 @@ proxies:
   tls: true
   servername: stream.study.golangwikito.cfd
   client-fingerprint: firefox
-- type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  name: 🇫🇮FI_4|1.2MB/s
-  server: 45.88.182.244
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: cdn.study.golangwikito.cfd
-  client-fingerprint: ios
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  name: 🇩🇪 德国 | DEU 2
-  server: 185.184.128.1
-  port: 22
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -85,21 +88,21 @@ proxy-groups:
   proxies:
   - 🇳🇱NL_15|1.4MB/s
   - 🇳🇱NL_3|1.8MB/s
-  - 🇩🇪 德国 | DEU
   - 🇳🇱NL_4|1.3MB/s
+  - '🇺🇸 美国 | USA #1'
+  - 🇺🇸 美国 | USA
+  - '🇩🇪 德国 | DEU #8'
   - 🇩🇪 德国 | DEU 8
-  - 🇫🇮FI_4|1.2MB/s
-  - 🇩🇪 德国 | DEU 2
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇳🇱NL_15|1.4MB/s
   - 🇳🇱NL_3|1.8MB/s
-  - 🇩🇪 德国 | DEU
   - 🇳🇱NL_4|1.3MB/s
+  - '🇺🇸 美国 | USA #1'
+  - 🇺🇸 美国 | USA
+  - '🇩🇪 德国 | DEU #8'
   - 🇩🇪 德国 | DEU 8
-  - 🇫🇮FI_4|1.2MB/s
-  - 🇩🇪 德国 | DEU 2
 rules:
 - MATCH,SELECT

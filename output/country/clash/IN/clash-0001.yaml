@@ -16,7 +16,21 @@ proxies:
   server: 217.217.250.170
   port: 443
   udp: true
-  flow: xtls-rprx-vision-udp443
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: wzyuVMzVnJzVqc-3JTjMNq_Rzpr4HnOTQmPofxuM_Ro
+    short-id: 79ce32eef8138ae8
+- type: vless
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  name: '🇮🇳 印度 | IND #1'
+  server: 217.217.250.170
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
   servername: www.ubuntu.com
@@ -28,10 +42,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇮🇳 印度 | IND
+  - '🇮🇳 印度 | IND #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇮🇳 印度 | IND
+  - '🇮🇳 印度 | IND #1'
 rules:
 - MATCH,SELECT

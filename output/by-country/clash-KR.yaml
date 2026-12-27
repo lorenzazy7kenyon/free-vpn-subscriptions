@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
+  name: 🏳[www.v2nodes.com] vless-
+  server: 47.80.19.173
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: gateway.icloud.com
+  client-fingerprint: chrome
 - type: vmess
   uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
@@ -21,17 +32,13 @@ proxies:
   udp: true
   ws-opts:
     path: /
-- type: vless
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-  name: 🇰🇷 韩国 | KOR
-  server: 107.149.126.23
-  port: 443
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  name: '🏳[www.v2nodes.com] ss- #15'
+  server: 115.161.136.145
+  port: 10099
   udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -41,19 +48,6 @@ proxies:
   network: ws
   ws-opts:
     path: /
-- type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  name: 🇵🇱 波兰 | POL
-  server: 82.41.188.145
-  port: 443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
-    short-id: c03a3603d7c73b68
 - type: vless
   uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
   name: 韩国|@ripaojiedian
@@ -65,45 +59,25 @@ proxies:
   tls: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  name: 🇰🇷 韩国 | KOR
-  server: 43.200.1.210
-  port: 443
-  udp: true
-  sni: 43.200.1.210
-  skip-cert-verify: true
-- type: hysteria2
-  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
-  name: 🇰🇷 韩国 | KOR
-  server: 54.180.230.15
-  port: 443
-  udp: true
-  sni: www.bing.com
-  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🏳[www.v2nodes.com] vless-
   - 未知134
-  - 🇰🇷 韩国 | KOR
+  - '🏳[www.v2nodes.com] ss- #15'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇵🇱 波兰 | POL
   - 韩国|@ripaojiedian
-  - 🇰🇷 韩国 | KOR
-  - 🇰🇷 韩国 | KOR
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🏳[www.v2nodes.com] vless-
   - 未知134
-  - 🇰🇷 韩国 | KOR
+  - '🏳[www.v2nodes.com] ss- #15'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇵🇱 波兰 | POL
   - 韩国|@ripaojiedian
-  - 🇰🇷 韩国 | KOR
-  - 🇰🇷 韩国 | KOR
 rules:
 - MATCH,SELECT
