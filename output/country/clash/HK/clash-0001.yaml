@@ -10,17 +10,6 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇭🇰 香港 | HKG 2
-  server: 157.254.25.8
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -33,9 +22,9 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: US30
-  server: 157.254.25.24
-  port: 11371
+  name: 🇭🇰 香港 | HKG 2
+  server: 157.254.25.8
+  port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -96,6 +85,13 @@ proxies:
   reality-opts:
     public-key: EXU8eOS1kf_ROqC68NO-zbzRFGx7U5zE6WvjxRzYeTo
     short-id: f0e6a8bb98db3efd
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  server: 151.247.44.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: b0f584cf-d5a1-41db-92a5-aa5b22b24bed
   name: 香港|@ripaojiedian
@@ -107,20 +103,6 @@ proxies:
   tls: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  server: 151.247.44.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: woHsND8gRnonokyrw9G0NjfOvmd5IWpsEZZWKfHY2jM
-  name: '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
-  server: 38.207.142.92
-  port: 3443
-  udp: true
 - type: vless
   uuid: a406f62a-d043-4660-8ea2-4501462e8032
   name: 🇭🇰 香港|@ripaojiedian
@@ -146,34 +128,30 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇭🇰 香港 | HKG 2
   - 🇺🇸US_20|1.6MB/s
-  - US30
+  - 🇭🇰 香港 | HKG 2
   - 🇵🇱 波兰 | POL
   - 🇵🇱 波兰 | POL 4
   - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #3'
   - 🇭🇰 香港 | HKG
-  - 香港|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 香港|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇭🇰 香港 | HKG 2
   - 🇺🇸US_20|1.6MB/s
-  - US30
+  - 🇭🇰 香港 | HKG 2
   - 🇵🇱 波兰 | POL
   - 🇵🇱 波兰 | POL 4
   - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #3'
   - 🇭🇰 香港 | HKG
-  - 香港|@ripaojiedian
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - '🇭🇰[www.v2nodes.com] ss-HK-1625... #1'
+  - 香港|@ripaojiedian
   - 🇭🇰 香港|@ripaojiedian
   - 🇮🇹[www.v2nodes.com] trojan-IT-...
 rules:

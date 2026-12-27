@@ -19,16 +19,6 @@ proxies:
   udp: true
 - type: vless
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: 🇪🇪 爱沙尼亚 | EST
-  server: 132.243.65.220
-  port: 8443
-  udp: true
-  network: xhttp
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
-- type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   name: '🇪🇪 爱沙尼亚 | EST #1'
   server: 132.243.65.220
   port: 8443
@@ -48,15 +38,15 @@ proxies:
   servername: ee2.relaysurf.icu
   client-fingerprint: firefox
 - type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  name: '🇵🇱 波兰 | POL #3'
-  server: 79.182.72.100
-  port: 443
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  name: 🇪🇪 爱沙尼亚 | EST
+  server: 132.243.65.220
+  port: 8443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: firefox
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
 - type: vless
   uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   name: 🇵🇱 波兰 | POL
@@ -70,6 +60,16 @@ proxies:
   reality-opts:
     public-key: H4v527IkwSBPHiYJ_X4MNt6hBM4OZ1PF8WYoX_9GEQ8
     short-id: c03a3603d7c73b68
+- type: vless
+  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
+  name: '🇵🇱 波兰 | POL #3'
+  server: 79.182.72.100
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 5852aax.pl7.fernpath.top
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -77,20 +77,20 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - 🇪🇪 爱沙尼亚 | EST
   - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇪🇪 爱沙尼亚 | EST
-  - '🇵🇱 波兰 | POL #3'
+  - 🇪🇪 爱沙尼亚 | EST
   - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - 🇪🇪 爱沙尼亚 | EST
   - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇪🇪 爱沙尼亚 | EST
-  - '🇵🇱 波兰 | POL #3'
+  - 🇪🇪 爱沙尼亚 | EST
   - 🇵🇱 波兰 | POL
+  - '🇵🇱 波兰 | POL #3'
 rules:
 - MATCH,SELECT

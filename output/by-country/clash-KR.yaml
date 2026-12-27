@@ -10,6 +10,17 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知115
+  server: 161.118.136.62
+  port: 23620
+  udp: true
+  ws-opts:
+    path: /
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
   name: 🏳[www.v2nodes.com] vless-
@@ -21,24 +32,6 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知134
-  server: 161.118.136.62
-  port: 23620
-  udp: true
-  ws-opts:
-    path: /
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: '🏳[www.v2nodes.com] ss- #15'
-  server: 115.161.136.145
-  port: 10099
-  udp: true
 - type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
@@ -65,18 +58,16 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 未知115
   - 🏳[www.v2nodes.com] vless-
-  - 未知134
-  - '🏳[www.v2nodes.com] ss- #15'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 韩国|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 未知115
   - 🏳[www.v2nodes.com] vless-
-  - 未知134
-  - '🏳[www.v2nodes.com] ss- #15'
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 韩国|@ripaojiedian
 rules:
