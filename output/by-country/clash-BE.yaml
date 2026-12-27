@@ -12,26 +12,26 @@ dns:
 proxies:
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇧🇪BE_1|1.9MB/s
-  server: 82.152.192.168
+  name: '🇧🇪 比利时 | BEL #1'
+  server: 82.152.192.192
   port: 52014
   udp: true
-  flow: xtls-rprx-vision-udp443
+  flow: xtls-rprx-vision
   network: tcp
   tls: true
   servername: cloudflare.com
-  client-fingerprint: chrome
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇧🇪BE_1|1.9MB/s
+  - '🇧🇪 比利时 | BEL #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇧🇪BE_1|1.9MB/s
+  - '🇧🇪 比利时 | BEL #1'
 rules:
 - MATCH,SELECT

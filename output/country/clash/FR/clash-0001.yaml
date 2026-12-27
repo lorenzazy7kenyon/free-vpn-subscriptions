@@ -10,12 +10,23 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: b6c542ad-45cc-48e9-90ff-ec8104be68b6
+  name: '🇫🇷 法国 | FRA #1'
+  server: 82.38.129.56
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 - type: vmess
   uuid: 5485ddcf-562b-4638-b92e-5eabfe60ad86
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知93
+  name: 未知30
   server: 51.68.34.78
   port: 20327
   udp: true
@@ -24,8 +35,22 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  server: 172.99.189.142
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  server: 23.162.152.22
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
+  server: 167.17.64.27
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
+  server: 38.109.228.144
   port: 19999
   udp: true
 - type: ss
@@ -36,43 +61,11 @@ proxies:
   port: 19999
   udp: true
 - type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
-  server: 38.109.228.210
-  port: 19999
-  udp: true
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知12
-  server: 38.109.228.223
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
-  server: 167.17.64.87
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
-  server: 38.109.228.144
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #8'
-  server: 23.162.152.22
-  port: 19999
+  cipher: chacha20-ietf-poly1305
+  password: rvwD6ST56X0IqCVxinkkz7
+  name: 🇫🇷FR-54.36.209.221-0405
+  server: 54.36.209.221
+  port: 22
   udp: true
 - type: ss
   cipher: aes-256-gcm
@@ -84,8 +77,29 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  server: 167.17.64.27
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
+  server: 172.99.189.142
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1626...
+  server: 167.17.64.87
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇫🇷[www.v2nodes.com] ss-FR-1625...
+  server: 38.109.228.162
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  server: 38.109.228.210
   port: 19999
   udp: true
 - type: vmess
@@ -93,19 +107,12 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知9
+  name: 未知3
   server: 23.162.152.127
   port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: rvwD6ST56X0IqCVxinkkz7
-  name: 🇫🇷[www.v2nodes.com] ss-FR-1627...
-  server: 54.36.209.221
-  port: 22
-  udp: true
 - type: vless
   uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
   name: 🇫🇷[www.v2nodes.com] vless-FR-1...
@@ -117,32 +124,11 @@ proxies:
   tls: true
   servername: fuck.rkn
   client-fingerprint: chrome
-- type: vless
-  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
-  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
-  server: 62.210.91.2
-  port: 23576
-  udp: true
-  network: tcp
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
   server: 167.17.64.22
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #7'
-  server: 38.109.228.162
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #6'
-  server: 178.92.58.36
   port: 19999
   udp: true
 - type: vless
@@ -165,53 +151,92 @@ proxies:
   tls: true
   servername: 138.124.78.116
   client-fingerprint: firefox
+- type: vless
+  uuid: 48ff2b70-e180-582f-8866-d9a2edeed5f5
+  name: '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  server: 62.210.91.2
+  port: 23576
+  udp: true
+  network: tcp
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  server: 178.92.58.36
+  port: 19999
+  udp: true
+- type: vmess
+  uuid: 2bc80e77-9590-4ded-a48b-0eda493f611b
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知64
+  server: 145.239.55.210
+  port: 80
+  udp: true
+  ws-opts:
+    path: /
+    headers:
+      Host: google.whatsapp.snapp.torob.basalam.fortresshost.ir.
+- type: hysteria2
+  password: dongtaiwang.com
+  name: 🇫🇷FR-🚀@VPNine1
+  server: 62.210.124.146
+  port: 22000
+  udp: true
+  sni: www.microsoft.com
+  skip-cert-verify: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知93
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '🇫🇷 法国 | FRA #1'
+  - 未知30
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
-  - 未知12
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - 🇫🇷FR-54.36.209.221-0405
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - 🇫🇷[www.v2nodes.com] ss-FR-1626...
   - 🇫🇷[www.v2nodes.com] ss-FR-1625...
-  - '🏳[www.v2nodes.com] ss- #8'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 未知9
-  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  - 未知3
   - 🇫🇷[www.v2nodes.com] vless-FR-1...
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '🏳[www.v2nodes.com] ss- #7'
-  - '🏳[www.v2nodes.com] ss- #6'
   - 🇫🇷 法国 | FRA 2
   - 🇫🇷 法国 | FRA 3
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  - 未知64
+  - 🇫🇷FR-🚀@VPNine1
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知93
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - '🇫🇷 法国 | FRA #1'
+  - 未知30
+  - 🇫🇷[www.v2nodes.com] ss-FR-1616...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
   - '🇫🇷[www.v2nodes.com] ss-FR-1625... #1'
-  - 未知12
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #3'
+  - 🇫🇷FR-54.36.209.221-0405
+  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #2'
   - 🇫🇷[www.v2nodes.com] ss-FR-1626...
   - 🇫🇷[www.v2nodes.com] ss-FR-1625...
-  - '🏳[www.v2nodes.com] ss- #8'
-  - 🇫🇷[www.v2nodes.com] ss-FR-1615...
-  - '🇫🇷[www.v2nodes.com] ss-FR-1615... #1'
-  - 未知9
-  - 🇫🇷[www.v2nodes.com] ss-FR-1627...
+  - '🇫🇷[www.v2nodes.com] ss-FR-1625... #2'
+  - 未知3
   - 🇫🇷[www.v2nodes.com] vless-FR-1...
-  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
   - '🇫🇷[www.v2nodes.com] ss-FR-1615... #4'
-  - '🏳[www.v2nodes.com] ss- #7'
-  - '🏳[www.v2nodes.com] ss- #6'
   - 🇫🇷 法国 | FRA 2
   - 🇫🇷 法国 | FRA 3
+  - '🇫🇷[www.v2nodes.com] vless-FR-1... #2'
+  - '🇫🇷[www.v2nodes.com] ss-FR-1626... #1'
+  - 未知64
+  - 🇫🇷FR-🚀@VPNine1
 rules:
 - MATCH,SELECT
