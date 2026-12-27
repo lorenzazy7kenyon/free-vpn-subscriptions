@@ -19,54 +19,34 @@ proxies:
   udp: true
 - type: vless
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: '🇪🇪 爱沙尼亚 | EST #2'
-  server: 132.243.65.76
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: ee2.relaysurf.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: 🇪🇪 爱沙尼亚 | EST
+  name: '🇪🇪 爱沙尼亚 | EST #1'
   server: 132.243.65.220
   port: 8443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: ee3.relayhub.icu
   client-fingerprint: chrome
 - type: vless
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  server: 132.243.65.36
+  name: 🇪🇪 爱沙尼亚 | EST
+  server: 31.77.30.169
   port: 8443
   udp: true
-  network: tcp
+  network: xhttp
   tls: true
   servername: ee1.relayhub.icu
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - type: vless
   uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
   name: 🇪🇪 爱沙尼亚 | EST
   server: 132.243.65.76
   port: 8443
   udp: true
-  network: xhttp
+  network: tcp
   tls: true
   servername: ee2.relaysurf.icu
   client-fingerprint: firefox
-- type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: '🇪🇪 爱沙尼亚 | EST #1'
-  server: 132.243.65.220
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: ee3.relayhub.icu
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -74,20 +54,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - '🇪🇪 爱沙尼亚 | EST #2'
-  - 🇪🇪 爱沙尼亚 | EST
   - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇪🇪 爱沙尼亚 | EST
-  - '🇪🇪 爱沙尼亚 | EST #1'
+  - 🇪🇪 爱沙尼亚 | EST
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
-  - '🇪🇪 爱沙尼亚 | EST #2'
-  - 🇪🇪 爱沙尼亚 | EST
   - '🇪🇪 爱沙尼亚 | EST #1'
   - 🇪🇪 爱沙尼亚 | EST
-  - '🇪🇪 爱沙尼亚 | EST #1'
+  - 🇪🇪 爱沙尼亚 | EST
 rules:
 - MATCH,SELECT

@@ -10,41 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇮🇩 印尼 | IDN
-  server: 87.229.48.17
-  port: 1270
-  udp: true
-  tls: true
-  servername: xmfhlpy.com
 - type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: '🇮🇩 印尼 | IDN #2'
-  server: 87.229.48.16
-  port: 52014
+  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
+  name: 🇮🇩ID_1|2.6MB/s
+  server: 168.110.215.172
+  port: 8443
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
+  network: ws
+  ws-opts:
+    path: /
+    headers:
+      Host: 168.110.215.172
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 | IDN
-  - '🇮🇩 印尼 | IDN #2'
+  - 🇮🇩ID_1|2.6MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 | IDN
-  - '🇮🇩 印尼 | IDN #2'
+  - 🇮🇩ID_1|2.6MB/s
 rules:
 - MATCH,SELECT

@@ -17,6 +17,17 @@ proxies:
   server: 152.233.16.130
   port: 19999
   udp: true
+- type: vless
+  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
+  name: 🇨🇿CZ_3|1.0MB/s
+  server: 46.28.70.173
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +35,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
+  - 🇨🇿CZ_3|1.0MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
+  - 🇨🇿CZ_3|1.0MB/s
 rules:
 - MATCH,SELECT

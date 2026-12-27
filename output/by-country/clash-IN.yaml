@@ -10,32 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: f23bb427c1f94373876c2f43e9f790f3
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知28
-  server: 20.235.220.189
+- type: vless
+  uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
+  name: 🇮🇳 印度 | IND
+  server: 217.217.250.170
   port: 443
   udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: 6JDvArazgU3qQR6Q.v.3dns.vip
-  ws-opts:
-    path: /ws-vmess
-    headers:
-      Host: 6JDvArazgU3qQR6Q.v.3dns.vip
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知28
+  - 🇮🇳 印度 | IND
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知28
+  - 🇮🇳 印度 | IND
 rules:
 - MATCH,SELECT

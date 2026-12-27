@@ -17,17 +17,17 @@ proxies:
   port: 443
   udp: true
   network: tcp
-- type: vmess
-  uuid: 567f4be5-12ab-42e1-b8d9-db6fd1fdd31c
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知26
-  server: 38.107.234.57
-  port: 80
+- type: vless
+  uuid: 2a33b816-991a-4a10-8dd4-d570758dc484
+  name: 🇰🇿 哈萨克斯坦 | KAZ
+  server: 2.27.130.64
+  port: 443
   udp: true
-  ws-opts:
-    path: /vmess/
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: kz.pink-service.ru
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -35,12 +35,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  - 未知26
+  - 🇰🇿 哈萨克斯坦 | KAZ
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
-  - 未知26
+  - 🇰🇿 哈萨克斯坦 | KAZ
 rules:
 - MATCH,SELECT

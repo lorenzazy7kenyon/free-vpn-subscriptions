@@ -9,9 +9,27 @@
       "type": "ss"
     },
     {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "46.28.70.173",
+      "server_port": 443,
+      "tag": "🇨🇿CZ_3|1.0MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "www.ubuntu.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "type": "vless",
+      "uuid": "2a32bb23-ba3c-4c61-a6ae-0a13bea2e347"
+    },
+    {
       "interval": "5m",
       "outbounds": [
-        "🇨🇿[www.v2nodes.com] ss-CZ-1625..."
+        "🇨🇿[www.v2nodes.com] ss-CZ-1625...",
+        "🇨🇿CZ_3|1.0MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -20,7 +38,8 @@
     {
       "outbounds": [
         "auto",
-        "🇨🇿[www.v2nodes.com] ss-CZ-1625..."
+        "🇨🇿[www.v2nodes.com] ss-CZ-1625...",
+        "🇨🇿CZ_3|1.0MB/s"
       ],
       "tag": "select",
       "type": "selector"
