@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_13|1.3MB/s
+  name: 🇳🇱NL_11|3.6MB/s
   server: 196.240.6.128
   port: 443
   udp: true
@@ -22,37 +22,29 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_4|1.3MB/s
-  server: 196.240.7.7
+  name: 🇳🇱NL_20|1.7MB/s
+  server: 196.240.5.35
   port: 443
   udp: true
   network: tcp
   tls: true
   servername: bc28780a.ferrin.uk
-  client-fingerprint: chrome
-- type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_15|1.4MB/s
-  server: 196.240.4.35
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: chrome
-- type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_3|1.8MB/s
-  server: 196.240.4.34
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bc28780a.ferrin.uk
-  client-fingerprint: chrome
+  client-fingerprint: firefox
 - type: vless
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  name: 🇩🇪 德国 | DEU 8
+  name: 🇩🇪 德国 | DEU
+  server: 45.88.182.244
+  port: 8443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: stream.study.golangwikito.cfd
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
+- type: vless
+  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
+  name: '🇩🇪 德国 | DEU #6'
   server: 45.88.182.244
   port: 8443
   udp: true
@@ -70,22 +62,10 @@ proxies:
   tls: true
   servername: cdn.study.golangwikito.cfd
   client-fingerprint: ios
-- type: vless
-  uuid: e7c59fc7-3af4-4e58-804e-4c49b1fd2b1e
-  name: 🇺🇸 美国 | USA
-  server: 45.88.177.132
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: usa61.tcpnet.fun
-  client-fingerprint: firefox
-  ws-opts:
-    path: /ws
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: YxcLKKJQXxQYojaF
-  name: '🇩🇪 德国 | DEU #17'
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
   server: 185.184.128.1
   port: 22
   udp: true
@@ -95,25 +75,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇳🇱NL_4|1.3MB/s
-  - 🇳🇱NL_15|1.4MB/s
-  - 🇳🇱NL_3|1.8MB/s
-  - 🇩🇪 德国 | DEU 8
+  - 🇳🇱NL_11|3.6MB/s
+  - 🇳🇱NL_20|1.7MB/s
+  - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #6'
   - 🇫🇮FI_3|1.2MB/s
-  - 🇺🇸 美国 | USA
-  - '🇩🇪 德国 | DEU #17'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1627...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_13|1.3MB/s
-  - 🇳🇱NL_4|1.3MB/s
-  - 🇳🇱NL_15|1.4MB/s
-  - 🇳🇱NL_3|1.8MB/s
-  - 🇩🇪 德国 | DEU 8
+  - 🇳🇱NL_11|3.6MB/s
+  - 🇳🇱NL_20|1.7MB/s
+  - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #6'
   - 🇫🇮FI_3|1.2MB/s
-  - 🇺🇸 美国 | USA
-  - '🇩🇪 德国 | DEU #17'
+  - 🇩🇪[www.v2nodes.com] ss-DE-1627...
 rules:
 - MATCH,SELECT
