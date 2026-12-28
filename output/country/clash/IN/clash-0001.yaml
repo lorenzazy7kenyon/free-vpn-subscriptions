@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: 0fcaa241-ef61-41a2-89b8-55e8e668ead8
-  name: '🇮🇳 印度 | IND #1'
+  name: 印度|@ripaojiedian
   server: 217.217.250.170
   port: 443
   udp: true
@@ -21,17 +21,33 @@ proxies:
   tls: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
+- type: vless
+  uuid: 57baed4d-3d0b-450a-b146-593b7de22b72
+  name: 🇮🇳 印度 | IND
+  server: 103.227.210.196
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: sceGdYet7DJfauprVc8r8Rhj-9HLyajPEKi-OW6UmAs
+    short-id: 8a3e55808583dedd
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇮🇳 印度 | IND #1'
+  - 印度|@ripaojiedian
+  - 🇮🇳 印度 | IND
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇮🇳 印度 | IND #1'
+  - 印度|@ripaojiedian
+  - 🇮🇳 印度 | IND
 rules:
 - MATCH,SELECT

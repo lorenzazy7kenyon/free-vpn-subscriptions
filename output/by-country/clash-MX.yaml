@@ -10,28 +10,73 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.36-3165
+  server: 151.242.20.36
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.9-3169
+  server: 151.242.20.9
+  port: 19999
+  udp: true
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: 🇲🇽MX_1|2.4MB/s
+  name: 🇲🇽 墨西哥 | MEX
   server: 151.242.20.26
   port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇦UA-178.93.231.18-3244
+  server: 178.93.231.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.18-3195
+  server: 151.242.20.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇲🇽MX-151.242.20.27-3176
+  server: 151.242.20.27
+  port: 19999
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇲🇽MX_1|2.4MB/s
+  - 🇲🇽MX-151.242.20.36-3165
+  - 🇲🇽MX-151.242.20.9-3169
+  - 🇲🇽 墨西哥 | MEX
+  - 🇺🇦UA-178.93.231.18-3244
+  - 🇲🇽MX-151.242.20.18-3195
+  - 🇲🇽MX-151.242.20.27-3176
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇲🇽MX_1|2.4MB/s
+  - 🇲🇽MX-151.242.20.36-3165
+  - 🇲🇽MX-151.242.20.9-3169
+  - 🇲🇽 墨西哥 | MEX
+  - 🇺🇦UA-178.93.231.18-3244
+  - 🇲🇽MX-151.242.20.18-3195
+  - 🇲🇽MX-151.242.20.27-3176
 rules:
 - MATCH,SELECT

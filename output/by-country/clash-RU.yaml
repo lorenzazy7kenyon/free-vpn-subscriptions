@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_11|3.6MB/s
+  name: '🇩🇪 德国 | DEU #10'
   server: 196.240.6.128
   port: 443
   udp: true
@@ -22,7 +22,7 @@ proxies:
   client-fingerprint: firefox
 - type: vless
   uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_20|1.7MB/s
+  name: 🇳🇱NL_8|1.2MB/s
   server: 196.240.5.35
   port: 443
   udp: true
@@ -30,6 +30,47 @@ proxies:
   tls: true
   servername: bc28780a.ferrin.uk
   client-fingerprint: firefox
+- type: vless
+  uuid: 3617be38-4e8f-4f46-bbc1-4e262c562653
+  name: '🇩🇪 德国 | DEU #2'
+  server: 196.240.5.36
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: 3617be38.ferrin.uk
+  client-fingerprint: firefox
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇷🇺 俄罗斯 | RUS
+  server: 136.176.124.8
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
+  name: '🇬🇧 英国 | GBR #3'
+  server: 201.24.113.15
+  port: 7443
+  udp: true
+  network: ws
+  tls: true
+  servername: rockdash113.argonaft2.online
+  ws-opts:
+    path: /apifp=chrome
+    headers:
+      Host: rockdash113.argonaft2.online
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  server: 185.184.128.1
+  port: 22
+  udp: true
 - type: vless
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   name: 🇩🇪 德国 | DEU
@@ -43,15 +84,15 @@ proxies:
   reality-opts:
     public-key: QrNs0ew7snHqLfpVXS9RAhlRzgAzzGZK9fXmDcx9xHI
 - type: vless
-  uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
-  name: '🇩🇪 德国 | DEU #6'
-  server: 45.88.182.244
+  uuid: 4aa54b4c-55b0-42c7-8b30-d3847a9b0dde
+  name: '🇳🇱 荷兰 | NLD #2'
+  server: 193.111.204.137
   port: 8443
   udp: true
   network: tcp
   tls: true
-  servername: stream.study.golangwikito.cfd
-  client-fingerprint: firefox
+  servername: atlas.yoopiyo.ru
+  client-fingerprint: chrome
 - type: vless
   uuid: f8d52ece-fad4-478d-875d-df6eed3befa7
   name: 🇫🇮FI_3|1.2MB/s
@@ -62,34 +103,44 @@ proxies:
   tls: true
   servername: cdn.study.golangwikito.cfd
   client-fingerprint: ios
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  name: 🇩🇪[www.v2nodes.com] ss-DE-1627...
-  server: 185.184.128.1
-  port: 22
+- type: hysteria2
+  password: '1798670539'
+  name: 🇷🇺252517 | ⚡️Telegram = t.me/S...
+  server: 84.38.185.57
+  port: 443
   udp: true
+  sni: nl3.lumacache.com
+  obfs: salamander
+  obfs-password: 9bb2b3afa0f45b0a269b715272dfddf83fada486866b1d2f
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_11|3.6MB/s
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇮FI_3|1.2MB/s
+  - '🇩🇪 德国 | DEU #10'
+  - 🇳🇱NL_8|1.2MB/s
+  - '🇩🇪 德国 | DEU #2'
+  - 🇷🇺 俄罗斯 | RUS
+  - '🇬🇧 英国 | GBR #3'
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  - 🇩🇪 德国 | DEU
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇫🇮FI_3|1.2MB/s
+  - 🇷🇺252517 | ⚡️Telegram = t.me/S...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_11|3.6MB/s
-  - 🇳🇱NL_20|1.7MB/s
-  - 🇩🇪 德国 | DEU
-  - '🇩🇪 德国 | DEU #6'
-  - 🇫🇮FI_3|1.2MB/s
+  - '🇩🇪 德国 | DEU #10'
+  - 🇳🇱NL_8|1.2MB/s
+  - '🇩🇪 德国 | DEU #2'
+  - 🇷🇺 俄罗斯 | RUS
+  - '🇬🇧 英国 | GBR #3'
   - 🇩🇪[www.v2nodes.com] ss-DE-1627...
+  - 🇩🇪 德国 | DEU
+  - '🇳🇱 荷兰 | NLD #2'
+  - 🇫🇮FI_3|1.2MB/s
+  - 🇷🇺252517 | ⚡️Telegram = t.me/S...
 rules:
 - MATCH,SELECT

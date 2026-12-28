@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知131
+  name: 未知95
   server: 45.131.4.255
   port: 8443
   udp: true
@@ -28,7 +28,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知18
+  name: 未知44
   server: 185.143.234.120
   port: 80
   udp: true
@@ -36,19 +36,30 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
+- type: vmess
+  uuid: c709949e-3e8e-45e8-8f21-b69579c22a63
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知135
+  server: 178.239.157.4
+  port: 19946
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知131
-  - 未知18
+  - 未知95
+  - 未知44
+  - 未知135
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知131
-  - 未知18
+  - 未知95
+  - 未知44
+  - 未知135
 rules:
 - MATCH,SELECT

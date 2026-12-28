@@ -17,13 +17,6 @@ proxies:
   server: 198.244.202.215
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
-  server: 198.244.201.129
-  port: 19999
-  udp: true
 - type: vless
   uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
   name: '🇵🇱 波兰 | POL #2'
@@ -34,27 +27,24 @@ proxies:
   tls: true
   servername: 5852aax.pl7.fernpath.top
   client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  server: 198.244.201.129
+  port: 19999
+  udp: true
 - type: vmess
   uuid: 32adde06-2036-416a-de77-2665d5205883
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知119
+  name: 未知43
   server: 13.140.68.94
   port: 80
   udp: true
   ws-opts:
     path: /@nkka404
-- type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  name: 🇵🇱PL_1|1.5MB/s
-  server: 82.41.162.158
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: firefox
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: aduB9HGxQHjA2SBMRjkHX6
@@ -69,20 +59,18 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - '🇵🇱 波兰 | POL #2'
-  - 未知119
-  - 🇵🇱PL_1|1.5MB/s
+  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - 未知43
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇬🇧[www.v2nodes.com] ss-GB-1616... #1'
-  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
   - '🇵🇱 波兰 | POL #2'
-  - 未知119
-  - 🇵🇱PL_1|1.5MB/s
+  - 🇬🇧[www.v2nodes.com] ss-GB-1616...
+  - 未知43
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 rules:
 - MATCH,SELECT

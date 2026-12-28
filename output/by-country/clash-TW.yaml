@@ -10,23 +10,9 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇹🇼TW-136.176.200.9-3774
-  server: 136.176.200.9
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇹🇼TW-136.176.200.18-3775
-  server: 136.176.200.18
-  port: 19999
-  udp: true
 - type: vless
   uuid: 1e95ba10-cae4-4ecc-b8c9-f170fb71e401
-  name: 台湾|@ripaojiedian
+  name: 台湾2|@ripaojiedian
   server: 130.94.36.68
   port: 443
   udp: true
@@ -41,15 +27,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇹🇼TW-136.176.200.9-3774
-  - 🇹🇼TW-136.176.200.18-3775
-  - 台湾|@ripaojiedian
+  - 台湾2|@ripaojiedian
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇹🇼TW-136.176.200.9-3774
-  - 🇹🇼TW-136.176.200.18-3775
-  - 台湾|@ripaojiedian
+  - 台湾2|@ripaojiedian
 rules:
 - MATCH,SELECT
