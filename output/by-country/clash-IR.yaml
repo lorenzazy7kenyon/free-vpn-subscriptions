@@ -11,24 +11,11 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知6
-  server: 45.131.4.255
-  port: 8443
-  udp: true
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知71
+  name: 未知72
   server: 185.143.234.120
   port: 80
   udp: true
@@ -36,30 +23,29 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
-- type: vmess
-  uuid: c709949e-3e8e-45e8-8f21-b69579c22a63
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知42
-  server: 178.239.157.4
-  port: 19946
+- type: vless
+  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
+  name: 🇮🇷[www.v2nodes.com] vless-IR-1...
+  server: 5.61.28.51
+  port: 443
   udp: true
+  network: tcp
+  tls: true
+  servername: v5p.sabermusic.ir
+  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知6
-  - 未知71
-  - 未知42
+  - 未知72
+  - 🇮🇷[www.v2nodes.com] vless-IR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知6
-  - 未知71
-  - 未知42
+  - 未知72
+  - 🇮🇷[www.v2nodes.com] vless-IR-1...
 rules:
 - MATCH,SELECT

@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知97
+  name: 未知117
   server: 161.118.136.62
   port: 23620
   udp: true
@@ -23,7 +23,7 @@ proxies:
     path: /
 - type: vless
   uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  name: 🏳[www.v2nodes.com] vless-
+  name: '🏳[www.v2nodes.com] vless- #2'
   server: 47.80.19.173
   port: 2053
   udp: true
@@ -32,9 +32,37 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
+- type: vless
+  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
+  name: 韩国2|@ripaojiedian
+  server: 107.149.126.51
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  name: '🏳[www.v2nodes.com] vless- #1'
+  server: 152.69.226.63
+  port: 25555
+  udp: true
+  network: ws
+  ws-opts:
+    path: /
+- type: hysteria2
+  password: 7e68e32f-8015-4f37-9082-70e8b0b58043
+  name: '🇰🇷 韩国 | KOR #1'
+  server: 3.38.97.5
+  port: 443
+  udp: true
+  sni: www.bing.com
+  skip-cert-verify: true
 - type: hysteria2
   password: f6207505171a5f7e7cb36ae9
-  name: 🇰🇷KR_1|3.1MB/s
+  name: 🇰🇷253614 | ⚡️Telegram = t.me/S...
   server: 158.180.78.108
   port: 443
   udp: true
@@ -46,15 +74,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知97
-  - 🏳[www.v2nodes.com] vless-
-  - 🇰🇷KR_1|3.1MB/s
+  - 未知117
+  - '🏳[www.v2nodes.com] vless- #2'
+  - 韩国2|@ripaojiedian
+  - '🏳[www.v2nodes.com] vless- #1'
+  - '🇰🇷 韩国 | KOR #1'
+  - 🇰🇷253614 | ⚡️Telegram = t.me/S...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知97
-  - 🏳[www.v2nodes.com] vless-
-  - 🇰🇷KR_1|3.1MB/s
+  - 未知117
+  - '🏳[www.v2nodes.com] vless- #2'
+  - 韩国2|@ripaojiedian
+  - '🏳[www.v2nodes.com] vless- #1'
+  - '🇰🇷 韩国 | KOR #1'
+  - 🇰🇷253614 | ⚡️Telegram = t.me/S...
 rules:
 - MATCH,SELECT

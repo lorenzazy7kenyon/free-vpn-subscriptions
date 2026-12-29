@@ -21,6 +21,17 @@ proxies:
   tls: true
   servername: www.bing.com
   client-fingerprint: qq
+- type: vless
+  uuid: c41d4411-a8d7-4ac4-83ed-4f0398f171ed
+  name: '🇱🇻 拉脱维亚 | LVA #1'
+  server: 31.76.104.19
+  port: 2083
+  udp: true
+  network: ws
+  tls: true
+  servername: onecloudstream.com
+  ws-opts:
+    path: /vless-wsfp=firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -28,10 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇳🇴[www.v2nodes.com] vless-NO-1...
+  - '🇱🇻 拉脱维亚 | LVA #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇳🇴[www.v2nodes.com] vless-NO-1...
+  - '🇱🇻 拉脱维亚 | LVA #1'
 rules:
 - MATCH,SELECT

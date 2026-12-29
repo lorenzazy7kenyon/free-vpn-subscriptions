@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: vless
   uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
-  name: 🇮🇩 印尼 | IDN
+  name: '🇮🇩 印尼 | IDN #1'
   server: 103.77.106.197
   port: 443
   udp: true
@@ -21,20 +21,17 @@ proxies:
   tls: true
   servername: www.ubuntu.com
   client-fingerprint: chrome
-  reality-opts:
-    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
-    short-id: d89f9c220834f97d
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩 印尼 | IDN
+  - '🇮🇩 印尼 | IDN #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇮🇩 印尼 | IDN
+  - '🇮🇩 印尼 | IDN #1'
 rules:
 - MATCH,SELECT
