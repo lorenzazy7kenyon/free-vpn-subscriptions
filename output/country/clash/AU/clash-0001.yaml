@@ -13,43 +13,30 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇺[www.v2nodes.com] ss-AU-1626...
-  server: 158.173.18.9
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  server: 158.173.18.209
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇺[www.v2nodes.com] ss-AU-1625...
-  server: 158.173.18.209
+  name: 🇦🇺[www.v2nodes.com] ss-AU-1626...
+  server: 158.173.18.9
   port: 19999
   udp: true
-- type: vless
-  uuid: cc6d1712-d08a-4462-b468-772f3aa772d9
-  name: 🇦🇺[www.v2nodes.com] vless-AU-1...
-  server: 203.57.51.177
-  port: 8443
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 203.57.51.177
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
   - 🇦🇺[www.v2nodes.com] ss-AU-1625...
-  - 🇦🇺[www.v2nodes.com] vless-AU-1...
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
   - 🇦🇺[www.v2nodes.com] ss-AU-1625...
-  - 🇦🇺[www.v2nodes.com] vless-AU-1...
+  - 🇦🇺[www.v2nodes.com] ss-AU-1626...
 rules:
 - MATCH,SELECT

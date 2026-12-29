@@ -17,20 +17,6 @@ proxies:
   server: 152.233.16.130
   port: 19999
   udp: true
-- type: vless
-  uuid: 2a32bb23-ba3c-4c61-a6ae-0a13bea2e347
-  name: 🇨🇿 捷克 | CZE
-  server: 46.28.70.173
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: AYWmPXv5wk39DJWgeWDYrgcDRahsirUaLmyVYGS_qTY
-    short-id: 2c15383bd35ced09
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -38,12 +24,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
-  - 🇨🇿 捷克 | CZE
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇨🇿[www.v2nodes.com] ss-CZ-1625...
-  - 🇨🇿 捷克 | CZE
 rules:
 - MATCH,SELECT

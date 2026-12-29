@@ -10,22 +10,12 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: d667b167-9fb1-46b9-a1fc-0893028bc8da
-  name: '🇵🇱 波兰 | POL #2'
-  server: 82.41.188.145
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: 5852aax.pl7.fernpath.top
-  client-fingerprint: chrome
 - type: vmess
   uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知41
+  name: 未知97
   server: 161.118.136.62
   port: 23620
   udp: true
@@ -42,46 +32,11 @@ proxies:
   tls: true
   servername: gateway.icloud.com
   client-fingerprint: chrome
-- type: trojan
-  password: 31591f6d-a620-4d78-80c1-a2c1625f8192
-  name: 🇰🇷 韩国 | KOR
-  server: 3.38.185.207
-  port: 443
-  udp: true
-  sni: 3.38.185.207
-  skip-cert-verify: true
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: '12242'
-  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  server: 115.161.136.145
-  port: 10099
-  udp: true
-- type: vless
-  uuid: 7e2f2c84-98dc-46a5-a641-83bd90625bd2
-  name: 韩国|@ripaojiedian
-  server: 89.19.49.175
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.ubuntu.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
 - type: hysteria2
-  password: nOHezw6rOD0TP_oLHsSJaw
-  name: 🇰🇷KR_1|2.5MB/s
-  server: 203.231.242.24
-  port: 38443
+  password: f6207505171a5f7e7cb36ae9
+  name: 🇰🇷KR_1|3.1MB/s
+  server: 158.180.78.108
+  port: 443
   udp: true
   sni: www.bing.com
   skip-cert-verify: true
@@ -91,25 +46,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇵🇱 波兰 | POL #2'
-  - 未知41
+  - 未知97
   - 🏳[www.v2nodes.com] vless-
-  - 🇰🇷 韩国 | KOR
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 韩国|@ripaojiedian
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷KR_1|2.5MB/s
+  - 🇰🇷KR_1|3.1MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇵🇱 波兰 | POL #2'
-  - 未知41
+  - 未知97
   - 🏳[www.v2nodes.com] vless-
-  - 🇰🇷 韩国 | KOR
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
-  - 韩国|@ripaojiedian
-  - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷KR_1|2.5MB/s
+  - 🇰🇷KR_1|3.1MB/s
 rules:
 - MATCH,SELECT

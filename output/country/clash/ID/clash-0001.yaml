@@ -11,27 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 00f9eb23-97a7-45c2-84f5-2e977eb61a51
-  name: 🇮🇩[www.v2nodes.com] vless-ID-1...
-  server: 168.110.215.172
-  port: 8443
+  uuid: ca89d559-5459-4bce-8ace-dd46bc72c7e7
+  name: 🇮🇩 印尼 | IDN
+  server: 103.77.106.197
+  port: 443
   udp: true
-  network: ws
-  ws-opts:
-    path: /
-    headers:
-      Host: 168.110.215.172
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: mm8q031wZVhxgpgIGS7L59xgaTo6iaqWvUv6MbAx3RE
+    short-id: d89f9c220834f97d
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - 🇮🇩 印尼 | IDN
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇮🇩[www.v2nodes.com] vless-ID-1...
+  - 🇮🇩 印尼 | IDN
 rules:
 - MATCH,SELECT
