@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇺🇸US-157.254.25.9-0215
+  server: 157.254.25.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
   name: 🇭🇰 香港 | HKG
@@ -24,13 +31,6 @@ proxies:
   reality-opts:
     public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
     short-id: d78318845237d9a9
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  server: 151.247.44.9
-  port: 19999
-  udp: true
 - type: vless
   uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
   name: '🇭🇰 香港 | HKG #1'
@@ -43,17 +43,6 @@ proxies:
   servername: www.ebay.com
   client-fingerprint: chrome
 - type: vless
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-  name: 香港2|@ripaojiedian
-  server: 191.223.39.187
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-- type: vless
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   name: '🇭🇰 香港 | HKG #2'
   server: 8.217.1.203
@@ -63,6 +52,24 @@ proxies:
   network: tcp
   tls: true
   servername: www.apple.com
+  client-fingerprint: chrome
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🏳[www.v2nodes.com] ss- #10'
+  server: 151.247.44.9
+  port: 19999
+  udp: true
+- type: vless
+  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
+  name: 香港2|@ripaojiedian
+  server: 191.223.39.187
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
   client-fingerprint: chrome
 - type: trojan
   password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
@@ -88,22 +95,24 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇺🇸US-157.254.25.9-0215
   - 🇭🇰 香港 | HKG
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #1'
-  - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #2'
+  - '🏳[www.v2nodes.com] ss- #10'
+  - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #3'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇺🇸US-157.254.25.9-0215
   - 🇭🇰 香港 | HKG
-  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #1'
-  - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #2'
+  - '🏳[www.v2nodes.com] ss- #10'
+  - 香港2|@ripaojiedian
   - '🇭🇰 香港 | HKG #3'
   - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
 rules:

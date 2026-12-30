@@ -12,6 +12,20 @@ dns:
 proxies:
 - type: vless
   uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  name: 🇸🇪 瑞典 | SWE
+  server: 82.41.162.192
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
+- type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   name: '🇸🇪 瑞典 | SWE #1'
   server: 82.41.162.192
   port: 443
@@ -26,7 +40,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知125
+  name: 未知102
   server: 13.140.68.94
   port: 80
   udp: true
@@ -39,37 +53,23 @@ proxies:
   server: 102.37.156.224
   port: 443
   udp: true
-- type: vless
-  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
-  name: 🇸🇪 瑞典 | SWE
-  server: 82.41.162.192
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: ad3b88t.se5.h1clayd.shop
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
-    short-id: 72970fffa25bc747
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇸🇪 瑞典 | SWE #1'
-  - 未知125
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇸🇪 瑞典 | SWE
+  - '🇸🇪 瑞典 | SWE #1'
+  - 未知102
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇸🇪 瑞典 | SWE #1'
-  - 未知125
-  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
   - 🇸🇪 瑞典 | SWE
+  - '🇸🇪 瑞典 | SWE #1'
+  - 未知102
+  - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
 rules:
 - MATCH,SELECT

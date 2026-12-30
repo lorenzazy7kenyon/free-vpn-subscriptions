@@ -31,16 +31,6 @@ proxies:
   tls: true
   servername: bg.hardyheron.space
   client-fingerprint: firefox
-- type: vless
-  uuid: 6a3137ad-8cae-4598-b2e0-4f14c868d5dd
-  name: '🇧🇬 保加利亚 | BGR #2'
-  server: 103.5.203.71
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: bg.hardyheron.space
-  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -49,13 +39,11 @@ proxy-groups:
   proxies:
   - '🇷🇺 俄罗斯 | RUS #1'
   - 🇧🇬 保加利亚 | BGR
-  - '🇧🇬 保加利亚 | BGR #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇷🇺 俄罗斯 | RUS #1'
   - 🇧🇬 保加利亚 | BGR
-  - '🇧🇬 保加利亚 | BGR #2'
 rules:
 - MATCH,SELECT

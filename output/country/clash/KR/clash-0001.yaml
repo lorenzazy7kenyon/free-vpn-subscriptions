@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知103
+  name: 未知81
   server: 161.118.136.62
   port: 23620
   udp: true
@@ -41,6 +41,13 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: '12242'
+  name: 🇰🇷[www.v2nodes.com] ss-KR-1126...
+  server: 115.161.136.145
+  port: 10099
+  udp: true
 - type: vless
   uuid: e13ff430-227d-4a6b-b890-20a0851699b9
   name: 韩国|@ripaojiedian
@@ -66,18 +73,20 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知103
+  - 未知81
   - 🏳[www.v2nodes.com] vless-
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 韩国|@ripaojiedian
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知103
+  - 未知81
   - 🏳[www.v2nodes.com] vless-
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 韩国|@ripaojiedian
   - '🇰🇷 韩国 | KOR #1'
 rules:
