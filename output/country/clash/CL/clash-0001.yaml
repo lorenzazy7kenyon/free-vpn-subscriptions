@@ -11,27 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 4193ba00-4edd-4d44-a36d-def1ef0b5b47
-  name: '🇨🇱 智利 | CHL #1'
-  server: 155.181.43.62
-  port: 60702
+  uuid: 8380a294-f800-4fa1-aa02-fdaaf1e60316
+  name: 🇨🇱 智利 | CHL
+  server: 130.94.104.132
+  port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: H_NDltkkoiXHN7v6zYSlt3lCIUetCY_Bxx9V3Saf83s
+    short-id: fc3c7dcee5b06c3b
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇨🇱 智利 | CHL #1'
+  - 🇨🇱 智利 | CHL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇨🇱 智利 | CHL #1'
+  - 🇨🇱 智利 | CHL
 rules:
 - MATCH,SELECT

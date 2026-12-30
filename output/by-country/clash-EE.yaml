@@ -17,6 +17,35 @@ proxies:
   server: 158.173.197.18
   port: 19999
   udp: true
+- type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  name: 🇪🇪 爱沙尼亚 | EST
+  server: 132.243.65.220
+  port: 8443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+- type: vless
+  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
+  name: 🇪🇪EE_1|2.8MB/s
+  server: 132.243.65.220
+  port: 8443
+  udp: true
+  network: tcp
+  tls: true
+  servername: ee3.relayhub.icu
+  client-fingerprint: chrome
+- type: hysteria2
+  password: ae35dcfe-cc95-4f17-bcf6-e402a36fc3af
+  name: 🇪🇪253746 | ⚡️Telegram = t.me/S...
+  server: 79.98.37.253
+  port: 8443
+  udp: true
+  sni: vpn-rating.space
+  obfs: salamander
+  obfs-password: 8be36a5c88bb383fc519239c2bb92bba
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +53,16 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇪🇪EE_1|2.8MB/s
+  - 🇪🇪253746 | ⚡️Telegram = t.me/S...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇪🇪[www.v2nodes.com] ss-EE-1626...
+  - 🇪🇪 爱沙尼亚 | EST
+  - 🇪🇪EE_1|2.8MB/s
+  - 🇪🇪253746 | ⚡️Telegram = t.me/S...
 rules:
 - MATCH,SELECT

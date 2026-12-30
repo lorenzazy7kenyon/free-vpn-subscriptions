@@ -10,6 +10,13 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
+  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  server: 213.176.92.148
+  port: 40647
+  udp: true
 - type: vless
   uuid: 44b8fb29-a671-4662-194b-ff0f50865c83
   name: '🇩🇪 德国 | DEU #15'
@@ -20,13 +27,6 @@ proxies:
   tls: true
   servername: cloudflarestatus.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: DgMywXKqojHXeuXY8hOJaYGPFcjweCIJeD5cdg/cUUY=
-  name: 🇫🇮[www.v2nodes.com] ss-FI-1621...
-  server: 213.176.92.148
-  port: 40647
-  udp: true
 - type: hysteria2
   password: 6aab8efdf13945829ae3699c342be406
   name: Telegram:@v2rayng3
@@ -42,15 +42,15 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪 德国 | DEU #15'
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - '🇩🇪 德国 | DEU #15'
   - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪 德国 | DEU #15'
   - 🇫🇮[www.v2nodes.com] ss-FI-1621...
+  - '🇩🇪 德国 | DEU #15'
   - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT

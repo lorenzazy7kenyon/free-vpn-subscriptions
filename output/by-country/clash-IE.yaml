@@ -17,6 +17,13 @@ proxies:
   server: 34.254.180.71
   port: 443
   udp: true
+- type: ss
+  cipher: 2022-blake3-chacha20-poly1305
+  password: baBXuW0Z8T38K2Hk7a8LV5kVNX2Shpgqo5mUFJ3bFa4=
+  name: 🇩🇪 德国 | DEU
+  server: 3.252.250.91
+  port: 443
+  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +31,12 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇩🇪 德国 | DEU #2'
+  - 🇩🇪 德国 | DEU
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇩🇪 德国 | DEU #2'
+  - 🇩🇪 德国 | DEU
 rules:
 - MATCH,SELECT

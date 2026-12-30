@@ -10,28 +10,31 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇺🇦 乌克兰 | UKR
-  server: 178.94.237.6
-  port: 11371
+- type: vless
+  uuid: 61bbdd12-1ae7-42ad-9d76-b243c31e8516
+  name: 🇩🇪 德国 | DEU
+  server: 45.135.235.1
+  port: 443
   udp: true
+  network: ws
   tls: true
-  servername: 178.94.237.6
+  servername: permskiykray.click
+  client-fingerprint: chrome
+  ws-opts:
+    path: /
+    headers:
+      Host: permskiykray.click
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇦 乌克兰 | UKR
+  - 🇩🇪 德国 | DEU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇦 乌克兰 | UKR
+  - 🇩🇪 德国 | DEU
 rules:
 - MATCH,SELECT

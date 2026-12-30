@@ -17,6 +17,19 @@ proxies:
   port: 443
   udp: true
   network: tcp
+- type: vmess
+  uuid: 34417210-fdd7-4168-f99f-9b68e8874a7d
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 🇰🇿 哈萨克斯坦 | KAZ
+  server: 89.44.193.52
+  port: 443
+  udp: true
+  tls: true
+  servername: 89.44.193.52
+  ws-opts:
+    path: /7788/secret
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -24,10 +37,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 🇰🇿 哈萨克斯坦 | KAZ
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇰🇿[www.v2nodes.com] vless-KZ-1...
+  - 🇰🇿 哈萨克斯坦 | KAZ
 rules:
 - MATCH,SELECT

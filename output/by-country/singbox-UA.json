@@ -1,22 +1,32 @@
 {
   "outbounds": [
     {
-      "alter_id": 0,
-      "security": "auto",
-      "server": "178.94.237.6",
-      "server_port": 11371,
-      "tag": "🇺🇦 乌克兰 | UKR",
+      "server": "45.135.235.1",
+      "server_port": 443,
+      "tag": "🇩🇪 德国 | DEU",
       "tls": {
         "enabled": true,
-        "insecure": false
+        "insecure": false,
+        "server_name": "permskiykray.click",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
       },
-      "type": "vmess",
-      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+      "transport": {
+        "headers": {
+          "Host": "permskiykray.click"
+        },
+        "path": "/",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "61bbdd12-1ae7-42ad-9d76-b243c31e8516"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇺🇦 乌克兰 | UKR"
+        "🇩🇪 德国 | DEU"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -25,7 +35,7 @@
     {
       "outbounds": [
         "auto",
-        "🇺🇦 乌克兰 | UKR"
+        "🇩🇪 德国 | DEU"
       ],
       "tag": "select",
       "type": "selector"
