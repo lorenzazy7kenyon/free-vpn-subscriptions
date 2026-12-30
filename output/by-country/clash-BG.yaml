@@ -11,30 +11,51 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇧🇬 保加利亚 | BGR
-  server: 82.22.99.16
-  port: 52014
+  uuid: afb9a21c-f774-4a20-a594-34b846194854
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 143.246.207.12
+  port: 8443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: cloudflare.com
-  client-fingerprint: random
-  reality-opts:
-    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
-    short-id: d4b7e8c1a9f2b3e5
+  servername: tg.aerthion.ru
+  client-fingerprint: firefox
+- type: vless
+  uuid: 6a3137ad-8cae-4598-b2e0-4f14c868d5dd
+  name: 🇧🇬 保加利亚 | BGR
+  server: 103.5.203.71
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: bg.hardyheron.space
+  client-fingerprint: firefox
+- type: vless
+  uuid: 6a3137ad-8cae-4598-b2e0-4f14c868d5dd
+  name: '🇧🇬 保加利亚 | BGR #2'
+  server: 103.5.203.71
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: bg.hardyheron.space
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇷🇺 俄罗斯 | RUS #1'
   - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #2'
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇷🇺 俄罗斯 | RUS #1'
   - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #2'
 rules:
 - MATCH,SELECT

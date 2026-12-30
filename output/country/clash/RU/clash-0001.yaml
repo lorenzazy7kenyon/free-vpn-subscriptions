@@ -11,35 +11,59 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: bc28780a-98a3-409f-9343-70bf2260f31e
-  name: 🇳🇱NL_2|1.9MB/s
-  server: 196.240.7.7
+  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
+  name: 🇳🇱NL_1|1.2MB/s
+  server: 196.240.4.36
   port: 443
   udp: true
   network: tcp
   tls: true
-  servername: bc28780a.ferrin.uk
+  servername: 267ace9f.ferrin.uk
   client-fingerprint: firefox
 - type: vless
-  uuid: 267ace9f-1195-4d04-b8b1-3e6912d273ad
-  name: 🇳🇱 荷兰 | NLD
-  server: 196.240.4.36
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  name: 🇧🇬 保加利亚 | BGR
+  server: 185.72.146.239
   port: 443
   udp: true
   network: xhttp
   tls: true
-  servername: 267ace9f.ferrin.uk
+  servername: api-bl.data-media-social.org
   client-fingerprint: firefox
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: YxcLKKJQXxQYojaF
-  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
-  server: 185.184.128.1
-  port: 22
+- type: vless
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  name: '🇧🇬 保加利亚 | BGR #1'
+  server: 185.72.146.239
+  port: 443
   udp: true
+  network: tcp
+  tls: true
+  servername: api-bl.data-media-social.org
+  client-fingerprint: firefox
+- type: vless
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  name: '🇷🇺 俄罗斯 | RUS #1'
+  server: 45.142.44.227
+  port: 443
+  udp: true
+  network: tcp
+  tls: true
+  servername: api-bl.data-media-social.org
+  client-fingerprint: firefox
+- type: vless
+  uuid: 1e2b9c0c-4f9b-56f5-a062-1c4f2d2aa200
+  name: '🇳🇱 荷兰 | NLD #1'
+  server: 72.56.4.84
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: absolute-disaster.org
+  client-fingerprint: chrome
 - type: vless
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  name: 🇬🇧 英国 | GBR
+  name: 🇷🇺 俄罗斯 | RUS
   server: 201.24.113.15
   port: 7443
   udp: true
@@ -53,7 +77,7 @@ proxies:
       Host: rockdash113.argonaft2.online
 - type: vless
   uuid: 69d4ab17-6127-4dd2-a5da-b583f29c1993
-  name: '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
+  name: '🇷🇺 俄罗斯 | RUS #2'
   server: 201.24.113.15
   port: 7443
   udp: true
@@ -64,15 +88,36 @@ proxies:
     path: /apifp=chrome
     headers:
       Host: rockdash113.argonaft2.online
-- type: hysteria2
-  password: '1798670539'
-  name: '@monix_shop8 🇰🇿'
-  server: 84.38.185.57
+- type: vless
+  uuid: 9791a066-8581-443f-84f5-2b63ba1eb4f8
+  name: 🇩🇪DE_18|2.0MB/s
+  server: 84.38.184.32
   port: 443
   udp: true
-  sni: kz2.lumacache.com
-  obfs: salamander
-  obfs-password: aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b
+  network: ws
+  tls: true
+  servername: 84-38-184-32.sslip.io
+  ws-opts:
+    path: /stream/video41?smf_observe=m5GmY9XyqNcJARHXRT4koBYiluxXzrWjBpSH6anHHBAfp=chrome
+    headers:
+      Host: 84-38-184-32.sslip.io
+- type: vless
+  uuid: d50399b4-6a8b-4487-8fff-3fe4b95147fd
+  name: 🇷🇺 俄罗斯 | RUS
+  server: 45.142.44.227
+  port: 443
+  udp: true
+  network: xhttp
+  tls: true
+  servername: api-bl.data-media-social.org
+  client-fingerprint: firefox
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: YxcLKKJQXxQYojaF
+  name: '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
+  server: 185.184.128.1
+  port: 22
+  udp: true
 - type: hysteria2
   password: '1798449136'
   name: '@monix_shop8 🇺🇸'
@@ -82,29 +127,48 @@ proxies:
   sni: us3.lumacache.com
   obfs: salamander
   obfs-password: fbc3a41c559ee748addc954c9528734684c2235f486fed5d
+- type: hysteria2
+  password: '1798670539'
+  name: '@monix_shop8 🇰🇿'
+  server: 84.38.185.57
+  port: 443
+  udp: true
+  sni: kz2.lumacache.com
+  obfs: salamander
+  obfs-password: aef2161e904b6499eb1f8dbe880f344f293f59dcb8ca667b
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇱NL_2|1.9MB/s
-  - 🇳🇱 荷兰 | NLD
+  - 🇳🇱NL_1|1.2MB/s
+  - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇳🇱 荷兰 | NLD #1'
+  - 🇷🇺 俄罗斯 | RUS
+  - '🇷🇺 俄罗斯 | RUS #2'
+  - 🇩🇪DE_18|2.0MB/s
+  - 🇷🇺 俄罗斯 | RUS
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
-  - 🇬🇧 英国 | GBR
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - '@monix_shop8 🇰🇿'
   - '@monix_shop8 🇺🇸'
+  - '@monix_shop8 🇰🇿'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇱NL_2|1.9MB/s
-  - 🇳🇱 荷兰 | NLD
+  - 🇳🇱NL_1|1.2MB/s
+  - 🇧🇬 保加利亚 | BGR
+  - '🇧🇬 保加利亚 | BGR #1'
+  - '🇷🇺 俄罗斯 | RUS #1'
+  - '🇳🇱 荷兰 | NLD #1'
+  - 🇷🇺 俄罗斯 | RUS
+  - '🇷🇺 俄罗斯 | RUS #2'
+  - 🇩🇪DE_18|2.0MB/s
+  - 🇷🇺 俄罗斯 | RUS
   - '🇩🇪[www.v2nodes.com] ss-DE-1627... #2'
-  - 🇬🇧 英国 | GBR
-  - '🇬🇧[www.v2nodes.com] vless-GB-1... #1'
-  - '@monix_shop8 🇰🇿'
   - '@monix_shop8 🇺🇸'
+  - '@monix_shop8 🇰🇿'
 rules:
 - MATCH,SELECT

@@ -15,7 +15,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知117
+  name: 未知103
   server: 161.118.136.62
   port: 23620
   udp: true
@@ -33,17 +33,6 @@ proxies:
   servername: gateway.icloud.com
   client-fingerprint: chrome
 - type: vless
-  uuid: cd5bb976-aef8-4bf5-8561-53c5fb7ab6c5
-  name: 韩国2|@ripaojiedian
-  server: 107.149.126.51
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
-- type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   server: 152.69.226.63
@@ -52,10 +41,21 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
+  name: 韩国|@ripaojiedian
+  server: 107.149.126.51
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: '🇰🇷 韩国 | KOR #1'
-  server: 3.38.97.5
+  server: 43.203.192.202
   port: 443
   udp: true
   sni: www.bing.com
@@ -66,19 +66,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知117
+  - 未知103
   - 🏳[www.v2nodes.com] vless-
-  - 韩国2|@ripaojiedian
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 韩国|@ripaojiedian
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知117
+  - 未知103
   - 🏳[www.v2nodes.com] vless-
-  - 韩国2|@ripaojiedian
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
+  - 韩国|@ripaojiedian
   - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT

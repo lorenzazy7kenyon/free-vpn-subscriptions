@@ -2,30 +2,59 @@
   "outbounds": [
     {
       "flow": "xtls-rprx-vision",
-      "server": "82.22.99.16",
-      "server_port": 52014,
+      "server": "143.246.207.12",
+      "server_port": 8443,
+      "tag": "🇷🇺 俄罗斯 | RUS #1",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "tg.aerthion.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "afb9a21c-f774-4a20-a594-34b846194854"
+    },
+    {
+      "server": "103.5.203.71",
+      "server_port": 443,
       "tag": "🇧🇬 保加利亚 | BGR",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "reality": {
-          "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
-        },
-        "server_name": "cloudflare.com",
+        "server_name": "bg.hardyheron.space",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
+          "fingerprint": "firefox"
         }
       },
       "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+      "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd"
+    },
+    {
+      "server": "103.5.203.71",
+      "server_port": 443,
+      "tag": "🇧🇬 保加利亚 | BGR #2",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "bg.hardyheron.space",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        }
+      },
+      "type": "vless",
+      "uuid": "6a3137ad-8cae-4598-b2e0-4f14c868d5dd"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇧🇬 保加利亚 | BGR"
+        "🇷🇺 俄罗斯 | RUS #1",
+        "🇧🇬 保加利亚 | BGR",
+        "🇧🇬 保加利亚 | BGR #2"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -34,7 +63,9 @@
     {
       "outbounds": [
         "auto",
-        "🇧🇬 保加利亚 | BGR"
+        "🇷🇺 俄罗斯 | RUS #1",
+        "🇧🇬 保加利亚 | BGR",
+        "🇧🇬 保加利亚 | BGR #2"
       ],
       "tag": "select",
       "type": "selector"

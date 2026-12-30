@@ -11,6 +11,17 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
+  name: '🇸🇪 瑞典 | SWE #1'
+  server: 82.41.162.192
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: ad3b88t.se5.h1clayd.shop
+  client-fingerprint: firefox
+- type: vless
   uuid: b2fe1fa4-6a79-4938-a3f4-63b54ae7f16b
   name: '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
   server: 138.124.86.230
@@ -23,15 +34,43 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
-  server: 151.247.88.9
+  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  server: 151.247.88.63
   port: 19999
   udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
-  server: 151.247.88.63
+  name: 🇦🇪AE-151.247.88.54-5238
+  server: 151.247.88.54
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.88.36-5250
+  server: 151.247.88.36
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.88.45-0352
+  server: 151.247.88.45
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇦🇪AE-151.247.88.18-0337
+  server: 151.247.88.18
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇸🇪[www.v2nodes.com] ss-SE-1626...
+  server: 151.247.88.9
   port: 19999
   udp: true
 - type: ss
@@ -44,14 +83,7 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.54-0335
-  server: 151.247.88.54
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.81-0332
+  name: 🇦🇪AE-151.247.88.81-0331
   server: 151.247.88.81
   port: 19999
   udp: true
@@ -62,60 +94,53 @@ proxies:
   server: 151.247.88.27
   port: 19999
   udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  server: 138.199.55.243
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇦🇪AE-151.247.88.36-0336
-  server: 151.247.88.36
-  port: 19999
-  udp: true
 - type: vless
-  uuid: 109bf263-84ae-4383-a535-9aa3afc41fea
+  uuid: 2fdf0aa3-2133-471b-a20e-c1abcf3fee74
   name: 🇸🇪 瑞典 | SWE
-  server: 185.229.221.61
+  server: 82.41.162.192
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: app.mediarice.com
+  servername: ad3b88t.se5.h1clayd.shop
   client-fingerprint: firefox
+  reality-opts:
+    public-key: 9sETnOcz2p5pbH57mEmUWYbW6iKx9efc9ScWZjhBLgM
+    short-id: 72970fffa25bc747
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇸🇪 瑞典 | SWE #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇦🇪AE-151.247.88.54-5238
+  - 🇦🇪AE-151.247.88.36-5250
+  - 🇦🇪AE-151.247.88.45-0352
+  - 🇦🇪AE-151.247.88.18-0337
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇦🇪AE-151.247.88.54-0335
-  - 🇦🇪AE-151.247.88.81-0332
+  - 🇦🇪AE-151.247.88.81-0331
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 🇦🇪AE-151.247.88.36-0336
   - 🇸🇪 瑞典 | SWE
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇸🇪 瑞典 | SWE #1'
   - '🇸🇪[www.v2nodes.com] vless-SE-1... #2'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #1'
+  - 🇦🇪AE-151.247.88.54-5238
+  - 🇦🇪AE-151.247.88.36-5250
+  - 🇦🇪AE-151.247.88.45-0352
+  - 🇦🇪AE-151.247.88.18-0337
+  - 🇸🇪[www.v2nodes.com] ss-SE-1626...
   - 🇸🇪[www.v2nodes.com] ss-SE-1625...
-  - 🇦🇪AE-151.247.88.54-0335
-  - 🇦🇪AE-151.247.88.81-0332
+  - 🇦🇪AE-151.247.88.81-0331
   - '🇸🇪[www.v2nodes.com] ss-SE-1626... #2'
-  - 🇸🇪[www.v2nodes.com] ss-SE-1615...
-  - 🇦🇪AE-151.247.88.36-0336
   - 🇸🇪 瑞典 | SWE
 rules:
 - MATCH,SELECT

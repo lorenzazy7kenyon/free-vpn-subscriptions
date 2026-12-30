@@ -1,6 +1,45 @@
 {
   "outbounds": [
     {
+      "server": "31.76.104.19",
+      "server_port": 2083,
+      "tag": "🇱🇻[www.v2nodes.com] vless-LV-1...",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "onecloudstream.com"
+      },
+      "transport": {
+        "path": "/vless-wsfp=firefox",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+    },
+    {
+      "server": "31.56.197.165",
+      "server_port": 443,
+      "tag": "🇱🇻 拉脱维亚 | LVA",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "shazam.wbciran.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        },
+        "path": "/usiHjIz",
+        "type": "ws"
+      },
+      "type": "vless",
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f"
+    },
+    {
       "flow": "xtls-rprx-vision",
       "server": "94.183.234.245",
       "server_port": 443,
@@ -18,24 +57,29 @@
       "uuid": "5de0c218-0138-45d8-94d2-c2c3f37a1a6d"
     },
     {
-      "server": "31.76.104.19",
-      "server_port": 2083,
+      "server": "31.56.197.165",
+      "server_port": 443,
       "tag": "🇱🇻 拉脱维亚 | LVA #1",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "onecloudstream.com"
+        "server_name": "shazam.wbciran.com"
       },
       "transport": {
-        "path": "/vless-wsfp=firefox",
+        "headers": {
+          "Host": "shazam.wbciran.com"
+        },
+        "path": "/usiHjIzfp=chrome",
         "type": "ws"
       },
       "type": "vless",
-      "uuid": "c41d4411-a8d7-4ac4-83ed-4f0398f171ed"
+      "uuid": "b538377e-c372-414d-bd02-becfed21852f"
     },
     {
       "interval": "5m",
       "outbounds": [
+        "🇱🇻[www.v2nodes.com] vless-LV-1...",
+        "🇱🇻 拉脱维亚 | LVA",
         "🇳🇴[www.v2nodes.com] vless-NO-1...",
         "🇱🇻 拉脱维亚 | LVA #1"
       ],
@@ -46,6 +90,8 @@
     {
       "outbounds": [
         "auto",
+        "🇱🇻[www.v2nodes.com] vless-LV-1...",
+        "🇱🇻 拉脱维亚 | LVA",
         "🇳🇴[www.v2nodes.com] vless-NO-1...",
         "🇱🇻 拉脱维亚 | LVA #1"
       ],

@@ -10,6 +10,53 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇦🇹 奥地利 | AUT
+  server: 154.47.19.26
+  port: 11371
+  udp: true
+  tls: true
+  servername: 154.47.19.26
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇦🇹 奥地利 | AUT
+  server: 154.47.19.26
+  port: 1270
+  udp: true
+  tls: true
+  servername: 154.47.19.26
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇦🇹 奥地利 | AUT 3
+  server: 154.47.19.26
+  port: 1270
+  udp: true
+  tls: true
+  servername: xmfhlpy.com
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇦🇹 奥地利 | AUT
+  server: 154.47.19.26
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: AdawffFMHymlasRb0VOP3HFf7sTG5sJx
@@ -17,14 +64,25 @@ proxies:
   server: 152.53.1.57
   port: 8388
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇦🇹 奥地利 | AUT #2'
+  server: 154.47.19.26
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 - type: vmess
   uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
   alterId: 0
   cipher: auto
   network: tcp
-  name: 未知114
-  server: 154.47.19.225
-  port: 1270
+  name: 🇦🇹 奥地利 | AUT
+  server: 154.47.19.26
+  port: 11371
   udp: true
   tls: true
   servername: xmfhlpy.com
@@ -34,13 +92,23 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇦🇹 奥地利 | AUT
+  - 🇦🇹 奥地利 | AUT
+  - 🇦🇹 奥地利 | AUT 3
+  - 🇦🇹 奥地利 | AUT
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 未知114
+  - '🇦🇹 奥地利 | AUT #2'
+  - 🇦🇹 奥地利 | AUT
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇦🇹 奥地利 | AUT
+  - 🇦🇹 奥地利 | AUT
+  - 🇦🇹 奥地利 | AUT 3
+  - 🇦🇹 奥地利 | AUT
   - 🇦🇹[www.v2nodes.com] ss-AT-1614...
-  - 未知114
+  - '🇦🇹 奥地利 | AUT #2'
+  - 🇦🇹 奥地利 | AUT
 rules:
 - MATCH,SELECT
