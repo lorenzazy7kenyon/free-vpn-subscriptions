@@ -12,7 +12,7 @@ dns:
 proxies:
 - type: trojan
   password: ec1fa47d-4eac-4b3f-8cae-4a2982d43e2f
-  name: 🇸🇬[www.v2nodes.com] trojan-SG
+  name: 🇸🇬[www.v2nodes.com] trojan-SG-...
   server: www.wto.org
   port: 8443
   udp: true
@@ -24,8 +24,21 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
 - type: trojan
+  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
+  name: 🇹🇼 台湾2|@ripaojiedian
+  server: zephyr-tw1.bpca2026.top
+  port: 443
+  udp: true
+  sni: zephyr-tw1.bpca2026.top
+  skip-cert-verify: true
+  network: ws
+  ws-opts:
+    path: /images
+    headers:
+      Host: zephyr-tw1.bpca2026.top
+- type: trojan
   password: 790c6741-ea40-4af2-99e5-8eaf193d8acc
-  name: 🇫🇷[www.v2nodes.com] trojan-FR-...
+  name: '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   server: 159.69.25.32
   port: 2053
   udp: true
@@ -57,16 +70,18 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇬[www.v2nodes.com] trojan-SG
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇹🇼 台湾2|@ripaojiedian
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇭🇰 香港 | HKG #3'
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇬[www.v2nodes.com] trojan-SG
-  - 🇫🇷[www.v2nodes.com] trojan-FR-...
+  - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇹🇼 台湾2|@ripaojiedian
+  - '🇫🇷[www.v2nodes.com] trojan-FR-... #1'
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
   - '🇭🇰 香港 | HKG #3'
 rules:
