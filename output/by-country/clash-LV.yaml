@@ -22,20 +22,6 @@ proxies:
   ws-opts:
     path: /vless-wsfp=firefox
 - type: vless
-  uuid: b538377e-c372-414d-bd02-becfed21852f
-  name: 🇱🇻 拉脱维亚 | LVA
-  server: 31.56.197.165
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: shazam.wbciran.com
-  client-fingerprint: chrome
-  ws-opts:
-    path: /usiHjIz
-    headers:
-      Host: shazam.wbciran.com
-- type: vless
   uuid: 5de0c218-0138-45d8-94d2-c2c3f37a1a6d
   name: 🇳🇴[www.v2nodes.com] vless-NO-1...
   server: 94.183.234.245
@@ -53,14 +39,12 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇱🇻[www.v2nodes.com] vless-LV-1...
-  - 🇱🇻 拉脱维亚 | LVA
   - 🇳🇴[www.v2nodes.com] vless-NO-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇱🇻[www.v2nodes.com] vless-LV-1...
-  - 🇱🇻 拉脱维亚 | LVA
   - 🇳🇴[www.v2nodes.com] vless-NO-1...
 rules:
 - MATCH,SELECT

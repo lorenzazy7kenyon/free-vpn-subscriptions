@@ -10,13 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-157.254.25.9-0215
-  server: 157.254.25.9
-  port: 19999
+- type: vless
+  uuid: f64f5c6c-33bc-4009-b6de-981407bc2289
+  name: 香港|@ripaojiedian
+  server: 191.223.39.187
+  port: 443
   udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.17173.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
+  name: '🇭🇰 香港 | HKG #1'
+  server: 8.210.92.38
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ebay.com
+  client-fingerprint: chrome
 - type: vless
   uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
   name: 🇭🇰 香港 | HKG
@@ -32,16 +47,26 @@ proxies:
     public-key: vhu6gifBQ8-hRzW1gqKFkEXDlQbf6Ex8kKj1FcxhmzA
     short-id: d78318845237d9a9
 - type: vless
-  uuid: 4fc9dc3d-0d57-49e7-9bc0-e323165241bf
-  name: '🇭🇰 香港 | HKG #1'
-  server: 8.210.92.38
-  port: 443
+  uuid: 8b17beac-b143-447d-aa68-14cbb121a602
+  name: 🇭🇰 香港 | HKG
+  server: 8.217.1.203
+  port: 8443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.ebay.com
+  servername: www.apple.com
   client-fingerprint: chrome
+  reality-opts:
+    public-key: 74P0QFvaK6B13rHsxR_t0lqRlg4YLuORD4VaHr5Jd38
+    short-id: 0bf55f64
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  server: 151.247.44.9
+  port: 19999
+  udp: true
 - type: vless
   uuid: 8b17beac-b143-447d-aa68-14cbb121a602
   name: '🇭🇰 香港 | HKG #2'
@@ -53,24 +78,22 @@ proxies:
   tls: true
   servername: www.apple.com
   client-fingerprint: chrome
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🏳[www.v2nodes.com] ss- #10'
-  server: 151.247.44.9
-  port: 19999
+- type: trojan
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  name: 🇳🇴[www.v2nodes.com] trojan-NO-...
+  server: 152.175.12.244
+  port: 55619
   udp: true
-- type: vless
-  uuid: 940fe5ca-aabe-476b-8670-1eb50ceb325e
-  name: 香港2|@ripaojiedian
-  server: 191.223.39.187
-  port: 443
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  server: 152.175.12.244
+  port: 55619
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
+  sni: www.biliimg.com
+  skip-cert-verify: true
 - type: trojan
   password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
   name: '🇭🇰 香港 | HKG #3'
@@ -79,41 +102,33 @@ proxies:
   udp: true
   sni: www.biliimg.com
   skip-cert-verify: true
-- type: hysteria2
-  password: eBTe6Ax2pUts8oMEWoYVDfnSlHfkLffQ
-  name: ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
-  server: 152.32.254.68
-  port: 5010
-  udp: true
-  sni: 152.32.254.68
-  skip-cert-verify: true
-  obfs: salamander
-  obfs-password: 7M4RXPFcQyQEGbkxBPfXo4bilMhCW2U9
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸US-157.254.25.9-0215
-  - 🇭🇰 香港 | HKG
+  - 香港|@ripaojiedian
   - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #2'
-  - '🏳[www.v2nodes.com] ss- #10'
-  - 香港2|@ripaojiedian
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - '🇭🇰 香港 | HKG #3'
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸US-157.254.25.9-0215
-  - 🇭🇰 香港 | HKG
+  - 香港|@ripaojiedian
   - '🇭🇰 香港 | HKG #1'
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰 香港 | HKG
+  - 🇭🇰[www.v2nodes.com] ss-HK-1625...
   - '🇭🇰 香港 | HKG #2'
-  - '🏳[www.v2nodes.com] ss- #10'
-  - 香港2|@ripaojiedian
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - '🇭🇰 香港 | HKG #3'
-  - ᴛᴇʟᴇɢʀᴀᴍ ɪᴅ = @ꜰxxɴᴇᴛ🍇
 rules:
 - MATCH,SELECT

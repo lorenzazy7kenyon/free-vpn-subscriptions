@@ -22,17 +22,6 @@ proxies:
   ws-opts:
     path: /
 - type: vless
-  uuid: 319d5ffb-57e8-4bbd-ac0c-5d55d0c253de
-  name: 🏳[www.v2nodes.com] vless-
-  server: 47.80.19.173
-  port: 2053
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: gateway.icloud.com
-  client-fingerprint: chrome
-- type: vless
   uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
   name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   server: 152.69.226.63
@@ -41,6 +30,34 @@ proxies:
   network: ws
   ws-opts:
     path: /
+- type: vless
+  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
+  name: 韩国|@ripaojiedian
+  server: 152.67.211.114
+  port: 58337
+  udp: true
+  network: ws
+  tls: true
+  servername: firefly-free-nodes-91k.pages.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: firefly-free-nodes-91k.pages.dev
+- type: vless
+  uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
+  name: 韩国2|@ripaojiedian
+  server: 124.57.36.207
+  port: 37020
+  udp: true
+  network: ws
+  tls: true
+  servername: firefly-free-nodes.pages.dev
+  client-fingerprint: firefox
+  ws-opts:
+    path: /flow=
+    headers:
+      Host: firefly-free-nodes.pages.dev
 - type: ss
   cipher: chacha20-ietf-poly1305
   password: '12242'
@@ -48,17 +65,6 @@ proxies:
   server: 115.161.136.145
   port: 10099
   udp: true
-- type: vless
-  uuid: e13ff430-227d-4a6b-b890-20a0851699b9
-  name: 韩国|@ripaojiedian
-  server: 107.149.126.51
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
 - type: hysteria2
   password: 7e68e32f-8015-4f37-9082-70e8b0b58043
   name: '🇰🇷 韩国 | KOR #1'
@@ -74,20 +80,20 @@ proxy-groups:
   interval: 300
   proxies:
   - 未知81
-  - 🏳[www.v2nodes.com] vless-
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 韩国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇰🇷 韩国 | KOR #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知81
-  - 🏳[www.v2nodes.com] vless-
   - 🇰🇷[www.v2nodes.com] vless-KR-1...
-  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - 韩国|@ripaojiedian
+  - 韩国2|@ripaojiedian
+  - 🇰🇷[www.v2nodes.com] ss-KR-1126...
   - '🇰🇷 韩国 | KOR #1'
 rules:
 - MATCH,SELECT
