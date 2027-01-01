@@ -11,26 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: e332f028-d343-5b44-8016-b3130f39e133
-  name: 🇸🇦[www.v2nodes.com] vless-SA-1...
-  server: 81.208.170.142
-  port: 1500
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  name: 🇸🇦 SA_259
+  server: 130.94.120.81
+  port: 443
   udp: true
-  network: grpc
+  flow: xtls-rprx-vision
+  network: tcp
   tls: true
-  servername: www.ebay.com
+  servername: www.ubuntu.com
   client-fingerprint: chrome
+  reality-opts:
+    public-key: H9m_8VF9PWF2NTCNCJT38h3zFB5rj0rC33NI56UVQ2w
+    short-id: bab903504066c4ca
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇸🇦[www.v2nodes.com] vless-SA-1...
+  - 🇸🇦 SA_259
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇸🇦[www.v2nodes.com] vless-SA-1...
+  - 🇸🇦 SA_259
 rules:
 - MATCH,SELECT

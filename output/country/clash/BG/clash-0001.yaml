@@ -21,20 +21,6 @@ proxies:
   tls: true
   servername: tg.aerthion.ru
   client-fingerprint: firefox
-- type: vless
-  uuid: afb9a21c-f774-4a20-a594-34b846194854
-  name: 🇷🇺 俄罗斯 | RUS
-  server: 143.246.207.12
-  port: 8443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: tg.aerthion.ru
-  client-fingerprint: firefox
-  reality-opts:
-    public-key: JGhXGwr3nDHTevDIpkTWWUknvyayA-pPmyv8_BLPIk0
-    short-id: 6164056fb5b6be
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -42,12 +28,10 @@ proxy-groups:
   interval: 300
   proxies:
   - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇷🇺 俄罗斯 | RUS
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - '🇷🇺 俄罗斯 | RUS #1'
-  - 🇷🇺 俄罗斯 | RUS
 rules:
 - MATCH,SELECT
