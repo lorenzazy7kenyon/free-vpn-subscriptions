@@ -24,6 +24,13 @@ proxies:
     headers:
       Host: jiangjc.pages.dev
 - type: trojan
+  password: dc59711e-f5c9-4c4f-a5e7-502a0c785561
+  name: 🇺🇸US_27|4.0MB/s
+  server: 216.167.38.175
+  port: 443
+  udp: true
+  sni: 216-167-38-175.sslip.io
+- type: trojan
   password: 0c075281-23c1-4e73-b52f-86e6991a537c
   name: 🇩🇪DE_1|2.7MB/s
   server: 171.22.114.64
@@ -47,33 +54,12 @@ proxies:
     headers:
       Host: wEb-50b051-Fd1a77.KInGneT7dMN.Biz.id
 - type: trojan
-  password: a8a9664f-4d98-49bd-8c61-be1d2af257e1
-  name: 🇹🇼 台湾2|@ripaojiedian
-  server: zephyr-tw1.bpca2026.top
-  port: 443
-  udp: true
-  sni: zephyr-tw1.bpca2026.top
-  skip-cert-verify: true
-  network: ws
-  ws-opts:
-    path: /images
-    headers:
-      Host: zephyr-tw1.bpca2026.top
-- type: trojan
   password: 5931134d1cde66bf83a54acdfebe7ab2
   name: 🇲🇾[www.v2nodes.com] trojan-MY-...
   server: 47.250.84.25
   port: 443
   udp: true
   sni: 47.250.84.25
-- type: trojan
-  password: 4e9ba37c-f557-4f30-9603-7be27810b617
-  name: 🇳🇴[www.v2nodes.com] trojan-NO-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
 - type: trojan
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   name: 🇦🇪[www.v2nodes.com] trojan-AE-...
@@ -99,8 +85,8 @@ proxies:
   sni: www.biliimg.com
   skip-cert-verify: true
 - type: trojan
-  password: 02e79dc6-40ed-41f6-b810-1c59980da3fe
-  name: '🇭🇰 香港 | HKG #3'
+  password: 4e9ba37c-f557-4f30-9603-7be27810b617
+  name: 🇳🇴[www.v2nodes.com] trojan-NO-...
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -113,28 +99,26 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇺🇸US_27|4.0MB/s
   - 🇩🇪DE_1|2.7MB/s
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
-  - 🇹🇼 台湾2|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
-  - '🇭🇰 香港 | HKG #3'
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇸🇬[www.v2nodes.com] trojan-SG-...
+  - 🇺🇸US_27|4.0MB/s
   - 🇩🇪DE_1|2.7MB/s
   - 🇫🇷[www.v2nodes.com] trojan-FR-...
-  - 🇹🇼 台湾2|@ripaojiedian
   - 🇲🇾[www.v2nodes.com] trojan-MY-...
-  - 🇳🇴[www.v2nodes.com] trojan-NO-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
-  - '🇭🇰 香港 | HKG #3'
+  - 🇳🇴[www.v2nodes.com] trojan-NO-...
 rules:
 - MATCH,SELECT

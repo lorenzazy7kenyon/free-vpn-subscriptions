@@ -11,24 +11,11 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vmess
-  uuid: 60441548-b68e-43b2-8191-e3b884be4b3c
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知84
-  server: 45.131.4.255
-  port: 8443
-  udp: true
-  tls: true
-  servername: v2ray1.dozapp.xyz
-  ws-opts:
-    path: /lMnsZUN4/?ed#Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET
-- type: vmess
   uuid: b831381d-6324-4d53-ad4f-8cda48b30811
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知71
+  name: 未知66
   server: 185.143.234.120
   port: 80
   udp: true
@@ -36,6 +23,24 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
+- type: vmess
+  uuid: 96c55f34-539b-48be-a900-d91c4adbbc2c
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知53
+  server: 92.42.207.149
+  port: 5032
+  udp: true
+- type: vmess
+  uuid: b829d9b2-b08a-4fa3-9014-6007611a3367
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 未知150
+  server: 185.215.231.129
+  port: 443
+  udp: true
 - type: vless
   uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
   name: 🇮🇷[www.v2nodes.com] vless-IR-1...
@@ -52,15 +57,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知84
-  - 未知71
+  - 未知66
+  - 未知53
+  - 未知150
   - 🇮🇷[www.v2nodes.com] vless-IR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知84
-  - 未知71
+  - 未知66
+  - 未知53
+  - 未知150
   - 🇮🇷[www.v2nodes.com] vless-IR-1...
 rules:
 - MATCH,SELECT

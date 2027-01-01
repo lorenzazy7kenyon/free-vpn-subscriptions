@@ -12,6 +12,17 @@ dns:
 proxies:
 - type: vless
   uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
+  name: '🇸🇦 SA_259 #1'
+  server: 130.94.120.81
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.ubuntu.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 02889acc-ec94-4529-bb57-1ea9c0c82d92
   name: 🇸🇦 SA_259
   server: 130.94.120.81
   port: 443
@@ -30,11 +41,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇸🇦 SA_259 #1'
   - 🇸🇦 SA_259
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇸🇦 SA_259 #1'
   - 🇸🇦 SA_259
 rules:
 - MATCH,SELECT

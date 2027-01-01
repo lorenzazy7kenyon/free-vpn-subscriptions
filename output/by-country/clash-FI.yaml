@@ -11,26 +11,30 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 7f2d908f-9773-42fd-be7d-7c7ccc6682d7
-  name: '🇩🇪 德国 | DEU #13'
-  server: 31.77.248.237
-  port: 8443
-  udp: true
-  network: tcp
-  tls: true
-  servername: fi1.relaysurf.icu
-  client-fingerprint: chrome
-- type: vless
   uuid: 06285b43-b428-4512-9e49-715154406d4a
-  name: '🇬🇧 英国 | GBR #2'
-  server: 144.31.150.19
+  name: 🇩🇪 德国 | DEU
+  server: 144.31.150.14
   port: 443
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
   servername: fi-outgress.cdn.msemse.ru
-  client-fingerprint: chrome
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
+    short-id: 56cf3d9448b626bf
+- type: vless
+  uuid: 06285b43-b428-4512-9e49-715154406d4a
+  name: '🇩🇪 德国 | DEU #3'
+  server: 144.31.150.26
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: fi-outgress.cdn.msemse.ru
+  client-fingerprint: firefox
 - type: vless
   uuid: 06285b43-b428-4512-9e49-715154406d4a
   name: 🇩🇪 德国 | DEU
@@ -47,7 +51,7 @@ proxies:
     short-id: 56cf3d9448b626bf
 - type: vless
   uuid: 06285b43-b428-4512-9e49-715154406d4a
-  name: 🇩🇪 德国 | DEU
+  name: '🇩🇪 德国 | DEU #5'
   server: 144.31.150.14
   port: 443
   udp: true
@@ -56,9 +60,6 @@ proxies:
   tls: true
   servername: fi-outgress.cdn.msemse.ru
   client-fingerprint: firefox
-  reality-opts:
-    public-key: 9wwyOpRPvpdPCyzLiV_6HQNG8gJdpFkrw0oyS0FcCww
-    short-id: 56cf3d9448b626bf
 - type: hysteria2
   password: 6aab8efdf13945829ae3699c342be406
   name: Telegram:@v2rayng3
@@ -74,19 +75,19 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇩🇪 德国 | DEU #13'
-  - '🇬🇧 英国 | GBR #2'
   - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #3'
   - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #5'
   - Telegram:@v2rayng3
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇩🇪 德国 | DEU #13'
-  - '🇬🇧 英国 | GBR #2'
   - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #3'
   - 🇩🇪 德国 | DEU
+  - '🇩🇪 德国 | DEU #5'
   - Telegram:@v2rayng3
 rules:
 - MATCH,SELECT
