@@ -22,23 +22,48 @@ proxies:
   alterId: 0
   cipher: auto
   network: tcp
-  name: 🇵🇹PT_1|1.5MB/s
+  name: 🇵🇹 葡萄牙 | PRT
+  server: 185.222.203.17
+  port: 1270
+  udp: true
+  tls: true
+  servername: 185.222.203.17
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇺🇸 美国 | USA
+  server: 185.222.203.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇺🇸 美国 | USA #1'
+  server: 185.222.203.16
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: vmess
+  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
+  alterId: 0
+  cipher: auto
+  network: tcp
+  name: 🇵🇹 葡萄牙 | PRT
   server: 185.222.203.17
   port: 1270
   udp: true
   tls: true
   servername: xmfhlpy.com
-- type: vless
-  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
-  name: 🇵🇹PT_3|1.1MB/s
-  server: 185.222.203.16
-  port: 52014
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: cloudflare.com
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -46,14 +71,18 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇵🇹[www.v2nodes.com] ss-PT-1625...
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇵🇹PT_3|1.1MB/s
+  - 🇵🇹 葡萄牙 | PRT
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #1'
+  - 🇵🇹 葡萄牙 | PRT
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇵🇹[www.v2nodes.com] ss-PT-1625...
-  - 🇵🇹PT_1|1.5MB/s
-  - 🇵🇹PT_3|1.1MB/s
+  - 🇵🇹 葡萄牙 | PRT
+  - 🇺🇸 美国 | USA
+  - '🇺🇸 美国 | USA #1'
+  - 🇵🇹 葡萄牙 | PRT
 rules:
 - MATCH,SELECT

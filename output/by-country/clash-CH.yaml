@@ -24,10 +24,24 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  name: 🏳[www.v2nodes.com] ss-
   server: 178.94.213.18
   port: 19999
   udp: true
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇨🇭 瑞士 | CHE
+  server: 178.83.209.142
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 - type: vless
   uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
   name: 🇨🇭CH_1|1.5MB/s
@@ -46,6 +60,17 @@ proxies:
   port: 52014
   udp: true
   network: tcp
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇨🇭 瑞士 | CHE #1'
+  server: 178.83.209.142
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -53,16 +78,20 @@ proxy-groups:
   interval: 300
   proxies:
   - 🇨🇭CH_2|2.8MB/s
-  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇭 瑞士 | CHE
   - 🇨🇭CH_1|1.5MB/s
   - 🏳[www.v2nodes.com] vless-
+  - '🇨🇭 瑞士 | CHE #1'
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇨🇭CH_2|2.8MB/s
-  - '🇨🇭[www.v2nodes.com] ss-CH-1626... #2'
+  - 🏳[www.v2nodes.com] ss-
+  - 🇨🇭 瑞士 | CHE
   - 🇨🇭CH_1|1.5MB/s
   - 🏳[www.v2nodes.com] vless-
+  - '🇨🇭 瑞士 | CHE #1'
 rules:
 - MATCH,SELECT

@@ -24,6 +24,30 @@ proxies:
   server: 158.173.18.209
   port: 19999
   udp: true
+- type: vless
+  uuid: aad760a3-568c-4a1a-87c0-d2391d6a98fe
+  name: '🇦🇺 澳大利亚 | AUS #1'
+  server: 54.79.198.219
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.stengg.com
+  client-fingerprint: firefox
+- type: vless
+  uuid: aad760a3-568c-4a1a-87c0-d2391d6a98fe
+  name: 🇦🇺 澳大利亚 | AUS
+  server: 54.79.198.219
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.stengg.com
+  client-fingerprint: firefox
+  reality-opts:
+    public-key: fm7qI7Drv4UzQBzFatMEeQ2Rtd_a_Ew209x_SC7pfkc
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -32,11 +56,15 @@ proxy-groups:
   proxies:
   - 🇦🇺[www.v2nodes.com] ss-AU-1626...
   - 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  - '🇦🇺 澳大利亚 | AUS #1'
+  - 🇦🇺 澳大利亚 | AUS
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇦🇺[www.v2nodes.com] ss-AU-1626...
   - 🇦🇺[www.v2nodes.com] ss-AU-1625...
+  - '🇦🇺 澳大利亚 | AUS #1'
+  - 🇦🇺 澳大利亚 | AUS
 rules:
 - MATCH,SELECT

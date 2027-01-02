@@ -13,7 +13,59 @@
       "security": "auto",
       "server": "185.222.203.17",
       "server_port": 1270,
-      "tag": "🇵🇹PT_1|1.5MB/s",
+      "tag": "🇵🇹 葡萄牙 | PRT",
+      "tls": {
+        "enabled": true,
+        "insecure": false
+      },
+      "type": "vmess",
+      "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "185.222.203.16",
+      "server_port": 52014,
+      "tag": "🇺🇸 美国 | USA",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "185.222.203.16",
+      "server_port": 52014,
+      "tag": "🇺🇸 美国 | USA #1",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "alter_id": 0,
+      "security": "auto",
+      "server": "185.222.203.17",
+      "server_port": 1270,
+      "tag": "🇵🇹 葡萄牙 | PRT",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -23,28 +75,13 @@
       "uuid": "5c040f1d-45db-43bd-8d46-e4950e433735"
     },
     {
-      "flow": "xtls-rprx-vision-udp443",
-      "server": "185.222.203.16",
-      "server_port": 52014,
-      "tag": "🇵🇹PT_3|1.1MB/s",
-      "tls": {
-        "enabled": true,
-        "insecure": false,
-        "server_name": "cloudflare.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "type": "vless",
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
-    },
-    {
       "interval": "5m",
       "outbounds": [
         "🇵🇹[www.v2nodes.com] ss-PT-1625...",
-        "🇵🇹PT_1|1.5MB/s",
-        "🇵🇹PT_3|1.1MB/s"
+        "🇵🇹 葡萄牙 | PRT",
+        "🇺🇸 美国 | USA",
+        "🇺🇸 美国 | USA #1",
+        "🇵🇹 葡萄牙 | PRT"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -54,8 +91,10 @@
       "outbounds": [
         "auto",
         "🇵🇹[www.v2nodes.com] ss-PT-1625...",
-        "🇵🇹PT_1|1.5MB/s",
-        "🇵🇹PT_3|1.1MB/s"
+        "🇵🇹 葡萄牙 | PRT",
+        "🇺🇸 美国 | USA",
+        "🇺🇸 美国 | USA #1",
+        "🇵🇹 葡萄牙 | PRT"
       ],
       "tag": "select",
       "type": "selector"

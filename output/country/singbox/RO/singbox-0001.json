@@ -2,25 +2,48 @@
   "outbounds": [
     {
       "flow": "xtls-rprx-vision",
-      "server": "46.28.67.55",
-      "server_port": 443,
-      "tag": "🇷🇴[www.v2nodes.com] vless-RO-1...",
+      "server": "172.111.130.7",
+      "server_port": 52014,
+      "tag": "🇷🇴 罗马尼亚 | ROU #1",
       "tls": {
         "enabled": true,
         "insecure": false,
-        "server_name": "www.cloudflare.com",
+        "server_name": "cloudflare.com",
         "utls": {
           "enabled": true,
-          "fingerprint": "chrome"
+          "fingerprint": "random"
         }
       },
       "type": "vless",
-      "uuid": "d1a6a033-fdbd-46a6-a177-3370ba042b9f"
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision",
+      "server": "172.111.130.7",
+      "server_port": 52014,
+      "tag": "🇷🇴 罗马尼亚 | ROU",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "reality": {
+          "enabled": true,
+          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+          "short_id": "d4b7e8c1a9f2b3e5"
+        },
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "random"
+        }
+      },
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
       "interval": "5m",
       "outbounds": [
-        "🇷🇴[www.v2nodes.com] vless-RO-1..."
+        "🇷🇴 罗马尼亚 | ROU #1",
+        "🇷🇴 罗马尼亚 | ROU"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -29,7 +52,8 @@
     {
       "outbounds": [
         "auto",
-        "🇷🇴[www.v2nodes.com] vless-RO-1..."
+        "🇷🇴 罗马尼亚 | ROU #1",
+        "🇷🇴 罗马尼亚 | ROU"
       ],
       "tag": "select",
       "type": "selector"

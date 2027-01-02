@@ -11,27 +11,43 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: d1a6a033-fdbd-46a6-a177-3370ba042b9f
-  name: 🇷🇴[www.v2nodes.com] vless-RO-1...
-  server: 46.28.67.55
-  port: 443
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: '🇷🇴 罗马尼亚 | ROU #1'
+  server: 172.111.130.7
+  port: 52014
   udp: true
   flow: xtls-rprx-vision
   network: tcp
   tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: chrome
+  servername: cloudflare.com
+  client-fingerprint: random
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇷🇴 罗马尼亚 | ROU
+  server: 172.111.130.7
+  port: 52014
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: cloudflare.com
+  client-fingerprint: random
+  reality-opts:
+    public-key: JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s
+    short-id: d4b7e8c1a9f2b3e5
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - '🇷🇴 罗马尼亚 | ROU #1'
+  - 🇷🇴 罗马尼亚 | ROU
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇷🇴[www.v2nodes.com] vless-RO-1...
+  - '🇷🇴 罗马尼亚 | ROU #1'
+  - 🇷🇴 罗马尼亚 | ROU
 rules:
 - MATCH,SELECT

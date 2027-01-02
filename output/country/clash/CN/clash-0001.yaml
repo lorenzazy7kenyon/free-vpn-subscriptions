@@ -10,6 +10,20 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: vless
+  uuid: 7618daa4-08c3-4b40-a581-c9a9457be263
+  name: '🇺🇸 美国 | USA #17'
+  server: 120.55.99.53
+  port: 5600
+  udp: true
+  network: tcp
+- type: vless
+  uuid: 7618daa4-08c3-4b40-a581-c9a9457be263
+  name: 🇺🇸 美国 | USA
+  server: 120.55.99.53
+  port: 5600
+  udp: true
+  network: tcp
 - type: ss
   cipher: aes-256-gcm
   password: c34c21b6-e9b4-3780-8f30-2c8308877b41
@@ -22,7 +36,7 @@ proxies:
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知89
+  name: 未知57
   server: 120.48.133.162
   port: 10086
   udp: true
@@ -34,13 +48,17 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - '🇺🇸 美国 | USA #17'
+  - 🇺🇸 美国 | USA
   - 🇺🇦UA_1|2.8MB/s
-  - 未知89
+  - 未知57
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - '🇺🇸 美国 | USA #17'
+  - 🇺🇸 美国 | USA
   - 🇺🇦UA_1|2.8MB/s
-  - 未知89
+  - 未知57
 rules:
 - MATCH,SELECT

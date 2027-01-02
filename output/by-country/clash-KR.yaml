@@ -10,51 +10,26 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vless
-  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
-  name: '🇰🇷 韩国 | KOR #3'
-  server: 43.202.192.75
-  port: 443
+- type: vmess
+  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知30
+  server: 161.118.136.62
+  port: 23620
   udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-- type: vless
-  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
-  name: 🇰🇷 韩国 | KOR
-  server: 43.202.192.75
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: DH0JIcyiDRUdWmVSNrfVPUJSdvXvi7vFWjDSW6SYSCQ
-    short-id: 5de9fa4747c27016
+  ws-opts:
+    path: /
 - type: vless
   uuid: dc764d09-375d-4697-99cf-ffe6b3b01f96
-  name: '🇰🇷 韩国 | KOR #2'
+  name: 🇰🇷[www.v2nodes.com] vless-KR-1...
   server: 8.220.219.254
   port: 443
   udp: true
   network: ws
   ws-opts:
     path: /ws
-- type: vmess
-  uuid: 6843fee4-fb63-4e90-bda9-039e68aa0c43
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知113
-  server: 161.118.136.62
-  port: 23620
-  udp: true
-  ws-opts:
-    path: /
 - type: vless
   uuid: d9863405-25e6-4359-8fe4-2d7856c3fb1c
   name: 韩国2|@ripaojiedian
@@ -70,18 +45,25 @@ proxies:
     headers:
       Host: firefly-free-nodes.pages.dev
 - type: vless
-  uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
-  name: 🇰🇷[www.v2nodes.com] vless-KR
-  server: 152.67.211.114
-  port: 58337
+  uuid: 09c7dca9-db0c-47ab-b653-f7aae52ec890
+  name: '🇰🇷 韩国 | KOR #3'
+  server: 43.202.192.75
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+- type: vless
+  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
+  name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  server: 152.69.226.63
+  port: 25555
   udp: true
   network: ws
-  tls: true
-  servername: firefly-free-nodes-91k.pages.dev
   ws-opts:
-    path: /flow=fp=firefox
-    headers:
-      Host: firefly-free-nodes-91k.pages.dev
+    path: /
 - type: vless
   uuid: 92ab1244-9730-48d4-a899-2eb0619bd04f
   name: 🇰🇷[www.v2nodes.com] vless-KR
@@ -93,40 +75,27 @@ proxies:
     path: /flow=fp=firefoxsecurity=tls
     headers:
       Host: firefly-free-nodes-91k.pages.dev
-- type: vless
-  uuid: 27c5483f-17f4-48ae-9a04-def53d88440d
-  name: '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
-  server: 152.69.226.63
-  port: 25555
-  udp: true
-  network: ws
-  ws-opts:
-    path: /
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - '🇰🇷 韩国 | KOR #3'
-  - 🇰🇷 韩国 | KOR
-  - '🇰🇷 韩国 | KOR #2'
-  - 未知113
+  - 未知30
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 韩国2|@ripaojiedian
-  - 🇰🇷[www.v2nodes.com] vless-KR
-  - 🇰🇷[www.v2nodes.com] vless-KR
+  - '🇰🇷 韩国 | KOR #3'
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷[www.v2nodes.com] vless-KR
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - '🇰🇷 韩国 | KOR #3'
-  - 🇰🇷 韩国 | KOR
-  - '🇰🇷 韩国 | KOR #2'
-  - 未知113
+  - 未知30
+  - 🇰🇷[www.v2nodes.com] vless-KR-1...
   - 韩国2|@ripaojiedian
-  - 🇰🇷[www.v2nodes.com] vless-KR
-  - 🇰🇷[www.v2nodes.com] vless-KR
+  - '🇰🇷 韩国 | KOR #3'
   - '🇰🇷[www.v2nodes.com] vless-KR-1... #1'
+  - 🇰🇷[www.v2nodes.com] vless-KR
 rules:
 - MATCH,SELECT
