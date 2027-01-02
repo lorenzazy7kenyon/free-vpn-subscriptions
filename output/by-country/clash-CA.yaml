@@ -11,46 +11,15 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 33e18914-c072-4d57-899b-ec37f08e5529
-  name: 🇺🇸US_28|1.8MB/s
-  server: 151.101.193.242
-  port: 443
+  uuid: 1d0e8e53-6999-4752-ac21-c0c54ff5bc09
+  name: 🇭🇰HK_1|3.0MB/s
+  server: 162.159.141.236
+  port: 8443
   udp: true
-  network: ws
+  network: tcp
   tls: true
-  servername: barbered-mattocks.video-streams.org
-  ws-opts:
-    path: /wsfp=firefox
-    headers:
-      Host: barbered-mattocks.video-streams.org
-- type: vless
-  uuid: 98483328-76cf-4c1e-bd36-3a57d88727a9
-  name: 🇺🇸US_29|2.2MB/s
-  server: 151.101.193.242
-  port: 443
-  udp: true
-  network: ws
-  tls: true
-  servername: barbered-mattocks.video-streams.org
-  ws-opts:
-    path: /wsfp=firefox
-    headers:
-      Host: barbered-mattocks.video-streams.org
-- type: vmess
-  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知31
-  server: 188.114.96.1
-  port: 443
-  udp: true
-  tls: true
-  servername: www.windowsmsidownloads.com
-  ws-opts:
-    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
-    headers:
-      Host: www.windowsmsidownloads.com
+  servername: hktk.210z.dev
+  client-fingerprint: chrome
 - type: vmess
   uuid: e70a5b70-f63c-4450-af8b-94990cdf80c0
   alterId: 0
@@ -109,11 +78,61 @@ proxies:
     path: /truth
     headers:
       Host: www.windowsmsidownloads.com
+- type: vmess
+  uuid: 80be2deb-3b27-4775-9bd1-7f2a2b9c261b
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知31
+  server: 188.114.96.1
+  port: 443
+  udp: true
+  tls: true
+  servername: www.windowsmsidownloads.com
+  ws-opts:
+    path: /truth?TELEGRAM--B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub-B2Hub--TELEGRAM
+    headers:
+      Host: www.windowsmsidownloads.com
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  server: 178.93.212.72
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.162-0176
+  server: 178.93.212.162
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.144-0199
+  server: 178.93.212.144
+  port: 19999
+  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇦CA-178.93.212.108-0166
   server: 178.93.212.108
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.126-0170
+  server: 178.93.212.126
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.45-0180
+  server: 178.93.212.45
   port: 19999
   udp: true
 - type: ss
@@ -134,13 +153,6 @@ proxies:
   tls: true
   servername: cloudflare.com
   client-fingerprint: random
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
-  server: 178.93.212.18
-  port: 19999
-  udp: true
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
@@ -172,6 +184,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  server: 178.93.212.117
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
+  server: 178.93.212.153
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇦CA-178.93.212.189-0206
   server: 178.93.212.189
   port: 19999
@@ -181,20 +207,6 @@ proxies:
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇦CA-178.93.212.225-0165
   server: 178.93.212.225
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.162-0176
-  server: 178.93.212.162
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.144-0199
-  server: 178.93.212.144
   port: 19999
   udp: true
 - type: ss
@@ -221,36 +233,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.126-0170
-  server: 178.93.212.126
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇦CA-178.93.212.207-0208
   server: 178.93.212.207
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.45-0180
-  server: 178.93.212.45
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.99-0181
-  server: 178.93.212.99
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇨🇦CA-178.93.212.135-0174
-  server: 178.93.212.135
   port: 19999
   udp: true
 - type: ss
@@ -263,20 +247,6 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  server: 178.93.212.117
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
-  server: 178.93.212.72
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇨🇦CA-178.93.212.180-0196
   server: 178.93.212.180
   port: 19999
@@ -284,9 +254,37 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  server: 178.93.212.153
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  server: 178.93.212.18
   port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.135-0174
+  server: 178.93.212.135
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇨🇦CA-178.93.212.99-0181
+  server: 178.93.212.99
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: cdBIDV42DCwnfIN
+  name: '🏳[www.v2nodes.com] ss- #2'
+  server: 51.79.85.185
+  port: 8118
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: zDNVedRFPQexG9v
+  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  server: 51.222.12.127
+  port: 445
   udp: true
 - type: vmess
   uuid: 03fcc618-b93d-6796-6aed-8a38c975d581
@@ -303,20 +301,6 @@ proxies:
     path: linkvws
     headers:
       Host: lammaland.org
-- type: ss
-  cipher: aes-256-gcm
-  password: cdBIDV42DCwnfIN
-  name: '🏳[www.v2nodes.com] ss- #2'
-  server: 51.79.85.185
-  port: 8118
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: zDNVedRFPQexG9v
-  name: 🇨🇦[www.v2nodes.com] ss-CA-1538...
-  server: 51.222.12.127
-  port: 445
-  udp: true
 - type: ss
   cipher: rc4-md5
   password: 14fFPrbezE3HDZzsMOr6
@@ -337,82 +321,80 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸US_28|1.8MB/s
-  - 🇺🇸US_29|2.2MB/s
-  - 未知31
+  - 🇭🇰HK_1|3.0MB/s
   - 未知100
   - 未知111
   - 未知126
   - 未知166
+  - 未知31
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦CA-178.93.212.162-0176
+  - 🇨🇦CA-178.93.212.144-0199
   - 🇨🇦CA-178.93.212.108-0166
+  - 🇨🇦CA-178.93.212.126-0170
+  - 🇨🇦CA-178.93.212.45-0180
   - 🇨🇦CA-178.93.212.81-0197
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
-  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
   - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
   - '🏳[www.v2nodes.com] ss- #1'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - 🇨🇦CA-178.93.212.189-0206
   - 🇨🇦CA-178.93.212.225-0165
-  - 🇨🇦CA-178.93.212.162-0176
-  - 🇨🇦CA-178.93.212.144-0199
   - 🇨🇦CA-178.93.212.171-0177
   - 🇨🇦CA-178.93.212.234-0167
   - 🇨🇦CA-178.93.212.216-0163
-  - 🇨🇦CA-178.93.212.126-0170
   - 🇨🇦CA-178.93.212.207-0208
-  - 🇨🇦CA-178.93.212.45-0180
-  - 🇨🇦CA-178.93.212.99-0181
-  - 🇨🇦CA-178.93.212.135-0174
   - 🇨🇦CA-178.93.212.90-0207
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - 🇨🇦CA-178.93.212.180-0196
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 未知145
+  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - 🇨🇦CA-178.93.212.135-0174
+  - 🇨🇦CA-178.93.212.99-0181
   - '🏳[www.v2nodes.com] ss- #2'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 未知145
   - 🇨🇦CA-137.184.174.93-0319
   - 🇨🇦CA-158.173.16.9-0203
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸US_28|1.8MB/s
-  - 🇺🇸US_29|2.2MB/s
-  - 未知31
+  - 🇭🇰HK_1|3.0MB/s
   - 未知100
   - 未知111
   - 未知126
   - 未知166
+  - 未知31
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
+  - 🇨🇦CA-178.93.212.162-0176
+  - 🇨🇦CA-178.93.212.144-0199
   - 🇨🇦CA-178.93.212.108-0166
+  - 🇨🇦CA-178.93.212.126-0170
+  - 🇨🇦CA-178.93.212.45-0180
   - 🇨🇦CA-178.93.212.81-0197
   - 🇨🇦[www.v2nodes.com] vless-CA-1...
-  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
   - '🇨🇦[www.v2nodes.com] ss-CA-1626... #1'
   - 🇨🇦[www.v2nodes.com] ss-CA-1625...
   - '🏳[www.v2nodes.com] ss- #1'
   - '🇨🇦[www.v2nodes.com] ss-CA-1625... #1'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
+  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
   - 🇨🇦CA-178.93.212.189-0206
   - 🇨🇦CA-178.93.212.225-0165
-  - 🇨🇦CA-178.93.212.162-0176
-  - 🇨🇦CA-178.93.212.144-0199
   - 🇨🇦CA-178.93.212.171-0177
   - 🇨🇦CA-178.93.212.234-0167
   - 🇨🇦CA-178.93.212.216-0163
-  - 🇨🇦CA-178.93.212.126-0170
   - 🇨🇦CA-178.93.212.207-0208
-  - 🇨🇦CA-178.93.212.45-0180
-  - 🇨🇦CA-178.93.212.99-0181
-  - 🇨🇦CA-178.93.212.135-0174
   - 🇨🇦CA-178.93.212.90-0207
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #2'
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #4'
   - 🇨🇦CA-178.93.212.180-0196
-  - '🇨🇦[www.v2nodes.com] ss-CA-1625... #3'
-  - 未知145
+  - 🇨🇦[www.v2nodes.com] ss-CA-1626...
+  - 🇨🇦CA-178.93.212.135-0174
+  - 🇨🇦CA-178.93.212.99-0181
   - '🏳[www.v2nodes.com] ss- #2'
   - 🇨🇦[www.v2nodes.com] ss-CA-1538...
+  - 未知145
   - 🇨🇦CA-137.184.174.93-0319
   - 🇨🇦CA-158.173.16.9-0203
 rules:

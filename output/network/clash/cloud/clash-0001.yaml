@@ -33,6 +33,20 @@ proxies:
   servername: www.microsoft.com
   client-fingerprint: chrome
 - type: vless
+  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
+  name: 🇺🇸 美国 | USA
+  server: 38.246.235.82
+  port: 2053
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.microsoft.com
+  client-fingerprint: chrome
+  reality-opts:
+    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
+    short-id: f8296be629de3832
+- type: vless
   uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   name: '🇵🇱 波兰 | POL #1'
   server: 82.41.162.99
@@ -73,20 +87,6 @@ proxies:
   server: 102.37.156.224
   port: 443
   udp: true
-- type: vless
-  uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
-  name: 🇺🇸 美国 | USA
-  server: 38.246.235.82
-  port: 2053
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.microsoft.com
-  client-fingerprint: chrome
-  reality-opts:
-    public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
-    short-id: f8296be629de3832
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -95,21 +95,21 @@ proxy-groups:
   proxies:
   - 🇺🇸[www.v2nodes.com] vless-US-1...
   - '🇺🇸 美国 | USA #9'
+  - 🇺🇸 美国 | USA
   - '🇵🇱 波兰 | POL #1'
   - 🇵🇱 波兰 | POL
   - 未知13
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - 🇺🇸 美国 | USA
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 🇺🇸[www.v2nodes.com] vless-US-1...
   - '🇺🇸 美国 | USA #9'
+  - 🇺🇸 美国 | USA
   - '🇵🇱 波兰 | POL #1'
   - 🇵🇱 波兰 | POL
   - 未知13
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  - 🇺🇸 美国 | USA
 rules:
 - MATCH,SELECT

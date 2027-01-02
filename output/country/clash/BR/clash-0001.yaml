@@ -13,6 +13,20 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇧🇷BR-151.244.213.36-5655
+  server: 151.244.213.36
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
+  name: 🇧🇷BR-151.244.213.9-5658
+  server: 151.244.213.9
+  port: 19999
+  udp: true
+- type: ss
+  cipher: aes-256-gcm
+  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇧🇷BR-151.244.213.54-5656
   server: 151.244.213.54
   port: 19999
@@ -34,22 +48,8 @@ proxies:
 - type: ss
   cipher: aes-256-gcm
   password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇷BR-151.244.213.36-5655
-  server: 151.244.213.36
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
   name: 🇧🇷BR-151.244.213.18-0338
   server: 151.244.213.18
-  port: 19999
-  udp: true
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇧🇷BR-151.244.213.9-5658
-  server: 151.244.213.9
   port: 19999
   udp: true
 proxy-groups:
@@ -58,21 +58,21 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
+  - 🇧🇷BR-151.244.213.36-5655
+  - 🇧🇷BR-151.244.213.9-5658
   - 🇧🇷BR-151.244.213.54-5656
   - 🇧🇷BR-151.244.213.27-5660
   - 🇧🇷BR-151.244.213.45-5657
-  - 🇧🇷BR-151.244.213.36-5655
   - 🇧🇷BR-151.244.213.18-0338
-  - 🇧🇷BR-151.244.213.9-5658
 - name: SELECT
   type: select
   proxies:
   - AUTO
+  - 🇧🇷BR-151.244.213.36-5655
+  - 🇧🇷BR-151.244.213.9-5658
   - 🇧🇷BR-151.244.213.54-5656
   - 🇧🇷BR-151.244.213.27-5660
   - 🇧🇷BR-151.244.213.45-5657
-  - 🇧🇷BR-151.244.213.36-5655
   - 🇧🇷BR-151.244.213.18-0338
-  - 🇧🇷BR-151.244.213.9-5658
 rules:
 - MATCH,SELECT

@@ -23,34 +23,6 @@ proxies:
     path: /graphql
     headers:
       Host: koochehpas.com
-- type: vmess
-  uuid: 96c55f34-539b-48be-a900-d91c4adbbc2c
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知53
-  server: 92.42.207.149
-  port: 5032
-  udp: true
-- type: vmess
-  uuid: b829d9b2-b08a-4fa3-9014-6007611a3367
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 未知150
-  server: 185.215.231.129
-  port: 443
-  udp: true
-- type: vless
-  uuid: eaeb9077-b90c-45e3-a52c-da847f5f86d7
-  name: 🇮🇷[www.v2nodes.com] vless-IR-1...
-  server: 5.61.28.51
-  port: 443
-  udp: true
-  network: tcp
-  tls: true
-  servername: v5p.sabermusic.ir
-  client-fingerprint: chrome
 proxy-groups:
 - name: AUTO
   type: url-test
@@ -58,16 +30,10 @@ proxy-groups:
   interval: 300
   proxies:
   - 未知66
-  - 未知53
-  - 未知150
-  - 🇮🇷[www.v2nodes.com] vless-IR-1...
 - name: SELECT
   type: select
   proxies:
   - AUTO
   - 未知66
-  - 未知53
-  - 未知150
-  - 🇮🇷[www.v2nodes.com] vless-IR-1...
 rules:
 - MATCH,SELECT

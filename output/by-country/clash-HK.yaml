@@ -50,6 +50,27 @@ proxies:
   port: 19999
   udp: true
 - type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸US_43|1.1MB/s
+  server: 82.24.145.119
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: 8cc3e3t.us14.garnetvale.icu
+  client-fingerprint: firefox
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸US_3|1.7MB/s
+  server: 82.24.145.119
+  port: 443
+  udp: true
+  network: grpc
+  tls: true
+  servername: a67a39g.us14.garnetvale.icu
+  client-fingerprint: chrome
+- type: vless
   uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
   name: 香港|@ripaojiedian
   server: 191.223.39.205
@@ -61,6 +82,14 @@ proxies:
   servername: www.17173.com
   client-fingerprint: chrome
 - type: trojan
+  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
+  name: 🇷🇺[www.v2nodes.com] trojan-RU-...
+  server: 152.175.12.244
+  port: 55619
+  udp: true
+  sni: www.biliimg.com
+  skip-cert-verify: true
+- type: trojan
   password: 0bb3b49a-7573-4d28-bf0c-d3f7777d8f9b
   name: 🇦🇪[www.v2nodes.com] trojan-AE-...
   server: 152.175.12.244
@@ -71,14 +100,6 @@ proxies:
 - type: trojan
   password: 9f179b1c-efeb-4b25-8a60-c8f7d777c8f6
   name: 🇧🇪[www.v2nodes.com] trojan-BE-...
-  server: 152.175.12.244
-  port: 55619
-  udp: true
-  sni: www.biliimg.com
-  skip-cert-verify: true
-- type: trojan
-  password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
-  name: 🇷🇺[www.v2nodes.com] trojan-RU-...
   server: 152.175.12.244
   port: 55619
   udp: true
@@ -102,10 +123,12 @@ proxy-groups:
   - 🇭🇰 香港 | HKG
   - '🇭🇰 香港 | HKG #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇺🇸US_43|1.1MB/s
+  - 🇺🇸US_3|1.7MB/s
   - 香港|@ripaojiedian
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
 - name: SELECT
   type: select
@@ -115,10 +138,12 @@ proxy-groups:
   - 🇭🇰 香港 | HKG
   - '🇭🇰 香港 | HKG #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
+  - 🇺🇸US_43|1.1MB/s
+  - 🇺🇸US_3|1.7MB/s
   - 香港|@ripaojiedian
+  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
-  - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇳🇴[www.v2nodes.com] trojan-NO-...
 rules:
 - MATCH,SELECT

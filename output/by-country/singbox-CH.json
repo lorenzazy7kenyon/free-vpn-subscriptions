@@ -1,10 +1,25 @@
 {
   "outbounds": [
     {
-      "flow": "xtls-rprx-vision",
-      "server": "178.83.209.97",
+      "method": "aes-256-gcm",
+      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
+      "server": "178.94.213.18",
+      "server_port": 19999,
+      "tag": "🇨🇭[www.v2nodes.com] ss-CH-1626... #2",
+      "type": "ss"
+    },
+    {
+      "server": "178.83.209.106",
       "server_port": 52014,
-      "tag": "🇨🇭[www.v2nodes.com] vless-CH-1...",
+      "tag": "🏳[www.v2nodes.com] vless-",
+      "type": "vless",
+      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
+    },
+    {
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "178.83.209.88",
+      "server_port": 52014,
+      "tag": "🇨🇭CH_1|2.6MB/s",
       "tls": {
         "enabled": true,
         "insecure": false,
@@ -18,26 +33,29 @@
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "server": "178.83.209.106",
+      "flow": "xtls-rprx-vision-udp443",
+      "server": "178.94.213.7",
       "server_port": 52014,
-      "tag": "🏳[www.v2nodes.com] vless-",
+      "tag": "🇨🇭CH_2|2.8MB/s",
+      "tls": {
+        "enabled": true,
+        "insecure": false,
+        "server_name": "cloudflare.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
       "type": "vless",
       "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3"
     },
     {
-      "method": "aes-256-gcm",
-      "password": "ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=",
-      "server": "178.94.213.18",
-      "server_port": 19999,
-      "tag": "🇨🇭[www.v2nodes.com] ss-CH-1626... #2",
-      "type": "ss"
-    },
-    {
       "interval": "5m",
       "outbounds": [
-        "🇨🇭[www.v2nodes.com] vless-CH-1...",
+        "🇨🇭[www.v2nodes.com] ss-CH-1626... #2",
         "🏳[www.v2nodes.com] vless-",
-        "🇨🇭[www.v2nodes.com] ss-CH-1626... #2"
+        "🇨🇭CH_1|2.6MB/s",
+        "🇨🇭CH_2|2.8MB/s"
       ],
       "tag": "auto",
       "type": "urltest",
@@ -46,9 +64,10 @@
     {
       "outbounds": [
         "auto",
-        "🇨🇭[www.v2nodes.com] vless-CH-1...",
+        "🇨🇭[www.v2nodes.com] ss-CH-1626... #2",
         "🏳[www.v2nodes.com] vless-",
-        "🇨🇭[www.v2nodes.com] ss-CH-1626... #2"
+        "🇨🇭CH_1|2.6MB/s",
+        "🇨🇭CH_2|2.8MB/s"
       ],
       "tag": "select",
       "type": "selector"
