@@ -11,17 +11,6 @@ dns:
   - 8.8.8.8
 proxies:
 - type: vless
-  uuid: 53bda1a6-82d2-44e1-a1fe-47b9065e96bc
-  name: 🇺🇸[www.v2nodes.com] vless-US-1...
-  server: 180.131.145.30
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.cloudflare.com
-  client-fingerprint: firefox
-- type: vless
   uuid: 8e034402-8c46-486f-97fd-51d90b1e1fdd
   name: '🇺🇸 美国 | USA #9'
   server: 38.246.235.82
@@ -47,6 +36,17 @@ proxies:
     public-key: W43MrIotT8mjxafOuCParPf_eScQl4yBhHLo7eYhFVE
     short-id: f8296be629de3832
 - type: vless
+  uuid: 53bda1a6-82d2-44e1-a1fe-47b9065e96bc
+  name: '🇺🇸[www.v2nodes.com] vless-US-1... #2'
+  server: 180.131.145.30
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision
+  network: tcp
+  tls: true
+  servername: www.cloudflare.com
+  client-fingerprint: firefox
+- type: vless
   uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   name: '🇵🇱 波兰 | POL #1'
   server: 82.41.162.99
@@ -56,6 +56,24 @@ proxies:
   tls: true
   servername: 19636dx.pl15.hollins.pics
   client-fingerprint: chrome
+- type: ss
+  cipher: chacha20-ietf-poly1305
+  password: aduB9HGxQHjA2SBMRjkHX6
+  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  server: 102.37.156.224
+  port: 443
+  udp: true
+- type: vmess
+  uuid: 32adde06-2036-416a-de77-2665d5205883
+  alterId: 0
+  cipher: auto
+  network: ws
+  name: 未知30
+  server: 13.140.68.94
+  port: 80
+  udp: true
+  ws-opts:
+    path: /@nkka404
 - type: vless
   uuid: 8bb9eb74-b75c-42a5-8679-eec47e8169ec
   name: 🇵🇱 波兰 | POL
@@ -69,47 +87,29 @@ proxies:
   reality-opts:
     public-key: ildGPZpxpu1jNk2WeZS5_pOU_z5UkiaxIXEO7GdpazM
     short-id: 466cbc3ae8aac71c
-- type: vmess
-  uuid: 32adde06-2036-416a-de77-2665d5205883
-  alterId: 0
-  cipher: auto
-  network: ws
-  name: 未知13
-  server: 13.140.68.94
-  port: 80
-  udp: true
-  ws-opts:
-    path: /@nkka404
-- type: ss
-  cipher: chacha20-ietf-poly1305
-  password: aduB9HGxQHjA2SBMRjkHX6
-  name: 🇿🇦[www.v2nodes.com] ss-ZA-1336...
-  server: 102.37.156.224
-  port: 443
-  udp: true
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸[www.v2nodes.com] vless-US-1...
   - '🇺🇸 美国 | USA #9'
   - 🇺🇸 美国 | USA
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #2'
   - '🇵🇱 波兰 | POL #1'
-  - 🇵🇱 波兰 | POL
-  - 未知13
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 未知30
+  - 🇵🇱 波兰 | POL
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇺🇸[www.v2nodes.com] vless-US-1...
   - '🇺🇸 美国 | USA #9'
   - 🇺🇸 美国 | USA
+  - '🇺🇸[www.v2nodes.com] vless-US-1... #2'
   - '🇵🇱 波兰 | POL #1'
-  - 🇵🇱 波兰 | POL
-  - 未知13
   - 🇿🇦[www.v2nodes.com] ss-ZA-1336...
+  - 未知30
+  - 🇵🇱 波兰 | POL
 rules:
 - MATCH,SELECT

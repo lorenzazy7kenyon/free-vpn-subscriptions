@@ -10,13 +10,27 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: ss
-  cipher: aes-256-gcm
-  password: ZRpgaBeGxtENIXgvhpkZBKz9GnWRS2dYcx9O+a2iwN4=
-  name: 🇺🇸US-157.254.25.9-0187
-  server: 157.254.25.9
-  port: 19999
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸US_3|1.7MB/s
+  server: 82.24.145.119
+  port: 443
   udp: true
+  network: grpc
+  tls: true
+  servername: a67a39g.us14.garnetvale.icu
+  client-fingerprint: chrome
+- type: vless
+  uuid: 45e66283-51ea-4184-8104-bef27b73b989
+  name: 🇺🇸US_43|1.1MB/s
+  server: 82.24.145.119
+  port: 443
+  udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
+  tls: true
+  servername: 8cc3e3t.us14.garnetvale.icu
+  client-fingerprint: firefox
 - type: vless
   uuid: 938463b7-7a71-4d2a-872b-9db71009f440
   name: 🇭🇰 香港 | HKG
@@ -49,38 +63,6 @@ proxies:
   server: 151.247.44.9
   port: 19999
   udp: true
-- type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: 🇺🇸US_43|1.1MB/s
-  server: 82.24.145.119
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision-udp443
-  network: tcp
-  tls: true
-  servername: 8cc3e3t.us14.garnetvale.icu
-  client-fingerprint: firefox
-- type: vless
-  uuid: 45e66283-51ea-4184-8104-bef27b73b989
-  name: 🇺🇸US_3|1.7MB/s
-  server: 82.24.145.119
-  port: 443
-  udp: true
-  network: grpc
-  tls: true
-  servername: a67a39g.us14.garnetvale.icu
-  client-fingerprint: chrome
-- type: vless
-  uuid: b6f850f8-9e07-49e4-82bb-4d0cc0cd6a01
-  name: 香港|@ripaojiedian
-  server: 191.223.39.205
-  port: 443
-  udp: true
-  flow: xtls-rprx-vision
-  network: tcp
-  tls: true
-  servername: www.17173.com
-  client-fingerprint: chrome
 - type: trojan
   password: ec372a36-5e22-4901-84dc-a1b1f68bcb20
   name: 🇷🇺[www.v2nodes.com] trojan-RU-...
@@ -119,13 +101,11 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇺🇸US-157.254.25.9-0187
+  - 🇺🇸US_3|1.7MB/s
+  - 🇺🇸US_43|1.1MB/s
   - 🇭🇰 香港 | HKG
   - '🇭🇰 香港 | HKG #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - 🇺🇸US_43|1.1MB/s
-  - 🇺🇸US_3|1.7MB/s
-  - 香港|@ripaojiedian
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...
@@ -134,13 +114,11 @@ proxy-groups:
   type: select
   proxies:
   - AUTO
-  - 🇺🇸US-157.254.25.9-0187
+  - 🇺🇸US_3|1.7MB/s
+  - 🇺🇸US_43|1.1MB/s
   - 🇭🇰 香港 | HKG
   - '🇭🇰 香港 | HKG #1'
   - 🇭🇰[www.v2nodes.com] ss-HK-1625...
-  - 🇺🇸US_43|1.1MB/s
-  - 🇺🇸US_3|1.7MB/s
-  - 香港|@ripaojiedian
   - 🇷🇺[www.v2nodes.com] trojan-RU-...
   - 🇦🇪[www.v2nodes.com] trojan-AE-...
   - 🇧🇪[www.v2nodes.com] trojan-BE-...

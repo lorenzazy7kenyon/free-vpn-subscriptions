@@ -10,12 +10,19 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
+- type: ss
+  cipher: aes-256-gcm
+  password: c34c21b6-e9b4-3780-8f30-2c8308877b41
+  name: 🇺🇦UA_1|2.8MB/s
+  server: 112.49.58.0
+  port: 20070
+  udp: true
 - type: vmess
   uuid: 6ff08aee-7083-4ba1-a454-4555cde8dc18
   alterId: 0
   cipher: auto
   network: ws
-  name: 未知19
+  name: 未知89
   server: 120.48.133.162
   port: 10086
   udp: true
@@ -27,11 +34,13 @@ proxy-groups:
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 未知19
+  - 🇺🇦UA_1|2.8MB/s
+  - 未知89
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 未知19
+  - 🇺🇦UA_1|2.8MB/s
+  - 未知89
 rules:
 - MATCH,SELECT

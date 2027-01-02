@@ -10,28 +10,28 @@ dns:
   - 1.1.1.1
   - 8.8.8.8
 proxies:
-- type: vmess
-  uuid: 5c040f1d-45db-43bd-8d46-e4950e433735
-  alterId: 0
-  cipher: auto
-  network: tcp
-  name: 🇳🇴 挪威 | NOR
-  server: 84.75.165.26
-  port: 1270
+- type: vless
+  uuid: 652c1a22-1b2a-42f0-8b01-16de5ca99da3
+  name: 🇳🇴NO_1|1.4MB/s
+  server: 84.75.165.25
+  port: 52014
   udp: true
+  flow: xtls-rprx-vision-udp443
+  network: tcp
   tls: true
-  servername: xmfhlpy.com
+  servername: cloudflare.com
+  client-fingerprint: firefox
 proxy-groups:
 - name: AUTO
   type: url-test
   url: http://www.gstatic.com/generate_204
   interval: 300
   proxies:
-  - 🇳🇴 挪威 | NOR
+  - 🇳🇴NO_1|1.4MB/s
 - name: SELECT
   type: select
   proxies:
   - AUTO
-  - 🇳🇴 挪威 | NOR
+  - 🇳🇴NO_1|1.4MB/s
 rules:
 - MATCH,SELECT
